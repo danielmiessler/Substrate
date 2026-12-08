@@ -446,6 +446,20 @@
    "incidents_citing": 1
   },
   {
+   "publisher": "CIO Monitor",
+   "url": "https://ciomonitor.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "CISO Voice",
+   "url": "https://cisovoice.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "CNN",
    "url": "https://edition.cnn.com/",
    "kind": "press",
@@ -511,6 +525,13 @@
    "note": "403 security verification. The FT LLMjacking investigation and the Arup coverage are leads only.",
    "public_note": "The site blocks automated readers; its reporting is used only as a lead to other sources.",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "Financial Times Media Intelligence",
+   "url": "https://security.ftmq.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 2
   },
   {
    "publisher": "Focus Taiwan",
@@ -610,6 +631,13 @@
    "incidents_citing": 1
   },
   {
+   "publisher": "MorningStar Security",
+   "url": "https://morningstarsecurity.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "Mothership.sg",
    "url": "https://mothership.sg/",
    "kind": "press",
@@ -650,6 +678,20 @@
    "incidents_citing": 1
   },
   {
+   "publisher": "PlayCISO",
+   "url": "https://playciso.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "Resilient Cyber",
+   "url": "https://www.resilientcyber.io/p/from-industrialized-discovery-to-operations",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 0
+  },
+  {
    "publisher": "Resultsense",
    "url": "https://www.resultsense.com/",
    "kind": "press",
@@ -681,7 +723,7 @@
    "role": "unreachable",
    "note": "Ledger-cited page(s) fetched: 0 of 1 answered (failures: 403).",
    "public_note": "The site blocked the automated reader on the one cited article.",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "Security Affairs",
@@ -697,7 +739,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 5
+   "incidents_citing": 6
   },
   {
    "publisher": "SiliconANGLE",
@@ -741,6 +783,13 @@
    "incidents_citing": 1
   },
   {
+   "publisher": "The Canadian Press via CityNews Montreal",
+   "url": "https://montreal.citynews.ca/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "The Guardian",
    "url": "https://www.theguardian.com/",
    "kind": "press",
@@ -755,6 +804,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 5
+  },
+  {
+   "publisher": "The Indian Express",
+   "url": "https://indianexpress.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "The Pragmatic Engineer",
@@ -975,6 +1031,13 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "Beazley Security Labs",
+   "url": "https://labs.beazley.security/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "BioCatch",
    "url": "https://biocatch.com/",
    "kind": "vendor-ti",
@@ -1068,7 +1131,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "Coalition",
@@ -1092,7 +1155,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 7
+   "incidents_citing": 8
   },
   {
    "publisher": "Cybereason",
@@ -1126,6 +1189,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "Cyware",
+   "url": "https://www.cyware.com/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "Darktrace",
@@ -1285,7 +1355,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 4
+   "incidents_citing": 5
   },
   {
    "publisher": "Genians Security Center",
@@ -1446,7 +1516,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 0
+   "incidents_citing": 1
   },
   {
    "publisher": "Kaspersky",
@@ -1454,7 +1524,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 3
+   "incidents_citing": 4
   },
   {
    "publisher": "Kela",
@@ -1558,7 +1628,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "Microsoft",

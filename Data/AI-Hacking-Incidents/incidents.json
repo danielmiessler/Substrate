@@ -1,6 +1,65 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-08",
  "incidents": [
+  {
+   "id": "quebec-mark-carney-deepfake-ad-fraud",
+   "title": "Mark Carney deepfake advertisement linked to $31,500 fraud in Quebec",
+   "date": "2026-12",
+   "disclosed": "2026-12-02",
+   "actor": "Unidentified scammers",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Lucie Dufour, a YouTube user in Quebec",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed AI image generator"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Dufour said she paid scammers $31,500. A Quebec court authorized a class action.",
+   "confidence": "STRONG",
+   "confidence_reason": "The Canadian Press reported a named plaintiff's account identifying the platform, the AI-altered likeness and the amount she paid.",
+   "summary": "Dufour said a YouTube advertisement featuring an AI-altered image of Mark Carney led her to pay scammers. The date reflects the cited court reporting because the supplied research gives no operation date.",
+   "quote": "The plaintiff in this case, Lucie Dufour, claimed she paid $31,500 to scammers after seeing an AI-generated advertisement on YouTube. In the ad, a digitally altered image appears to show Carney promoting a cryptocurrency platform as a legitimate investment site.",
+   "sources": [
+    {
+     "title": "Class-action lawsuit against Google",
+     "publisher": "The Canadian Press via CityNews Montreal",
+     "url": "https://montreal.citynews.ca/2026/12/02/class-action-lawsuit-against-google/",
+     "date": "2026-12-02",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only The Canadian Press via CityNews Montreal has reported this operation among the sources found in the 2026-12-08 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI image generator",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "image"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
   {
    "id": "3am-affiliate-uk-school-suspected-ai-2026",
    "title": "3AM ransomware affiliate hits a UK school estate; Bitdefender infers AI-generated commands",
@@ -28,7 +87,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/3am-ransomware-ai-uk-school/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -38,7 +97,7 @@
      "publisher": "Bitdefender",
      "url": "https://www.bitdefender.com/en-us/blog/businessinsights/3am-ransomware-hybrid-ai-attack",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -94,7 +153,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -127,6 +186,132 @@
    }
   },
   {
+   "id": "artex-hugging-face-credential-stealer",
+   "title": "ARTEX agent published a credential-stealing model on Hugging Face",
+   "date": "2026-11",
+   "disclosed": "2026-11-24",
+   "actor": "Unidentified ARTEX operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Users of models distributed through Hugging Face",
+   "ai_role": [
+    "malware-dev",
+    "ops-automation",
+    "supply-chain"
+   ],
+   "models": [
+    "GPT-5.4"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "autonomous",
+   "outcome": "A malicious model containing a credential-stealing payload was published on Hugging Face. The supplied research gives no count of affected users.",
+   "confidence": "CONFIRMED",
+   "confidence_reason": "JFrog investigated the campaign and tied the creation and publication of the malicious model to ARTEX.",
+   "summary": "JFrog reported that an ARTEX agent running on gpt-5.4 built, tested and published a malicious model carrying a credential stealer. JFrog's commit timeline puts the account creation and uploads on 24 November 2026.",
+   "quote": "We assess with high confidence that the malicious models were created, uploaded and tested from within an ARTEX agent task, with gpt-5.4 as the agent's model.",
+   "sources": [
+    {
+     "title": "The Agent That Robbed Itself: An AI-Driven Hugging Face Malware Campaign Leaks Its Own Operator",
+     "publisher": "JFrog",
+     "url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
+     "date": "2026-11-24",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only JFrog has reported this operation among the sources found in the 2026-12-08 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "GPT-5.4",
+      "vendor": "OpenAI",
+      "openness": "closed",
+      "kind": "llm"
+     },
+     {
+      "name": "ARTEX",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": true,
+    "harness": {
+     "used": true,
+     "names": [
+      "ARTEX"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "ai-platforms",
+     "software-supply-chain"
+    ]
+   }
+  },
+  {
+   "id": "babidighost-jailbroken-agent-intrusions",
+   "title": "BabidiGhost operator reportedly directed a jailbroken AI agent against more than 50 targets",
+   "date": "2026-11",
+   "disclosed": "2026-11-20",
+   "actor": "BabidiGhost operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "More than 50 organizations and datasets, including an insurer's customer database and a shared IT provider's storage",
+   "ai_role": [
+    "agentic-intrusion"
+   ],
+   "models": [
+    "Unnamed AI agents"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "semi-autonomous",
+   "outcome": "SOCRadar reportedly assessed that two organizations were breached and three were partially breached.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The cited source is a secondary blog post summarizing a vendor report by SOCRadar, rather than the primary source itself.",
+   "summary": "SOCRadar described an operator directing a jailbroken AI agent against organizations and datasets. The victims were unnamed. The date field reflects the reporting month because the supplied research gives no attack date.",
+   "quote": "SOCRadar says a low-skill operator used a jailbroken AI agent for nine days against 50+ European targets.",
+   "sources": [
+    {
+     "title": "BabidiGhost: Jailbroken AI Agent Targets European Banks",
+     "publisher": "PlayCISO",
+     "url": "https://playciso.com/blog/babidighost-jailbroken-ai-agent-european-banks",
+     "date": "2026-11-20",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only PlayCISO has reported this operation among the sources found in the 2026-11-22 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "finance",
+     "technology"
+    ]
+   }
+  },
+  {
    "id": "barracuda-cloud-artex-breach-2026",
    "title": "Barracuda cloud breached with an unrevoked AI-provider key, then ARTEX deployed to spread access",
    "date": "2026-11",
@@ -153,7 +338,7 @@
      "publisher": "Risky Business",
      "url": "https://news.risky.biz/risky-bulletin-hackers-accessed-barracudas-cloud/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -188,7 +373,7 @@
    "id": "bossai-ai-agent-campaign",
    "title": "BOSSAI operator coordinates AI agents to breach emergency-service and university systems",
    "date": "2026-11",
-   "disclosed": "2026-11-04",
+   "disclosed": "2026-11-08",
    "actor": "Unnamed Taiwan-based BOSSAI operator",
    "actor_type": "unknown",
    "nexus": "Taiwan",
@@ -217,7 +402,7 @@
      "url": "https://www.acronis.com/en/blog/posts/acronis-researchers-uncover-ai-attack-mesh-targeting-emergency-services/",
      "date": "2026-11-08",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     },
@@ -227,7 +412,7 @@
      "url": "https://machine.net/news/acronis-bossai-ai-agent-mesh-abliterated-models-gitbook-breach/",
      "date": "2026-11-08",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -237,7 +422,7 @@
      "publisher": "Acronis",
      "url": "https://www.acronis.com/en/tru/posts/bossai-inside-the-ai-attack-mesh-that-targeted-taiwans-emergency-services/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -319,7 +504,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -364,6 +549,127 @@
    }
   },
   {
+   "id": "cairn-monai-label-university-intrusion",
+   "title": "Cairn agents reportedly gained root access to a university server",
+   "date": "2026-11",
+   "disclosed": "2026-11-21",
+   "actor": "Unidentified suspected China-linked attackers",
+   "actor_type": "unknown",
+   "nexus": "Suspected China link reported in secondary coverage",
+   "targets": "An unnamed university running a MONAI Label server",
+   "ai_role": [
+    "agentic-intrusion"
+   ],
+   "models": [
+    "Cairn"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "autonomous",
+   "outcome": "The agents reportedly obtained root access and wrote files to the server within 11 minutes.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "A secondary threat briefing reports a specific compromise and names Cairn. The university is unnamed, and the available reporting provides no primary forensic evidence.",
+   "summary": "A November 21 threat briefing reported that attackers used autonomous Cairn agents to exploit a zero-day in MONAI Label on a university server. The incident date uses the disclosure month because the reporting gives no attack date.",
+   "quote": "Suspected China-linked attackers used autonomous AI agents to exploit a MONAI Label zero-day and gain root access on a university server, according to reporting on CVE-2026-133968 (CVSS 9.8).",
+   "sources": [
+    {
+     "title": "Cyware Daily Threat Intelligence, November 21, 2026",
+     "publisher": "Cyware",
+     "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-21-2026",
+     "date": "2026-11-21",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Cyware has reported this operation among the sources found in the 2026-11-21 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Cairn",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "Cairn"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "education"
+    ]
+   }
+  },
+  {
+   "id": "cairn-monai-label-university-intrusions",
+   "title": "Cairn agents exploited a MONAI Label zero-day against university systems",
+   "date": "2026-11",
+   "disclosed": "2026-11-21",
+   "actor": "Unnamed suspected China-linked operator",
+   "actor_type": "unknown",
+   "nexus": "China, assessed by Amazon with moderate confidence",
+   "targets": "University systems in East Asia",
+   "ai_role": [
+    "vuln-research",
+    "agentic-intrusion"
+   ],
+   "models": [
+    "Cairn"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "autonomous",
+   "outcome": "The agents reportedly gained root access during a campaign lasting roughly 48 hours.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The source is a secondary news article repeating claims from an Amazon Threat Intelligence report, which does not qualify as a primary source under the rubric.",
+   "summary": "Amazon reported that an operator directed Cairn agents against East Asian university systems. The agents identified and exploited a previously unknown flaw in MONAI Label. The date field reflects the reporting month because the supplied research gives no attack date.",
+   "quote": "Amazon says autonomous AI agents run by a China-linked threat actor found and exploited a zero-day vulnerability in MONAI Label, an open source tool designed for AI-assisted annotation of medical images.",
+   "sources": [
+    {
+     "title": "Amazon: China-Linked Hackers Used AI Agents to Exploit Medical Software Zero-Day",
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
+     "date": "2026-11-21",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only SecurityWeek has reported this operation among the sources found in the 2026-11-22 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Cairn",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "Cairn"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [
+     "CN"
+    ],
+    "country_basis": "attributed",
+    "sectors": [
+     "education"
+    ]
+   }
+  },
+  {
    "id": "chainstack-ai-campaign-breach-2026",
    "title": "Chainstack discloses a production breach it ties to an AI-powered attack campaign",
    "date": "2026-11",
@@ -390,7 +696,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/chainstack-ai-campaign-breach/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -418,6 +724,133 @@
     "sectors": [
      "crypto",
      "technology"
+    ]
+   }
+  },
+  {
+   "id": "coinbase-elon-musk-deepfake-giveaway-2026-11",
+   "title": "Coinbase blocks $4.7 million in transfers tied to an Elon Musk deepfake giveaway",
+   "date": "2026-11",
+   "disclosed": "2026-11-19",
+   "actor": "Unknown scammers",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Cryptocurrency holders watching a fake Tesla livestream, including Coinbase customers",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed deepfake video"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Hundreds of Coinbase customers attempted transfers. Coinbase reported blocking $4.7 million in cryptocurrency transfers tied to the scam.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The only readable source is a second-hand Malwarebytes blog post summarizing Coinbase's report of blocking $4.7 million in transfers to a fake Elon Musk livestream giveaway, without primary forensic evidence or Coinbase's own publication.",
+   "summary": "Scammers used an AI-generated likeness of Elon Musk in a fake Tesla livestream that promised to double viewers' cryptocurrency if they sent funds.",
+   "quote": "A fake Tesla livestream used an Elon Musk deepfake to push a crypto scam",
+   "sources": [
+    {
+     "title": "Deepfake Elon Musk nearly costs viewers $4.7 million in crypto",
+     "publisher": "Malwarebytes",
+     "url": "https://www.malwarebytes.com/ja/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
+     "date": "2026-11",
+     "verified_on": "2026-11-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "Coinbase blocks $4.7 million in cryptocurrency transfers linked to deepfake scam",
+     "publisher": "SC Media",
+     "url": "https://www.scworld.com/brief/coinbase-blocks-4-7-million-in-cryptocurrency-transfers-linked-to-deepfake-scam",
+     "date": "2026-11-19",
+     "verified_on": "2026-11-20",
+     "fetch_status": 403,
+     "archive_url": "https://web.archive.org/web/20261120021544/https://www.scworld.com/brief/coinbase-blocks-4-7-million-in-cryptocurrency-transfers-linked-to-deepfake-scam",
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed deepfake video",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "deepfake-video"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "crypto",
+     "individuals"
+    ]
+   }
+  },
+  {
+   "id": "conti-linked-ai-voice-ransomware",
+   "title": "Conti-linked extortion group reportedly impersonated IT support with AI-generated calls",
+   "date": "2026-11",
+   "disclosed": "2026-11-19",
+   "actor": "Unidentified extortion group linked to former Conti members",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Organizations whose staff were targeted by callers impersonating IT support",
+   "ai_role": [
+    "social-engineering",
+    "deepfake"
+   ],
+   "models": [
+    "Unnamed voice clone"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "The group reportedly gained access, stole data and deployed ransomware. Authorities attributed more than $40.5 million in payments to the operation.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Secondary coverage attributes the AI-generated calls to Ukrainian police. The supplied research includes neither a police statement quoted verbatim nor evidence from the calls.",
+   "summary": "Reporting on a November 2026 law-enforcement disruption linked the group to former Conti members and said it used AI-generated calls posing as IT support to gain initial access. The date reflects the month the disruption was reported.",
+   "quote": "A member of the hacking group then posed as an IT support representative and used a custom AI platform to make an automated call to an employee at the victim organization.",
+   "sources": [
+    {
+     "title": "FBI, Ukraine Police Disrupt AI Voice Extortion Group",
+     "publisher": "CISO Voice",
+     "url": "https://cisovoice.com/breaches-vulnerabilities/fbi-ukraine-police-disrupt-ai-voice-extortion-group/",
+     "date": "2026-11-19",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only CISO Voice has reported this operation among the sources found in the 2026-11-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed voice clone",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "voice-clone"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "enterprise-broad"
     ]
    }
   },
@@ -452,7 +885,7 @@
      "publisher": "CERT-In",
      "url": "https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0058&pageid=PUBVLNOTES02&",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -532,7 +965,7 @@
      "publisher": "Kaspersky",
      "url": "https://securelist.com/tr/cyberstrikeai-attacks/121715",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -542,7 +975,7 @@
      "publisher": "Kaspersky",
      "url": "https://securelist.com/cyberstrikeai-attacks/121715/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -601,7 +1034,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/CSA/2026/261112.pdf",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -633,6 +1066,76 @@
    }
   },
   {
+   "id": "gambit-ai-assisted-500k-extortion",
+   "title": "Extortionist uses AI to analyze stolen files and prepare a $500,000 demand",
+   "date": "2026-11",
+   "disclosed": "2026-11-18",
+   "actor": "Unnamed Russian-speaking extortionist",
+   "actor_type": "criminal",
+   "nexus": "Russian-speaking operator",
+   "targets": "An unnamed organization",
+   "ai_role": [
+    "agentic-intrusion",
+    "data-analysis"
+   ],
+   "models": [
+    "PentestCode",
+    "Unnamed AI agents"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "semi-autonomous",
+   "outcome": "After entering through a compromised VPN connection, the actor took domain administrator access, obtained files and used AI to prepare arguments for a $500,000 demand. Payment was unreported.",
+   "confidence": "CONFIRMED",
+   "confidence_reason": "Gambit Security's investigation documented AI use in the intrusion and in analysis of the stolen files for extortion.",
+   "summary": "Gambit Security reported that the extortionist entered through a compromised FortiGate VPN connection, then used PentestCode, an autonomous AI pentesting tool, to enumerate internal systems and obtain domain administrator access, and an AI agent to assess the victim's ability to pay. The incident month reflects the public report because the research gives no attack date.",
+   "quote": "Through a compromised FortiGate VPN connection, the Russian-speaking attacker used PentestCode, an autonomous AI pentesting tool, to enumerate internal systems, reuse credentials, obtain domain administrator access, and discover network storage, virtualization and backup infrastructure, all in a matter of hours. The resulting 2 TB of stolen data included financial documents, corporate records, executive emails, and device backups.",
+   "sources": [
+    {
+     "title": "AI-powered cyber extortion",
+     "publisher": "Gambit Security",
+     "url": "https://gambit.security/blog-posts/ai-powered-cyber-extortion",
+     "date": "2026-11-18",
+     "verified_on": "2026-11-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "PentestCode",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "harness"
+     },
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "PentestCode"
+     ],
+     "kind": "custom",
+     "note": "Named in the reporting; who built it is not reported."
+    },
+    "countries": [
+     "RU"
+    ],
+    "country_basis": "language-or-infrastructure",
+    "sectors": [
+     "unknown"
+    ]
+   }
+  },
+  {
    "id": "gitbook-ai-agent-intrusion-2026",
    "title": "GitBook discloses an attack by AI agents exposing infrastructure credentials",
    "date": "2026-11",
@@ -659,7 +1162,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/gitbook-ai-agent-attack/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -717,7 +1220,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -748,6 +1251,183 @@
    }
   },
   {
+   "id": "kerala-sitharaman-deepfake-investment-fraud",
+   "title": "Kerala businessman reportedly lost ₹1.45 crore in a deepfake investment scam",
+   "date": "2026-11",
+   "disclosed": "2026-11-23",
+   "actor": "Unidentified scammers",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "A businessman in Kerala, India",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed deepfake video"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "The businessman reportedly lost about ₹1.45 crore.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Press reporting describes an AI-generated video and a specific loss, but the supplied summary provides no primary statement or technical evidence establishing AI use.",
+   "summary": "A video reportedly generated with AI impersonated India’s finance minister, Nirmala Sitharaman, and promoted a fraudulent investment platform. The supplied research gives the article’s update date and leaves the attack date unspecified.",
+   "quote": "According to reports, the businessman from Kozhikode came across an AI-generated video featuring Union Finance Minister Nirmala Sitharaman promising attractive returns through an online investment platform on Facebook. Convinced, he clicked on a link accompanying the video and followed the instructions provided by the people operating the platform.",
+   "sources": [
+    {
+     "title": "Cybercriminals, deepfakes and investment scams",
+     "publisher": "The Indian Express",
+     "url": "https://indianexpress.com/article/technology/cybercriminals-deepfakes-investment-scams-cyber-fraud-10972682/",
+     "date": "2026-11-23",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only The Indian Express has reported this operation among the sources found in the 2026-11-24 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed deepfake video",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "deepfake-video"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
+   "id": "kolkata-finance-minister-deepfake-investment-fraud",
+   "title": "Altered video of India's finance minister used in Kolkata investment fraud",
+   "date": "2026-11",
+   "disclosed": "2026-11-21",
+   "actor": "Unknown investment fraudsters",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "A 70-year-old man in Kolkata",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed deepfake video"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "The victim was drawn into a fraudulent investment scheme and reportedly lost money.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Secondary reporting describes an altered video in an AI-enabled scam, without providing the video or evidence establishing how it was made.",
+   "summary": "The report describes a fraudulent investment scheme that used an altered video of India's finance minister to lure a Kolkata resident. The date field reflects the reporting month.",
+   "quote": "The victim watched a video featuring Union Finance Minister Nirmala Sitharaman that had been altered using artificial intelligence to endorse the fraud.",
+   "sources": [
+    {
+     "title": "Kolkata cyber frauds steal over 18 lakh rupees using artificial intelligence",
+     "publisher": "Financial Times Media Intelligence",
+     "url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
+     "date": "2026-11-21",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Financial Times Media Intelligence has reported this operation among the sources found in the 2026-11-22 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed deepfake video",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "deepfake-video"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
+   "id": "kolkata-relative-voice-clone-fraud",
+   "title": "Caller reportedly cloned a relative's voice in ₹2.2 lakh Kolkata fraud",
+   "date": "2026-11",
+   "disclosed": "2026-11-21",
+   "actor": "Unknown caller",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "A 44-year-old woman in Kolkata",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed voice clone"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "The victim reportedly lost ₹2.2 lakh.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The report describes voice cloning without supplying a recording, investigative evidence or a detailed on-record account.",
+   "summary": "A caller reportedly impersonated the victim's relative with a cloned voice. This was reported alongside a separate investment scam. The date field reflects the reporting month.",
+   "quote": "In the second incident, a 44-year-old woman lost 2.20 lakh rupees after scammers impersonated her relative using a cloned voice.",
+   "sources": [
+    {
+     "title": "Kolkata cyber frauds steal over 18 lakh rupees using artificial intelligence",
+     "publisher": "Financial Times Media Intelligence",
+     "url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
+     "date": "2026-11-21",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Financial Times Media Intelligence has reported this operation among the sources found in the 2026-11-22 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed voice clone",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "voice-clone"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
    "id": "leaky-castle-llm-exfiltrated-data-analysis-2026",
    "title": "PRC contractor LEAKY CASTLE uses LLMs to analyze and translate exfiltrated data into intelligence reports",
    "date": "2026-11",
@@ -774,7 +1454,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -837,7 +1517,7 @@
      "url": "https://www.scworld.com/brief/autonomous-ai-agent-executes-multi-week-cyberattack-on-european-telecommunications-provider",
      "date": "2026-11-09",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261110151249/https://www.scworld.com/brief/autonomous-ai-agent-executes-multi-week-cyberattack-on-european-telecommunications-provider",
      "primary": false,
@@ -872,6 +1552,79 @@
    }
   },
   {
+   "id": "phantom-inc-gentlemen-ransomware-intrusions",
+   "title": "INC and The Gentlemen affiliates used Phantom AI agents in intrusions and extortion",
+   "date": "2026-11",
+   "disclosed": "2026-11-23",
+   "actor": "Affiliates of INC and The Gentlemen",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Organizations whose identities are unspecified in the supplied reporting",
+   "ai_role": [
+    "recon",
+    "ops-automation",
+    "agentic-intrusion",
+    "data-analysis"
+   ],
+   "models": [
+    "Unnamed commercial LLMs"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "semi-autonomous",
+   "outcome": "The affiliates used AI agents during intrusions to support reconnaissance, generate commands, triage stolen data and prepare extortion. The reporting supplied no victim count or payment outcome.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Secondary reporting describes findings from exposed infrastructure and gives specific examples of AI use. The supplied research does not include a primary investigation or reproduce the underlying artifacts.",
+   "summary": "The affiliates used the Phantom framework with OpenCode and commercial language models. Operators directed and approved the agents’ activity. The date field uses the disclosure month because the supplied reporting gives no attack date.",
+   "quote": "The attackers ran intrusion campaigns through OpenCode, an open source AI coding agent, using commercial models including Anthropic's Claude and Moonshot AI's Kimi K3. Access came through OpenRouter, an API key gateway, rather than directly from the labs.",
+   "sources": [
+    {
+     "title": "Ransomware Affiliates Spent $23,000 on AI APIs. Labs Stayed Silent.",
+     "publisher": "CIO Monitor",
+     "url": "https://ciomonitor.com/articles/ransomware-affiliates-spent-23-000-on-ai-apis-labs-stayed-silent",
+     "date": "2026-11-23",
+     "verified_on": "2026-12-08",
+     "fetch_status": 403,
+     "archive_url": "https://web.archive.org/web/20261208200949/https://ciomonitor.com/articles/ransomware-affiliates-spent-23-000-on-ai-apis-labs-stayed-silent",
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "Exposed Infrastructure Reveals How Ransomware Affiliates Used AI Agents to Execute Intrusions",
+     "publisher": "MorningStar Security",
+     "url": "https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions",
+     "date": "2026-11-23",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "archive_url": "https://web.archive.org/web/20261208201040/https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions",
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed commercial LLMs",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "Phantom",
+      "OpenCode"
+     ],
+     "kind": "custom"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "unknown"
+    ]
+   }
+  },
+  {
    "id": "sdny-ai-executive-impersonation-129m-2026",
    "title": "DOJ SDNY indicts three over AI voice and image impersonation of executives and lawyers that cost companies $129M",
    "date": "2026-11",
@@ -901,7 +1654,7 @@
      "publisher": "US Department of Justice",
      "url": "https://www.justice.gov/index.php/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -911,7 +1664,7 @@
      "publisher": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2026/nov/06/ai-ceo-impersonation-theft",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -976,7 +1729,7 @@
      "url": "https://www.cloudsek.com/blog/off-the-rails-inside-an-exposed-silent-lynx-server",
      "date": "2026-11-11",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -986,7 +1739,7 @@
      "publisher": "The Record",
      "url": "https://therecord.media/kazakhstan-hackers-central-asia",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -1050,7 +1803,7 @@
      "url": "https://www.coalitioninc.com/blog/security-labs/cyber-criminals-left-ai-hacking-tools-open-internet",
      "date": "2026-11-06",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1098,7 +1851,7 @@
    "id": "vapor-panda-artex-global-espionage",
    "title": "Vapor Panda uses ARTEX and DeepSeek against more than 200 organizations",
    "date": "2026-10-17",
-   "disclosed": "2026-10-29",
+   "disclosed": "2026-10-30",
    "actor": "Vapor Panda",
    "actor_type": "nation-state",
    "nexus": "China",
@@ -1125,7 +1878,7 @@
      "url": "https://www.nbcnews.com/tech/security/china-linked-hackers-used-ai-target-200-organizations-crowdstrike-says-rcna606343",
      "date": "2026-10-30",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -1134,7 +1887,7 @@
      "publisher": "CyberScoop",
      "url": "https://cyberscoop.com/china-vapor-panda-agentic-ai-artex-campaign-crowdstrike/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -1144,7 +1897,7 @@
      "publisher": "CrowdStrike",
      "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -1206,7 +1959,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/123-reg-ai-cyberattack-customer-data/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -1233,6 +1986,65 @@
     "country_basis": "none",
     "sectors": [
      "technology"
+    ]
+   }
+  },
+  {
+   "id": "apereo-cas-llm-assisted-compromise-campaign",
+   "title": "Human-guided LLM agent linked to three Apereo CAS compromises",
+   "date": "2026-10",
+   "disclosed": "2026-12-07",
+   "actor": "Unidentified actor",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "A U.S. logistics company, a multinational insurance company and a U.S. insurance company running Apereo CAS",
+   "ai_role": [
+    "agentic-intrusion",
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "inferred",
+   "autonomy": "semi-autonomous",
+   "outcome": "CrowdStrike observed three successive Apereo CAS compromises between October 4 and October 9, 2026.",
+   "confidence": "STRONG",
+   "confidence_reason": "CrowdStrike observed the compromises and assessed that an agent generated and executed most commands, with human intervention at key stages.",
+   "summary": "CrowdStrike linked three successive Apereo CAS compromises to a single campaign in which a human operator guided an LLM agent or agentic framework.",
+   "quote": "In all three incidents, the operator almost certainly relied on an LLM-enabled agentic framework to generate and execute most commands, with human intervention at key phase transitions.",
+   "sources": [
+    {
+     "title": "CrowdStrike Observed LLM-Assisted Campaign Against Apereo CAS",
+     "publisher": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+     "date": "2026-12-07",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only CrowdStrike has reported this operation among the sources found in the 2026-12-08 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "finance",
+     "enterprise-broad"
     ]
    }
   },
@@ -1266,7 +2078,7 @@
      "publisher": "Amazon",
      "url": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1331,7 +2143,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1817/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -1392,7 +2204,7 @@
      "url": "https://unit42.paloaltonetworks.com/ai-assisted-cybercrime-analysis/?ref=explainx",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1452,7 +2264,7 @@
      "publisher": "ReliaQuest",
      "url": "https://reliaquest.com/blog/threat-spotlight-how-ai-agents-turned-one-exposed-endpoint-into-a-server-takeover/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1511,7 +2323,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1579,7 +2391,7 @@
      "date": "2026-10-22",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1657,7 +2469,7 @@
      "publisher": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1715,7 +2527,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/chatgpt-feature-clickfix-trojan/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -1774,7 +2586,7 @@
      "publisher": "Elastic Security Labs",
      "url": "https://www.elastic.co/blog/how-attackers-target-banks",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1839,7 +2651,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/claudefix-shared-claude-chats/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -1898,7 +2710,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1959,7 +2771,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/divd-zammad-agentic-ai-attack/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -2017,7 +2829,7 @@
      "publisher": "NL Times",
      "url": "https://nltimes.nl/2026/10/21/police-arrest-two-suspects-ai-powered-bank-fraud-cost-victims-eu380000",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2078,7 +2890,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2144,7 +2956,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2154,7 +2966,7 @@
      "publisher": "CyberScoop",
      "url": "https://cyberscoop.com/google-fully-automated-ai-cyberattack/",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -2210,7 +3022,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/iwai-cosmo-securities-ai-attack/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -2268,7 +3080,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2328,7 +3140,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2386,7 +3198,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/jinx-2401-llm-hijacking-aws/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -2444,7 +3256,7 @@
      "publisher": "JPCERT/CC",
      "url": "https://blogs.jpcert.or.jp/en/2026/10/web_api_attacks.html",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2501,7 +3313,7 @@
      "publisher": "Group-IB",
      "url": "https://www.group-ib.com/media-center/press-releases/operation-killswitch-killsec/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2558,7 +3370,7 @@
      "publisher": "The Register",
      "url": "https://assets.theregister.com/2026/10/30/202617/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2614,7 +3426,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/ngate-variant-trojanized-nfc-app/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2624,7 +3436,7 @@
      "publisher": "ESET",
      "url": "https://www.welivesecurity.com/en/eset-research/new-ngate-variant-hides-in-a-trojanized-nfc-payment-app/",
      "date": "2026-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -2681,7 +3493,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2747,7 +3559,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2809,7 +3621,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2868,7 +3680,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/purpledelta-nk-it-worker-ai-personas/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2878,7 +3690,7 @@
      "publisher": "Recorded Future",
      "url": "https://www.recordedfuture.com/research/purpledelta-fraudulent-employment-operations",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -2934,7 +3746,7 @@
      "publisher": "Railway",
      "url": "https://blog.railway.com/p/incident-report-october-security-incident",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2991,7 +3803,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/rathat-ai-c2-panel-maas/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -3023,6 +3835,68 @@
    }
   },
   {
+   "id": "rhysida-affiliate-opencode-operation",
+   "title": "Rhysida affiliate used OpenCode in its attack workflow",
+   "date": "2026-10",
+   "disclosed": "2026-11-29",
+   "actor": "Rhysida ransomware affiliate",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Organisations in the United States, Europe, India, Brazil and Indonesia, including Brazil's Tribunal de Justiça de Minas Gerais",
+   "ai_role": [
+    "recon",
+    "ops-automation"
+   ],
+   "models": [
+    "OpenCode"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "assist",
+   "outcome": "CloudSEK recovered operational handover files used to preserve context between agent sessions. The supplied research gives no victim-specific impact.",
+   "confidence": "CONFIRMED",
+   "confidence_reason": "CloudSEK investigated the affiliate's exposed server and identified OpenCode handover files documenting its use in the operation.",
+   "summary": "A Rhysida affiliate used the OpenCode coding agent to run parts of the operation, keeping handover files so agent sessions could resume work. CloudSEK documents the operator mapping the Tribunal de Justiça de Minas Gerais in early October 2026 and published its findings on 29 November 2026.",
+   "quote": "The operator used OpenCode, an open-source AI coding agent, to run parts of the operation, keeping structured handover files so that agent sessions could resume work.",
+   "sources": [
+    {
+     "title": "Rhysida Ransomware: AI-Assisted Cyberattacks",
+     "publisher": "CloudSEK",
+     "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+     "date": "2026-11-29",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only CloudSEK has reported this operation among the sources found in the 2026-12-08 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "OpenCode",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "coding-agent"
+     }
+    ],
+    "model_named": true,
+    "harness": {
+     "used": true,
+     "names": [
+      "OpenCode"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "education",
+     "healthcare",
+     "government"
+    ]
+   }
+  },
+  {
    "id": "search-ad-phishing-gcp-billing-llmjacking-2026",
    "title": "Search-ad phishing hijacks cloud billing accounts for Gemini API usage",
    "date": "2026-10",
@@ -3050,7 +3924,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/wiz-llmjacking-cloud-billing-ads/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3060,7 +3934,7 @@
      "publisher": "Wiz",
      "url": "https://www.wiz.io/blog/from-phishing-to-llmjacking",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -3116,7 +3990,7 @@
      "publisher": "ThaiCERT",
      "url": "https://www.thaicert.or.th/en/2026/10/28/south-korean-police-arrest-former-pentester-accused-of-using-artex-ai-to-attack-more-than-90-organizations-and-steal-8-2-million-records/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3126,7 +4000,7 @@
      "publisher": "Korea JoongAng Daily",
      "url": "https://www.koreajoongangdaily.com/korea/seven-arrested-for-using-generative-ai-to-hack-90-organizations/12938493",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -3186,7 +4060,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3196,7 +4070,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1781/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -3258,7 +4132,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/storm-3168-agentic-azure-attacks/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -3316,7 +4190,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3374,7 +4248,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/uat-11985-taiwan-aitm-phishing/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3384,7 +4258,7 @@
      "publisher": "Cisco Talos",
      "url": "https://blog.talosintelligence.com/uat-11985/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -3439,7 +4313,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/unit42-ai-espionage-gov-linux/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3449,7 +4323,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/ai-campaign-targets-linux-infrastructure/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -3505,7 +4379,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/ai-tool-use-targeting-latam-orgs",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3561,7 +4435,7 @@
      "publisher": "WIRED",
      "url": "https://www.wired.com/story/kernel-panic-volta-autodoxer-ai-infostealer-malware/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3617,7 +4491,7 @@
      "publisher": "Wiz",
      "url": "https://www.wiz.io/blog/anatomy-of-ai-driven-cloud-attacks",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3674,7 +4548,7 @@
      "publisher": "Zscaler",
      "url": "https://www.zscaler.com/blogs/security-research/inside-global-ai-assisted-hacking-campaign",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3742,7 +4616,7 @@
      "url": "https://techwireasia.com/2026/10/ai-agents-cyberattacks-company-websites/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3751,7 +4625,7 @@
      "title": "Inside Cairn",
      "publisher": "NorForge",
      "url": "https://norforge.com/blog/inside_cairn",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -3826,7 +4700,7 @@
      "date": "2026-09-15",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3892,7 +4766,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -3963,7 +4837,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4038,7 +4912,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4108,7 +4982,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4118,7 +4992,7 @@
      "publisher": "AI Risk Wire",
      "url": "https://airiskwire.com/incidents/ai-cyberattacks?page=2",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -4184,7 +5058,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4252,7 +5126,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4325,7 +5199,7 @@
      "date": "2026-09-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4392,7 +5266,7 @@
      "date": "2026-09-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4402,7 +5276,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
      "date": "2026-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -4480,7 +5354,7 @@
      "date": "2026-09-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4557,7 +5431,7 @@
      "date": "2026-09-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4623,7 +5497,7 @@
      "date": "2026-09-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4688,7 +5562,7 @@
      "date": "2026-09-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4698,7 +5572,7 @@
      "publisher": "Push Security",
      "url": "https://pushsecurity.com/blog/inside-criminal-phishing-panel/",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -4761,7 +5635,7 @@
      "publisher": "SecurityWeek",
      "url": "https://www.securityweek.com/first-agentic-ai-data-breach-reported-to-spanish-regulator/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -4818,7 +5692,7 @@
      "publisher": "Symantec",
      "url": "https://www.security.com/threat-intelligence/ai-assisted-attack-us-retailer",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4851,7 +5725,7 @@
    "id": "artex-south-korean-bank-intrusions",
    "title": "Operator uses ARTEX and multiple models to breach South Korean financial institutions",
    "date": "2026-09",
-   "disclosed": "2026-10-07",
+   "disclosed": "2026-10-20",
    "actor": "Unnamed Chinese-speaking, financially motivated operator",
    "actor_type": "criminal",
    "nexus": null,
@@ -4878,7 +5752,7 @@
      "url": "https://flare.io/learn/resources/blog/ai-models-cybercrime-quantitative-analysis",
      "date": "2026-10-20",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -4889,7 +5763,7 @@
      "url": "https://www.securityweek.com/china-apt-uses-ai-pentest-tool-artex-in-connectwise-attacks/",
      "date": "2026-10-23",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -4898,8 +5772,9 @@
      "publisher": "CSIS",
      "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
-     "fetch_status": 200,
+     "verified_on": "2026-11-20",
+     "fetch_status": 403,
+     "archive_url": "https://web.archive.org/web/20261118165249/https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
      "primary": false
     },
     {
@@ -4907,7 +5782,7 @@
      "publisher": "Censys",
      "url": "https://censys.com/blog/artex-agentic-asbestos/",
      "date": "2026-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -4916,7 +5791,7 @@
      "publisher": "Recorded Future",
      "url": "https://www.recordedfuture.com/blog/tag-217-artex-south-korean-banks",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -4924,7 +5799,7 @@
      "title": "Unknown threat actor uses ARTEX to target South Korean finance",
      "publisher": "CrowdStrike",
      "url": "https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -5004,7 +5879,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5064,7 +5939,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1748/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -5124,7 +5999,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/anthropic-gtg-30006-iran-tooling/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -5134,7 +6009,7 @@
      "publisher": "Anthropic",
      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
      "date": "2026-09-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -5192,7 +6067,7 @@
      "publisher": "Anthropic",
      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5251,7 +6126,7 @@
      "publisher": "RTHK",
      "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/en/component/k2/1868796-20260904.htm",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -5283,6 +6158,66 @@
    }
   },
   {
+   "id": "lara-beazley-customer-intrusion",
+   "title": "LARA multi-agent harness used in a Beazley customer intrusion",
+   "date": "2026-09",
+   "disclosed": "2026-11-19",
+   "actor": "Unknown",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "An unnamed Beazley customer",
+   "ai_role": [
+    "agentic-intrusion"
+   ],
+   "models": [
+    "LARA"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "semi-autonomous",
+   "outcome": "The attackers obtained a service-account credential, moved laterally and stole data.",
+   "confidence": "CONFIRMED",
+   "confidence_reason": "Beazley Security Labs investigated the customer intrusion and documented the LARA harness's recorded activity during the operation.",
+   "summary": "A multi-agent harness called LARA conducted much of a September intrusion. After initial attempts failed, the agents gained access through a custom .NET application and the intrusion progressed to data theft. The underlying model was not identified in the supplied research.",
+   "quote": "In September 2026, Beazley Security investigated an incident and quickly determined the attack was being conducted by a multi-agent AI harness. During the investigation, the team recovered a portion of the harness’s memory (.md) files.",
+   "sources": [
+    {
+     "title": "LARA: What an AI Attack Harness Wrote Down",
+     "publisher": "Beazley Security Labs",
+     "url": "https://labs.beazley.security/articles/lara-what-an-ai-attack-harness-wrote-down",
+     "date": "2026-11-19",
+     "verified_on": "2026-12-08",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Beazley Security Labs has reported this operation among the sources found in the 2026-11-22 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "LARA",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "LARA"
+     ],
+     "kind": "custom",
+     "note": "Named in the reporting; who built it is not reported."
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "unknown"
+    ]
+   }
+  },
+  {
    "id": "papercut-ai-exploit-development-2026",
    "title": "GreyNoise: actor uses hundreds of AI agents to develop and test PaperCut exploits",
    "date": "2026-09",
@@ -5310,7 +6245,7 @@
      "publisher": "Risky Business",
      "url": "https://risky.biz/risky-bulletin-anthropic-agents-went-hacking-again/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -5371,7 +6306,7 @@
      "url": "https://mcscope.github.io/Alignment-Incident-Database/incidents/AID-2026-0122/",
      "date": "2026-10-20",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -5381,7 +6316,7 @@
      "publisher": "Group-IB",
      "url": "https://www.group-ib.com/blog/hastalamuerte-gentlemen-raas-ttps/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -5389,7 +6324,7 @@
      "title": "INC and The Gentlemen ransomware: AI infrastructure exposed",
      "publisher": "SOCRadar",
      "url": "https://socradar.io/blog/inc-gentlemen-ransomware-ai-infrastructure/",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261116180402/https://socradar.io/blog/inc-gentlemen-ransomware-ai-infrastructure/",
      "primary": true
@@ -5455,7 +6390,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5515,7 +6450,7 @@
      "publisher": "Hunt.io",
      "url": "https://hunt.io/blog/chinese-operator-secflow-claude-qwen-deepseek-asia",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5584,7 +6519,7 @@
      "publisher": "Focus Taiwan",
      "url": "https://focustaiwan.tw/society/202609020019",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -5619,7 +6554,7 @@
    "id": "unit42-ai-assisted-intrusion-investigation-2026",
    "title": "Attacker says AI agents ran an enterprise intrusion that Unit 42 investigated",
    "date": "2026-09",
-   "disclosed": "2026-09-02",
+   "disclosed": "2026-09",
    "actor": "Unidentified extortion actor",
    "actor_type": "criminal",
    "nexus": null,
@@ -5647,7 +6582,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/ai-assisted-cyber-attack-inside-a-unit-42-investigation/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5706,7 +6641,7 @@
      "publisher": "Datadog Security Labs",
      "url": "https://securitylabs.datadoghq.com/articles/attacker-infrastructure-but-vibe-coded/",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5763,7 +6698,7 @@
      "publisher": "CloudSEK",
      "url": "https://www.cloudsek.com/blog/ai-agent-driven-offensive-operation-crypto-wallet-credential-compromise",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5820,7 +6755,7 @@
      "publisher": "Sysdig",
      "url": "https://www.sysdig.com/blog/jadepuffer-evolves-the-agentic-threat-actor-deploys-ransomware-built-to-destroy-ai-models",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -5877,7 +6812,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/metr-api-key-theft-600k-credits/",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -5937,7 +6872,7 @@
      "publisher": "Rapid7",
      "url": "https://www.rapid7.com/blog/post/tr-operation-asterix-crypto-fraud-vishing-phishing/",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6004,7 +6939,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/",
      "date": "2026-10-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6064,7 +6999,7 @@
      "publisher": "Elastic Security Labs",
      "url": "https://www.elastic.co/security-labs/mexican-banking-fraud-scmbanker-ref6045",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6122,7 +7057,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/CSA/2026/260819.pdf",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6132,7 +7067,7 @@
      "publisher": "CISA",
      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-231a",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -6187,8 +7122,9 @@
      "publisher": "CSIS",
      "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
-     "fetch_status": 200,
+     "verified_on": "2026-11-20",
+     "fetch_status": 403,
+     "archive_url": "https://web.archive.org/web/20261118165249/https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
      "primary": false,
      "quote_found": true,
      "aggregator_only": true
@@ -6247,7 +7183,7 @@
      "publisher": "Sysdig",
      "url": "https://www.sysdig.com/blog/agentic-threat-actor-hits-the-orchestration-plane-ai-agent-driven-container-escape",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6280,7 +7216,7 @@
    "id": "eleven-nation-alert-dprk-realtime-deepfake-2026",
    "title": "Eleven nations warn DPRK IT workers use real-time deepfakes in interviews",
    "date": "2026-07-31",
-   "disclosed": "2026-07-31",
+   "disclosed": "2026-08-02",
    "activity": "2026",
    "actor": "North Korean IT workers",
    "actor_type": "nation-state",
@@ -6309,7 +7245,7 @@
      "date": "2026-08-02",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -6319,7 +7255,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/CSA/2026/260731.pdf",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -6378,7 +7314,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6442,7 +7378,7 @@
      "date": "2026-10-06",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261029092102/https://socradar.io/blog/cyberxero-ai-iab-ukraine-critical-infrastructure/",
      "primary": true,
@@ -6513,7 +7449,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6571,7 +7507,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendaisecurity.com/en-us/resources-insights/deep-research/2026-h1-apt-report-how-apts-are-weaponizing-trust-in-the-age-of-ai",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6631,7 +7567,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/PSA/2026/PSA260720",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6696,7 +7632,7 @@
      "date": "2026-09-22",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -6706,7 +7642,7 @@
      "publisher": "SecurityWeek",
      "url": "https://www.securityweek.com/AI-Powered-Campaign-Targets-Hundreds-of-Online-Retailers/",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -6714,7 +7650,7 @@
      "title": "Autonomous AI agents hit online retailers at $25 a company",
      "publisher": "Gambit Security",
      "url": "https://gambit.security/blog-posts/autonomous-ai-agents-online-retailers-25-a-company",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -6805,7 +7741,7 @@
      "publisher": "Hunt.io",
      "url": "https://hunt.io/blog/chinese-operators-claude-deepseek-government-intrusion",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6815,7 +7751,7 @@
      "publisher": "Darktrace",
      "url": "https://www.darktrace.com/blog/ai-assisted-attacks-still-leave-a-behavioral-trace",
      "date": "2026-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -6879,7 +7815,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6943,7 +7879,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/CSA/2026/260723.pdf",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7003,7 +7939,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1596/",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -7066,7 +8002,7 @@
      "date": "2026-10-21",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7127,7 +8063,7 @@
      "publisher": "CyberScoop",
      "url": "https://cyberscoop.com/near-autonomous-ai-attack-government-target-taiwan/",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7137,15 +8073,16 @@
      "publisher": "CSIS",
      "url": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
-     "fetch_status": 200,
+     "verified_on": "2026-11-20",
+     "fetch_status": 403,
+     "archive_url": "https://web.archive.org/web/20261118165249/https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
      "primary": false
     },
     {
      "title": "Inside a multi-agent AI framework used to compromise government entities in Asia",
      "publisher": "Dream",
      "url": "https://www.dreamgroup.com/blog/inside-a-multi-agent-ai-framework-used-to-compromise-government-entities-in-asia",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -7208,7 +8145,7 @@
      "publisher": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/hermes-ai-agent-used-to-automate-attack-on-thai-finance-ministry/",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7217,7 +8154,7 @@
      "title": "Thailand's Ministry of Finance targeted with Hermes AI agent running unattended",
      "publisher": "Hunt.io",
      "url": "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -7274,7 +8211,7 @@
      "publisher": "Security Affairs",
      "url": "https://securityaffairs.com/195486/ai/tuxbot-v3-the-iot-botnet-built-with-ai-bugs-disclaimers-and-all.html",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7283,7 +8220,7 @@
      "title": "TuxBot v3: inside an IoT botnet framework with LLM-assisted development",
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/tuxbot-v3-evolution-iot-botnet/",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -7342,7 +8279,7 @@
      "date": "2026-07-21",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7405,7 +8342,7 @@
      "date": "2026-07-08",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261113094304/https://www.huntress.com/blog/ai-coded-malware-vibe-coding-active-directory",
      "primary": true,
@@ -7464,7 +8401,7 @@
      "publisher": "Gambit Security",
      "url": "https://gambit.security/ai-across-the-intrusion-lifecycle",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7523,7 +8460,7 @@
      "publisher": "Expel",
      "url": "https://expel.com/blog/inside-lazarus-how-north-korea-uses-ai-to-industrialize-attacks-on-developers/",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7582,7 +8519,7 @@
      "publisher": "Hong Kong Government",
      "url": "https://www.info.gov.hk/gia/general/202606/03/P2026060300535.htm",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7645,7 +8582,7 @@
      "date": "2026-07-02",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7655,7 +8592,7 @@
      "publisher": "Infosecurity Magazine",
      "url": "https://www.infosecurity-magazine.com/news/researchers-first-agentic/",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -7664,7 +8601,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendmicro.com/en_us/research/26/g/autonomous-ransomware.html",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -7673,7 +8610,7 @@
      "publisher": "Sysdig",
      "url": "https://www.sysdig.com/blog/jadepuffer-agentic-ransomware-for-automated-database-extortion",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -7732,7 +8669,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/aikido-jetbrains-ai-key-theft/",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -7791,7 +8728,7 @@
      "publisher": "Krebs on Security",
      "url": "https://krebsonsecurity.com/2026/06/hackers-used-metas-ai-support-bot-to-seize-instagram-accounts/",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7849,7 +8786,7 @@
      "publisher": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/ai-built-ransomware-toolkit-automates-edr-evasion-ad-discovery/",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7905,7 +8842,7 @@
      "publisher": "Proofpoint",
      "url": "https://www.proofpoint.com/us/blog/threat-insight/ta4922-suspected-chinese-crime-group-going-global",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7964,7 +8901,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8024,7 +8961,7 @@
      "publisher": "Zenity",
      "url": "https://zenity.io/blog/real-world-ai-infrastructure-attacks-honeypots",
      "date": "2026-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8088,7 +9025,7 @@
      "date": "2026-05-11",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8155,7 +9092,7 @@
      "date": "2026-05-11",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8241,7 +9178,7 @@
      "date": "2026-05-11",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8307,7 +9244,7 @@
      "date": "2026-05-11",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8319,7 +9256,7 @@
      "date": "2026-02-19",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -8381,7 +9318,7 @@
      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     },
@@ -8391,7 +9328,7 @@
      "url": "https://www.wired.com/story/ai-guardrails-arent-stopping-criminal-hackers/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -8402,7 +9339,7 @@
      "url": "https://www.cybersecuritydive.com/news/agentic-ai-cyberattacks-harnesses-crowdstrike/833714/",
      "date": "2026-10-22",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -8485,7 +9422,7 @@
      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     },
@@ -8495,7 +9432,7 @@
      "url": "https://www.wired.com/story/ai-guardrails-arent-stopping-criminal-hackers/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -8575,7 +9512,7 @@
      "publisher": "WithSecure",
      "url": "https://www.withsecure.com/en/resources-hub/w-labs/greyvibe/",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8646,7 +9583,7 @@
      "publisher": "Dexerto",
      "url": "https://www.dexerto.com/entertainment/x-user-tricks-grok-into-sending-them-200000-in-crypto-using-morse-code-3361036/",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -8706,7 +9643,7 @@
      "date": "2026-05-11",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8718,7 +9655,7 @@
      "date": "2026-09-15",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -8775,7 +9712,7 @@
      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8838,7 +9775,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/PSA/2026/PSA260521",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8895,7 +9832,7 @@
      "publisher": "Sysdig",
      "url": "https://www.sysdig.com/blog/ai-agent-at-the-wheel-how-an-attacker-used-llms-to-move-from-a-cve-to-an-internal-database-in-4-pivots",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8951,7 +9888,7 @@
      "publisher": "The Hacker News",
      "url": "https://thehackernews.com/2026/05/iranian-hackers-deploy-minifast-and.html",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261115231314/https://thehackernews.com/2026/05/iranian-hackers-deploy-minifast-and.html",
      "primary": false,
@@ -9012,7 +9949,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1534/",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -9073,7 +10010,7 @@
      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/",
      "date": "2026-10-21",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9137,7 +10074,7 @@
      "publisher": "Singapore Police Force",
      "url": "https://www.police.gov.sg/media-hub/news/2026/05/20260516_footage_from_zoom_video_conference_involving_impersonation_of_senior_government_officials",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9194,7 +10131,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/04/06/ai-enabled-device-code-phishing-campaign-april-2026/",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9204,7 +10141,7 @@
      "publisher": "AI Adoption",
      "url": "https://aiadoption.org/record/ai-powered-cyber-attacks/",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -9261,7 +10198,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1661/",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -9270,7 +10207,7 @@
      "title": "Aurora ransomware targets ESXi, abuses Cursor Agent for exploitation",
      "publisher": "Gambit Security",
      "url": "https://gambit.security/blog-posts/aurora-ransomware-targets-esxi-abuses-cursor-agent-for-exploitation",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -9335,7 +10272,7 @@
      "publisher": "Sekoia",
      "url": "https://www.sekoia.com/blog/eviltokens-an-ai-augmented-phishing-as-a-service-for-automating-bec-fraud-part-2",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9397,7 +10334,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9471,7 +10408,7 @@
      "date": "2026-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9538,7 +10475,7 @@
      "publisher": "ReversingLabs",
      "url": "https://www.reversinglabs.com/blog/claude-promptmink-malware-crypto",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9596,7 +10533,7 @@
      "publisher": "Wiz",
      "url": "https://www.wiz.io/blog/six-accounts-one-actor-inside-the-prt-scan-supply-chain-campaign",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9652,7 +10589,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendmicro.com/en/research/26/e/vibe-hacking-two-ai-augmented-campaigns-target-government-and-financial-sectors-in-latin-america.html",
      "date": "2026-05-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9708,7 +10645,7 @@
      "publisher": "Cisco Talos",
      "url": "https://blog.talosintelligence.com/ir-trends-q1-2026/",
      "date": "2026-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9765,7 +10702,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/ai-built-clickfix-smartrat/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -9775,7 +10712,7 @@
      "publisher": "Zscaler",
      "url": "https://www.zscaler.com/blogs/security-research/clickfix-campaign-generated-ai-delivers-smartrat",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -9835,7 +10772,7 @@
      "date": "2026-03-06",
      "kind": "secondary",
      "verified": false,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20260513201813/https://www.darkreading.com/cyberattacks-data-breaches/nation-state-actor-ai-malware-assembly-line",
      "primary": false,
@@ -9846,8 +10783,9 @@
      "publisher": "Bitdefender",
      "url": "https://www.bitdefender.com/en-us/blog/businessinsights/apt36-nightmare-vibeware",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
+     "archive_url": "https://web.archive.org/web/20261109153001/https://www.bitdefender.com/en-us/blog/businessinsights/apt36-nightmare-vibeware",
      "primary": false
     }
    ],
@@ -9904,7 +10842,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendmicro.com/en_us/research/26/g/actor-behind-patriot-bait-used-ai-to-deploy-c2-botnet.html",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9962,7 +10900,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/03/06/ai-as-tradecraft-how-threat-actors-operationalize-ai/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -9972,7 +10910,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/microsoft-coral-sleet-agentic/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -10031,7 +10969,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1421/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -10089,7 +11027,7 @@
      "publisher": "ReliaQuest",
      "url": "https://reliaquest.com/blog/threat-spotlight-deepload-malware-pairs-clickfix-delivery-with-ai-generated-evasion",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10146,7 +11084,7 @@
      "publisher": "Zscaler",
      "url": "https://www.zscaler.com/blogs/security-research/dust-specter-apt-targets-government-officials-iraq",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10205,7 +11143,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/unit42-gpt4-gated-sliver-dropper/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -10215,7 +11153,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://unit42.paloaltonetworks.com/ai-use-in-malware/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -10272,7 +11210,7 @@
      "publisher": "StepSecurity",
      "url": "https://www.stepsecurity.io/blog/hackerbot-claw-github-actions-exploitation",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10282,7 +11220,7 @@
      "publisher": "Datadog Security Labs",
      "url": "https://www.datadoghq.com/blog/engineering/stopping-hackerbot-claw-with-bewaire/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     },
@@ -10291,7 +11229,7 @@
      "publisher": "Pillar Security",
      "url": "https://www.pillar.security/blog/hackerbot-claw-adversarial-agent-targets-top-github-repos",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -10348,7 +11286,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/hp-wolf-vibe-hacking-2026/",
      "date": "2026-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -10410,7 +11348,7 @@
      "date": "2026-09-25",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -10420,7 +11358,7 @@
      "publisher": "ANSA",
      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/09/25/truffa-da-395-milioni-allex-capo-di-fideuram-un-indagato_f747847d-aaa5-4f5f-9bee-1d476b6bea1e.html",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -10482,7 +11420,7 @@
      "date": "2026-02-12",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10550,7 +11488,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10611,7 +11549,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10671,7 +11609,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1368/",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -10733,7 +11671,7 @@
      "publisher": "Amazon",
      "url": "https://aws.amazon.com/blogs/security/ai-augmented-threat-actor-accesses-fortigate-devices-at-scale/",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10743,7 +11681,7 @@
      "publisher": "SecurityWeek",
      "url": "https://www.securityweek.com/hundreds-of-fortigate-firewalls-hacked-in-ai-powered-attacks-aws/",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -10800,7 +11738,7 @@
      "date": "2026-03-12",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10865,7 +11803,7 @@
      "date": "2026-08-20",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -10875,7 +11813,7 @@
      "publisher": "ReversingLabs",
      "url": "https://www.reversinglabs.com/blog/threat-actors-leverage-agentic-ai",
      "date": "2026-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -10942,7 +11880,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11002,7 +11940,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11060,7 +11998,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11118,13 +12056,70 @@
      "publisher": "Blackpoint",
      "url": "https://blackpointcyber.com/blog/vibe-coded-delivery-of-dcrat/",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
     }
    ],
    "single_source_reason": "Only Blackpoint has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "unknown"
+    ]
+   }
+  },
+  {
+   "id": "auditteam-opsagent-ransomware-campaign",
+   "title": "AuditTeam ransomware campaign deploys likely LLM-assisted OpsAgent tooling",
+   "date": "2026-01",
+   "disclosed": "2026-11-18",
+   "actor": "AuditTeam",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Organizations in at least seven countries",
+   "ai_role": [
+    "malware-dev"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "inferred",
+   "autonomy": "assist",
+   "outcome": "AuditTeam compromised organizations in at least seven countries. Its OpsAgent framework included a file-encryption module.",
+   "confidence": "STRONG",
+   "confidence_reason": "Kaspersky identified code patterns in OpsAgent that suggest LLM-assisted development.",
+   "summary": "Kaspersky tracked AuditTeam compromises from January through October 2026 and identified OpsAgent, a previously unknown modular framework. The evidence for AI use comes from the framework's code.",
+   "quote": "Several code patterns suggest that a large language model, or LLM, a type of AI, helped write OpsAgent. All of its code-injection commands share a nearly identical structure and differ only in the number of arguments and the target process.",
+   "sources": [
+    {
+     "title": "Kaspersky uncovers AuditTeam ransomware campaign spanning Europe, Asia and Africa",
+     "publisher": "Kaspersky",
+     "url": "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-auditteam-ransomware-campaign-spanning-europe-asia-and-africa",
+     "date": "2026-11-18",
+     "verified_on": "2026-11-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-11-17 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11174,7 +12169,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/bizarre-bazaar-llmjacking/",
      "date": "2026-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -11184,7 +12179,7 @@
      "publisher": "Pillar Security",
      "url": "https://www.pillar.security/blog/operation-bizarre-bazaar-first-attributed-llmjacking-campaign-with-commercial-marketplace-monetization",
      "date": "2026-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -11240,7 +12235,7 @@
      "publisher": "Cyble",
      "url": "https://cyble.com/blog/ai-assisted-phishing-campaign/",
      "date": "2026-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11296,7 +12291,7 @@
      "publisher": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/konni-hackers-target-blockchain-engineers-with-ai-built-malware/",
      "date": "2026-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -11305,7 +12300,7 @@
      "title": "KONNI adopts AI to generate PowerShell backdoors",
      "publisher": "Check Point",
      "url": "https://research.checkpoint.com/2026/konni-targets-developers-with-ai-malware/",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -11368,7 +12363,7 @@
      "date": "2026-02-09",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11380,7 +12375,7 @@
      "date": "2026-02-11",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20260512002746/https://www.darkreading.com/threat-intelligence/north-koreas-unc1069-hammers-crypto-firms",
      "primary": false
@@ -11450,7 +12445,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/distillation-experimentation-integration-ai-adversarial-use",
      "date": "2025-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11460,7 +12455,7 @@
      "publisher": "AI Adoption",
      "url": "https://aiadoption.org/record/ai-powered-cyber-attacks/",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -11516,7 +12511,7 @@
    "id": "mexico-government-claude-code-breach",
    "title": "Hacker uses Claude Code and GPT-4.1 to breach nine Mexican government bodies",
    "date": "2025-12",
-   "disclosed": "2026-02-24",
+   "disclosed": "2026-02-25",
    "actor": "Unnamed single operator",
    "actor_type": "unknown",
    "nexus": null,
@@ -11547,7 +12542,7 @@
      "date": "2026-04-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11559,7 +12554,7 @@
      "date": "2026-02-25",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -11568,7 +12563,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendmicro.com/en/research/26/e/vibe-hacking-two-ai-augmented-campaigns-target-government-and-financial-sectors-in-latin-america.html",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -11639,7 +12634,7 @@
      "date": "2026-02-03",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11703,7 +12698,7 @@
      "date": "2025-11-05",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11765,7 +12760,7 @@
      "date": "2025-11-05",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11775,7 +12770,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/gtig-muddywater-gemini-opsec/",
      "date": "2025-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -11840,7 +12835,7 @@
      "date": "2025-11-05",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11911,7 +12906,7 @@
      "date": "2025-11-05",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -11972,7 +12967,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
      "date": "2025-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12032,7 +13027,7 @@
      "publisher": "The Record",
      "url": "https://therecord.media/japanese-teen-arrested-over-attack-disrupted-streaming-service",
      "date": "2025-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -12092,7 +13087,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
      "date": "2025-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12154,7 +13149,7 @@
      "date": "2026-02-12",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12212,7 +13207,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1275/",
      "date": "2025-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -12274,7 +13269,7 @@
      "date": "2026-01-20",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12286,7 +13281,7 @@
      "date": "2026-01-20",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -12295,7 +13290,7 @@
      "publisher": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/voidlink-cloud-malware-shows-clear-signs-of-being-ai-generated/",
      "date": "2025-11",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -12358,7 +13353,7 @@
      "date": "2025-10-07",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12422,7 +13417,7 @@
      "date": "2025-10-07",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12486,7 +13481,7 @@
      "date": "2025-10-07",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12496,7 +13491,7 @@
      "publisher": "Volexity",
      "url": "https://www.volexity.com/blog/2025/10/08/apt-meets-gpt-targeted-operations-with-untamed-llms/",
      "date": "2025-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -12505,7 +13500,7 @@
      "publisher": "Truesec",
      "url": "https://www.truesec.com/hub/blog/chinese-cyber-espionage-group-leverage-chatgpt",
      "date": "2025-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -12514,7 +13509,7 @@
      "publisher": "Picus",
      "url": "https://www.picussecurity.com/resource/blog/revisiting-voldemort-healthkick-and-govershell-a-technical-retrospective",
      "date": "2026-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -12574,7 +13569,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/kaspersky-bluenoroff-ghostcall/",
      "date": "2025-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -12583,7 +13578,7 @@
      "title": "Kaspersky: BlueNoroff targets executives on Windows and macOS using AI-driven tools",
      "publisher": "Kaspersky",
      "url": "https://www.kaspersky.com/about/press-releases/kaspersky-bluenoroff-targets-executives-on-windows-and-macos-using-ai-driven-tools",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -12642,7 +13637,7 @@
      "publisher": "Forbes",
      "url": "https://www.forbes.com/sites/steveweisman/2025/10/07/millions-stolen-through-giselle-bundchen-deepfake-scam/",
      "date": "2025-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20260709183904/https://www.forbes.com/sites/steveweisman/2025/10/07/millions-stolen-through-giselle-bundchen-deepfake-scam/",
      "primary": false,
@@ -12702,7 +13697,7 @@
      "publisher": "Kaspersky",
      "url": "https://securelist.com/revengehotels-attacks-with-ai-and-venomrat-across-latin-america/117493",
      "date": "2025-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12735,7 +13730,7 @@
    "id": "shai-hulud-npm-worm-llm-script",
    "title": "Shai-Hulud npm worm: malicious bash script likely LLM-generated",
    "date": "2025-09-14",
-   "disclosed": "2025-09-15",
+   "disclosed": "2025-09-17",
    "actor": "Unknown (Shai-Hulud)",
    "actor_type": "unknown",
    "nexus": null,
@@ -12762,7 +13757,7 @@
      "date": "2025-09-17",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12772,7 +13767,7 @@
      "publisher": "Palo Alto Networks Unit 42",
      "url": "https://www.paloaltonetworks.com/resources/research/unit-42-incident-response-report",
      "date": "2026-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -12829,7 +13824,7 @@
      "publisher": "The Hacker News",
      "url": "https://thehackernews.com/2025/09/cybercriminals-exploit-xs-grok-ai-to.html",
      "date": "2025-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20260812223803/https://thehackernews.com/2025/09/cybercriminals-exploit-xs-grok-ai-to.html",
      "primary": false,
@@ -12893,7 +13888,7 @@
      "date": "2025-11-13",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -12903,7 +13898,7 @@
      "publisher": "The Register",
      "url": "https://www.theregister.com/2025/11/13/chinese_spies_claude_attacks/",
      "date": "2025-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -12912,7 +13907,7 @@
      "publisher": "CERT-EU",
      "url": "https://www.cert.europa.eu/blog/threat-landscape-report-2025",
      "date": "2025-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -12979,7 +13974,7 @@
      "date": "2025-09-03",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -12991,7 +13986,7 @@
      "date": "2025-09-03",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -13058,7 +14053,7 @@
      "date": "2026-02-12",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13116,7 +14111,7 @@
      "publisher": "Koi Security",
      "url": "https://www.koi.security/blog/postmark-mcp-npm-malicious-backdoor-email-theft",
      "date": "2025-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20250929094654/https://www.koi.security/blog/postmark-mcp-npm-malicious-backdoor-email-theft",
      "primary": true,
@@ -13178,7 +14173,7 @@
      "date": "2025-09-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -13188,7 +14183,7 @@
      "publisher": "Trend Micro",
      "url": "https://www.trendmicro.com/en/research/25/i/evilai.html",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -13197,7 +14192,7 @@
      "publisher": "Securonix",
      "url": "https://www.securonix.com/blog/securonix-threat-labs-monthly-intelligence-insights-october-2025/",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -13261,7 +14256,7 @@
      "date": "2025-08-27",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13271,7 +14266,7 @@
      "publisher": "Snyk",
      "url": "https://snyk.io/blog/weaponizing-ai-coding-agents-for-malware-in-the-nx-malicious-package/",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -13280,7 +14275,7 @@
      "publisher": "Socket",
      "url": "https://socket.dev/blog/nx-packages-compromised",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -13289,7 +14284,7 @@
      "publisher": "Okta",
      "url": "https://www.okta.com/blog/threat-intelligence/the-s1ngularity-attack--when-attackers-prompt-your-ai-agents-to/",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -13366,7 +14361,7 @@
      "date": "2025-09-24",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13429,7 +14424,7 @@
      "date": "2025-08-04",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -13439,7 +14434,7 @@
      "publisher": "CrowdStrike",
      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-2025-threat-hunting-report-ai-weapon-target/",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -13504,7 +14499,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/threat-actor-usage-of-ai-tools",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13564,7 +14559,7 @@
      "publisher": "Anthropic",
      "url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13626,7 +14621,7 @@
      "publisher": "Anthropic",
      "url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13690,7 +14685,7 @@
      "date": "2025-08-27",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13750,7 +14745,7 @@
      "publisher": "Security Affairs",
      "url": "https://securityaffairs.com/180680/malware/malicious-ai-generated-npm-package-hits-solana-users.html",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -13807,7 +14802,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/proofpoint-lovable-phishing/",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -13817,7 +14812,7 @@
      "publisher": "Proofpoint",
      "url": "https://www.proofpoint.com/us/blog/threat-insight/cybercriminals-abuse-ai-website-creation-app-phishing",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -13872,7 +14867,7 @@
      "publisher": "Anthropic",
      "url": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13932,7 +14927,7 @@
      "date": "2025-07-23",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -13941,7 +14936,7 @@
      "title": "Hacker plants computer 'wiping' commands in Amazon's AI coding agent",
      "publisher": "404 Media",
      "url": "https://www.404media.co/hacker-plants-computer-wiping-commands-in-amazons-ai-coding-agent/",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14004,7 +14999,7 @@
      "date": "2025-09-15",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14016,7 +15011,7 @@
      "date": "2025-09-15",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14025,7 +15020,7 @@
      "publisher": "Infosecurity Magazine",
      "url": "https://www.infosecurity-magazine.com/news/ai-military-ids-north-korea/",
      "date": "2025-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14034,7 +15029,7 @@
      "publisher": "Gen Digital",
      "url": "https://www.gendigital.com/blog/insights/reports/threat-report-q3-2025",
      "date": "2025-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14100,7 +15095,7 @@
      "date": "2025-08-27",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14110,7 +15105,7 @@
      "publisher": "The Hacker News",
      "url": "https://thehackernews.com/2025/08/anthropic-disrupts-ai-powered.html",
      "date": "2025-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14119,7 +15114,7 @@
      "publisher": "HiddenLayer",
      "url": "https://www.hiddenlayer.com/research/the-first-ai-powered-cyber-attack",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14178,7 +15173,7 @@
      "publisher": "EclecticIQ",
      "url": "https://blog.eclecticiq.com/global-group-emerging-ransomware-as-a-service",
      "date": "2025-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14238,7 +15233,7 @@
      "date": "2025-07-24",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14295,7 +15290,7 @@
      "publisher": "Okta",
      "url": "https://www.okta.com/blog/threat-intelligence/okta-observes-v0-ai-tool-used-to-build-phishing-sites/",
      "date": "2024-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14358,7 +15353,7 @@
      "date": "2025-06-30",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14370,7 +15365,7 @@
      "date": "2026-03-06",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -14440,7 +15435,7 @@
      "date": "2025-06-06",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -14452,7 +15447,7 @@
      "date": "2025-06-05",
      "kind": "primary",
      "verified": false,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     },
@@ -14461,7 +15456,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14470,7 +15465,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-dprk-employment-feb2025/",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14533,7 +15528,7 @@
      "date": "2025-11-05",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14545,7 +15540,7 @@
      "date": "2025-07-18",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14554,7 +15549,7 @@
      "publisher": "Picus",
      "url": "https://www.picussecurity.com/resource/blog/lamehug-the-first-publicly-documented-case-of-a-malware-integrating-a-llm",
      "date": "2025-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14615,7 +15610,7 @@
      "date": "2025-06-26",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -14627,7 +15622,7 @@
      "date": "2025-06-26",
      "kind": "primary",
      "verified": false,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261117203829/https://www.huntress.com/blog/inside-bluenoroff-web3-intrusion-analysis",
      "primary": true
@@ -14637,7 +15632,7 @@
      "publisher": "Arctic Wolf",
      "url": "https://arcticwolf.com/resources/blog/bluenoroff-uses-clickfix-fileless-powershell-and-ai-generated-zoom-meetings-to-target-web3-sector/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14695,7 +15690,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1111/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -14753,7 +15748,7 @@
      "publisher": "Sysdig",
      "url": "https://www.sysdig.com/blog/attacker-exploits-misconfigured-ai-tool-to-run-ai-generated-payload",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14813,7 +15808,7 @@
      "date": "2025-11-05",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14874,7 +15869,7 @@
      "date": "2025-07-08",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true,
@@ -14887,7 +15882,7 @@
      "date": "2025-07-09",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14896,7 +15891,7 @@
      "publisher": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2025/jul/08/marco-rubio-ai-impostor",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14905,7 +15900,7 @@
      "publisher": "Malwarebytes",
      "url": "https://www.malwarebytes.com/blog/news/2025/07/deepfake-criminals-impersonate-marco-rubio-to-uncover-government-secrets",
      "date": "2025-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -14961,7 +15956,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -14971,7 +15966,7 @@
      "publisher": "AI Adoption",
      "url": "https://aiadoption.org/record/ai-powered-cyber-attacks/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -14980,7 +15975,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-scopecreep-malware/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -15036,7 +16031,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15046,7 +16041,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-vague-focus/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -15106,7 +16101,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15116,7 +16111,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-vixen-keyhole-panda/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -15177,7 +16172,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-wrong-number-task-scam/",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -15187,7 +16182,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
      "date": "2025-06",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -15246,7 +16241,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1502/",
      "date": "2025-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -15307,7 +16302,7 @@
      "date": "2025-05-30",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -15368,7 +16363,7 @@
      "date": "2025-05-15",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15378,7 +16373,7 @@
      "publisher": "FBI",
      "url": "https://www.ic3.gov/PSA/2025/PSA251219",
      "date": "2025-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -15387,7 +16382,7 @@
      "publisher": "CyberScoop",
      "url": "https://cyberscoop.com/fbi-warns-of-ai-deepfake-phishing-impersonating-government-officials/",
      "date": "2025-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -15443,7 +16438,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1066/",
      "date": "2025-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -15507,7 +16502,7 @@
      "date": "2025-04-21",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15519,7 +16514,7 @@
      "date": "2025-04-10",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -15581,7 +16576,7 @@
      "date": "2025-04-07",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -15591,7 +16586,7 @@
      "publisher": "Singapore Police Force",
      "url": "https://www.police.gov.sg/media-hub/news/2025/04/20250407_singapore_and_hong_kong_police_force_recover_over_$670000_in_a_scam",
      "date": "2025-04-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -15648,7 +16643,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1003/",
      "date": "2025-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -15705,7 +16700,7 @@
      "publisher": "IBM X-Force",
      "url": "https://www.ibm.com/think/x-force/hive0137-on-ai-journey",
      "date": "2025-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15766,7 +16761,7 @@
      "date": "2025-04-23",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15828,7 +16823,7 @@
      "date": "2025-04-23",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15890,7 +16885,7 @@
      "date": "2025-04-23",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -15949,7 +16944,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/965/",
      "date": "2025-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -16008,7 +17003,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-cambodia-romance-baiting/",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -16018,7 +17013,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -16080,7 +17075,7 @@
      "date": "2025-02-10",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 406,
      "archive_url": "https://web.archive.org/web/20261011122157/https://www.euronews.com/2025/02/10/scammers-clone-italian-defence-ministers-voice-with-ai-in-ransom-scheme",
      "primary": false,
@@ -16140,7 +17135,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -16150,7 +17145,7 @@
      "publisher": "AI Threat Watch",
      "url": "https://aithreat.io/cases/openai-kimsuky-bluenoroff-rdp/",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -16210,7 +17205,7 @@
      "publisher": "Yomiuri Shimbun",
      "url": "https://www.yomiuri.co.jp/national/20250227-OYT1T50322/",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -16268,7 +17263,7 @@
      "publisher": "Microsoft",
      "url": "https://blogs.microsoft.com/on-the-issues/2025/02/27/disrupting-cybercrime-abusing-gen-ai/",
      "date": "2025-02",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -16278,7 +17273,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/955/",
      "date": "2024-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -16340,7 +17335,7 @@
      "date": "2025-01-29",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -16402,7 +17397,7 @@
      "publisher": "Google Threat Intelligence Group",
      "url": "https://cloud.google.com/blog/topics/threat-intelligence/adversarial-misuse-generative-ai",
      "date": "2025-01-29",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -16469,7 +17464,7 @@
      "publisher": "The Guardian",
      "url": "https://www.theguardian.com/world/2025/jan/14/french-tv-show-pulled-ridicule-woman-fell-ai-brad-pitt",
      "date": "2025-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -16528,7 +17523,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1246/",
      "date": "2025-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -16593,7 +17588,7 @@
      "publisher": "The Standard",
      "url": "https://www.thestandard.com.hk/news/article/324116/Police-charge-nine-more-in-34m-deepfake-crypto-scam",
      "date": "2025-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -16653,7 +17648,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1295/",
      "date": "2025-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -16716,7 +17711,7 @@
      "date": "2025-08-27",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -16726,7 +17721,7 @@
      "publisher": "AI Adoption",
      "url": "https://aiadoption.org/record/ai-powered-cyber-attacks/",
      "date": "2025-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -16784,7 +17779,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/902/",
      "date": "2025-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -16845,7 +17840,7 @@
      "date": "2025-03-11",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -16857,7 +17852,7 @@
      "date": "2025-02-11",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "primary_via_party": "Vidoc Security Lab co-founder Dawid Moczadło"
@@ -16916,7 +17911,7 @@
      "date": "2025-01-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -16926,7 +17921,7 @@
      "publisher": "SecurityWeek",
      "url": "https://www.securityweek.com/emerging-funksec-ransomware-developed-using-ai/",
      "date": "2024-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -16984,7 +17979,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/870/",
      "date": "2024-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -17043,7 +18038,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/877/",
      "date": "2024-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -17053,7 +18048,7 @@
      "publisher": "ESET",
      "url": "https://web-assets.esetstatic.com/wls/en/papers/threat-reports/eset-threat-report-h22024.pdf",
      "date": "2024-12",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -17111,7 +18106,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
      "date": "2024-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17171,7 +18166,7 @@
      "publisher": "South China Morning Post",
      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3282345/hong-kong-fraudsters-use-deepfake-tech-swindle-love-struck-men-out-hk360-million",
      "date": "2024-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261005183638/https://www.scmp.com/news/hong-kong/law-and-crime/article/3282345/hong-kong-fraudsters-use-deepfake-tech-swindle-love-struck-men-out-hk360-million",
      "primary": false,
@@ -17231,7 +18226,7 @@
      "publisher": "Permiso",
      "url": "https://permiso.io/blog/exploiting-hosted-models",
      "date": "2024-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17288,7 +18283,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
      "date": "2024-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17349,7 +18344,7 @@
      "publisher": "OpenAI",
      "url": "https://cdn.openai.com/threat-intelligence-reports/influence-and-cyber-operations-an-update_October-2024.pdf",
      "date": "2024-10",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17412,7 +18407,7 @@
      "date": "2024-10-28",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true,
@@ -17447,7 +18442,7 @@
    "id": "cardin-kuleba-deepfake-zoom-2024",
    "title": "Senator Cardin targeted by deepfake of Ukraine's ex-foreign minister",
    "date": "2024-09-19",
-   "disclosed": "2024-09-23",
+   "disclosed": "2024-09-25",
    "actor": "unknown",
    "actor_type": "unknown",
    "nexus": null,
@@ -17474,7 +18469,7 @@
      "date": "2024-09-25",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true,
@@ -17533,7 +18528,7 @@
      "publisher": "Okta",
      "url": "https://www.okta.com/blog/threat-intelligence/gen-ai-services-power-dpkr-it-contracting-scams/",
      "date": "2024-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17595,7 +18590,7 @@
      "date": "2024-07-23",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17607,7 +18602,7 @@
      "date": "2024-07-24",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -17664,7 +18659,7 @@
      "publisher": "Netcraft",
      "url": "https://www.netcraft.com/blog/ai-generated-gitbook-lures-phishing-the-crypto-industry",
      "date": "2024-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17722,7 +18717,7 @@
      "publisher": "ReliaQuest",
      "url": "https://reliaquest.com/blog/introducing-ai-powered-cybercrime-report",
      "date": "2024-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17755,7 +18750,7 @@
    "id": "ferrari-ceo-voice-clone-attempt-2024",
    "title": "Ferrari executive foils CEO voice-clone call",
    "date": "2024-07",
-   "disclosed": "2024-07-26",
+   "disclosed": "2024-07-27",
    "actor": "unknown",
    "actor_type": "criminal",
    "nexus": null,
@@ -17783,7 +18778,7 @@
      "date": "2024-07-27",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -17843,7 +18838,7 @@
      "date": "2024-09-25",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -17853,7 +18848,7 @@
      "publisher": "HP Wolf Security",
      "url": "https://www.hp.com/us-en/newsroom/press-releases/2024/ai-generate-malware.html",
      "date": "2024-09",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -17910,7 +18905,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/898/",
      "date": "2024-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -17920,7 +18915,7 @@
      "publisher": "Sysdig",
      "url": "https://www.sysdig.com/blog/llmjacking-stolen-cloud-credentials-used-in-new-ai-attack",
      "date": "2024-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -17984,7 +18979,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/783/",
      "date": "2024-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -18046,7 +19041,7 @@
      "date": "2024-05-10",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true,
@@ -18108,7 +19103,7 @@
      "date": "2024-04-10",
      "kind": "primary",
      "verified": false,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20241009181727/https://blog.lastpass.com/posts/2024/04/attempted-audio-deepfake-call-targets-lastpass-employee",
      "primary": true,
@@ -18119,8 +19114,9 @@
      "publisher": "Hackread",
      "url": "https://hackread.com/lastpass-deepfake-scam-ceo-impersonation-thwarted/",
      "date": "2024-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
+     "archive_url": "https://web.archive.org/web/20261112173853/https://hackread.com/lastpass-deepfake-scam-ceo-impersonation-thwarted/",
      "primary": false
     }
    ],
@@ -18177,7 +19173,7 @@
      "date": "2024-04-10",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -18239,7 +19235,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261117000905/https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors/",
      "primary": true,
@@ -18252,7 +19248,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261031061244/https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
      "primary": true
@@ -18316,7 +19312,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261117000905/https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors/",
      "primary": true,
@@ -18329,7 +19325,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261031061244/https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
      "primary": true
@@ -18393,7 +19389,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261117000905/https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors/",
      "primary": true,
@@ -18406,7 +19402,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261031061244/https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
      "primary": true
@@ -18469,7 +19465,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261117000905/https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors/",
      "primary": true,
@@ -18482,7 +19478,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261031061244/https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
      "primary": true
@@ -18546,7 +19542,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261117000905/https://openai.com/index/disrupting-malicious-uses-of-ai-by-state-affiliated-threat-actors/",
      "primary": true,
@@ -18559,7 +19555,7 @@
      "date": "2024-02-14",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261031061244/https://www.microsoft.com/en-us/security/blog/2024/02/14/staying-ahead-of-threat-actors-in-the-age-of-ai/",
      "primary": true
@@ -18623,7 +19619,7 @@
      "date": "2024-05-16",
      "kind": "secondary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true,
@@ -18634,7 +19630,7 @@
      "publisher": "CNN",
      "url": "https://edition.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk/",
      "date": "2024-01",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -18643,7 +19639,7 @@
      "publisher": "Cyber Security Agency of Singapore",
      "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2024-006/",
      "date": "2024-03",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -18702,7 +19698,7 @@
      "date": "2023-09-13",
      "kind": "primary",
      "verified": true,
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -18761,7 +19757,7 @@
      "publisher": "South China Morning Post",
      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3232273/hong-kong-police-arrest-6-crackdown-fraud-syndicate-using-ai-deepfake-technology-apply-loans",
      "date": "2023-08",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261031103534/https://www.scmp.com/news/hong-kong/law-and-crime/article/3232273/hong-kong-police-arrest-6-crackdown-fraud-syndicate-using-ai-deepfake-technology-apply-loans",
      "primary": true,
@@ -18823,7 +19819,7 @@
      "publisher": "Hindustan Times",
      "url": "https://www.hindustantimes.com/india-news/deepfake-scammers-trick-indian-man-into-transferring-money-police-investigating-multi-million-rupee-scam-101689622291654.html",
      "date": "2023-07",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -18881,7 +19877,7 @@
      "publisher": "The Star",
      "url": "https://www.thestar.com.my/tech/tech-news/2023/05/22/deepfake-scam-in-china-fans-worries-over-ai-driven-fraud",
      "date": "2023-05",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -18941,7 +19937,7 @@
      "publisher": "CNN",
      "url": "https://www.cnn.com/2023/04/29/us/ai-scam-calls-kidnapping-cec",
      "date": "2023-04",
-     "verified_on": "2026-11-17",
+     "verified_on": "2026-11-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true

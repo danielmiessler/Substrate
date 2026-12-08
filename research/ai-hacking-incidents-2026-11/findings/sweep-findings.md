@@ -1,45 +1,45 @@
 # Sweep findings
 
-What the sweep found, as of 2026-11-17. Every count is a count of published reports; none is a rate, and a bigger number in a row means more was published and found, not more happened. See [METHODOLOGY.md](../METHODOLOGY.md) for how each figure was made and what it cannot show.
+What the sweep found, as of 2026-12-08. Every count is a count of published reports; none is a rate, and a bigger number in a row means more was published and found, not more happened. See [METHODOLOGY.md](../METHODOLOGY.md) for how each figure was made and what it cannot show.
 
 ## The ledger
 
-- 286 incidents: 145 Confirmed (51%), 109 Strong (38%), 32 Suspected (11%).
-- 219 cite at least one primary source; 230 carry a written reason for resting on one publisher; 31 rest on incident-database records alone.
-- 65 name an agent harness or framework; 119 name a model, 167 do not.
+- 302 incidents: 149 Confirmed (49%), 112 Strong (37%), 41 Suspected (14%).
+- 225 cite at least one primary source; 244 carry a written reason for resting on one publisher; 31 rest on incident-database records alone.
+- 72 name an agent harness or framework; 121 name a model, 181 do not.
 
 | Year of incident | Incidents |
 |---|---|
 | 2023 | 5 |
 | 2024 | 27 |
 | 2025 | 80 |
-| 2026 | 174 |
+| 2026 | 190 |
 
 Years are dated by when the activity or disclosure happened, and reporting lags: recent months are thin because reports have not been written yet, and 2023 is thin because less was published and found.
 
 | Actor type as the source describes it | Incidents |
 |---|---|
-| criminal | 134 |
-| unknown | 77 |
+| criminal | 144 |
+| unknown | 83 |
 | nation-state | 73 |
 | hacktivist | 2 |
 
 | What the AI did (an incident can have several roles) | Incidents |
 |---|---|
-| malware-dev | 88 |
-| agentic-intrusion | 78 |
-| social-engineering | 73 |
-| recon | 59 |
-| fraud | 56 |
-| ops-automation | 55 |
-| deepfake | 51 |
+| malware-dev | 90 |
+| agentic-intrusion | 85 |
+| social-engineering | 79 |
+| fraud | 61 |
+| recon | 61 |
+| ops-automation | 59 |
+| deepfake | 57 |
 | phishing-content | 51 |
 | exploit-dev | 40 |
 | evasion | 32 |
-| data-analysis | 22 |
-| vuln-research | 20 |
+| data-analysis | 24 |
+| vuln-research | 21 |
 | llmjacking | 16 |
-| supply-chain | 14 |
+| supply-chain | 15 |
 | agent-hijack | 12 |
 | malware-runtime-llm | 6 |
 
@@ -47,7 +47,7 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 |---|---|
 | Anthropic | 45 |
 | Google | 33 |
-| OpenAI | 29 |
+| OpenAI | 30 |
 | DeepSeek | 18 |
 | Zhipu AI | 6 |
 | Amazon | 5 |
@@ -55,48 +55,48 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 | Alibaba | 3 |
 | Microsoft | 2 |
 | Moonshot AI | 2 |
+| Open-source project | 2 |
 | Anysphere | 1 |
-| ByteDance | 1 |
 
-119 incidents name a model and 167 do not. Vendor counts follow what a source chose to name, and a vendor appears most where it reports on its own platform.
+121 incidents name a model and 181 do not. Vendor counts follow what a source chose to name, and a vendor appears most where it reports on its own platform.
 
 | Harness kind | Incidents |
 |---|---|
-| none | 221 |
-| open-source | 32 |
-| custom | 17 |
+| none | 230 |
+| open-source | 36 |
+| custom | 20 |
 | commercial-agent | 16 |
 
 | Harness named most often | Incidents |
 |---|---|
 | Claude Code | 19 |
-| ARTEX | 12 |
-| Cairn | 5 |
+| ARTEX | 13 |
+| Cairn | 7 |
 | Hermes | 5 |
 | OpenClaw | 4 |
 | PentAGI | 4 |
+| OpenCode | 3 |
 | Strix | 3 |
 | Cursor | 2 |
 | CyberStrikeAI | 2 |
-| HexStrike-AI MCP | 2 |
 
 | Sector hit (an incident can hit several) | Incidents |
 |---|---|
-| enterprise-broad | 62 |
-| government | 55 |
-| technology | 54 |
-| individuals | 47 |
-| crypto | 28 |
-| finance | 26 |
-| unknown | 22 |
+| enterprise-broad | 64 |
+| government | 56 |
+| technology | 55 |
+| individuals | 52 |
+| crypto | 29 |
+| finance | 28 |
+| unknown | 26 |
 | defense | 19 |
-| ai-platforms | 17 |
-| software-supply-chain | 16 |
+| ai-platforms | 18 |
+| software-supply-chain | 17 |
 
 | Country attributed by a source | Incidents |
 |---|---|
 | North Korea | 32 |
-| China | 30 |
+| China | 31 |
 | Iran | 13 |
 | Russia | 8 |
 | Hong Kong | 6 |
@@ -106,7 +106,7 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 | Algeria | 1 |
 | Brazil | 1 |
 
-Countries are shown for the 102 incidents where a source attributes one; the other 184 name none, or give language or infrastructure clues only. This is the source's attribution, repeated, not ours.
+Countries are shown for the 103 incidents where a source attributes one; the other 199 name none, or give language or infrastructure clues only. This is the source's attribution, repeated, not ours.
 
 ## Who publishes the evidence
 
@@ -119,24 +119,38 @@ Countries are shown for the 102 incidents where a source attributes one; the oth
 | Microsoft | 20 |
 | OpenAI | 18 |
 | Palo Alto Networks Unit 42 | 10 |
+| CrowdStrike | 8 |
 | Sysdig | 8 |
 | Trend Micro | 8 |
-| CrowdStrike | 7 |
 | FBI | 7 |
 | BleepingComputer | 6 |
 
-79 of 286 incidents (28%) cite at least one of Google, Mandiant, Anthropic or OpenAI, and those publishers supply 82 of 410 citations (20%). This is the visibility bias in numbers: the list shows what a handful of large vendors and model providers can and choose to report on their own platforms.
+79 of 302 incidents (26%) cite at least one of Google, Mandiant, Anthropic or OpenAI, and those publishers supply 82 of 428 citations (19%). This is the visibility bias in numbers: the list shows what a handful of large vendors and model providers can and choose to report on their own platforms.
 
 ## The sweep
 
 | Family file | Swept | Sources swept | Candidates | Admitted | Merged | Excluded |
 |---|---|---|---|---|---|---|
+| daily-2026-11-19 | 2026-11-19 | 5 | 4 | 3 | 0 | 1 |
+| daily | 2026-11-20 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-21 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-22 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-22 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-22 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-22 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-22 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-24 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-11-24 | 2 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-08 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-08 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-08 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-08 | 1 | 1 | 1 | 0 | 0 |
 | databases-press | 2026-11-17 | 82 | 150 | 81 | 42 | 27 |
 | heldout-gap | 2026-11-17 | 11 | 12 | 11 | 0 | 1 |
 | provider-gov | 2026-11-17 | 37 | 68 | 46 | 6 | 16 |
 | vendor-ti | 2026-11-17 | 165 | 141 | 34 | 69 | 38 |
 
-371 candidates reviewed in all: 172 admitted, 117 merged into an incident already on file, 82 excluded with a reason. The registry holds 270 sources: 160 vendor-ti, 53 press, 16 government, 16 incident-database, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record.
+388 candidates reviewed in all: 188 admitted, 117 merged into an incident already on file, 83 excluded with a reason. The registry holds 280 sources: 162 vendor-ti, 61 press, 16 government, 16 incident-database, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record.
 
 ## Held-out result
 
@@ -159,7 +173,7 @@ The independent list held 70 incidents. The sweep alone found 58 (83%). The 12 i
 
 ## Second grading
 
-286 of 286 incidents have a second grade; the graders agreed on 205 (72%).
+302 of 302 incidents have a second grade; the graders agreed on 217 (72%).
 
 ## What left the ledger or changed grade
 

@@ -1,6 +1,6 @@
 # Sources
 
-Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti, 53 press, 16 government, 16 incident-database, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
+Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti, 61 press, 16 government, 16 incident-database, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
 
 ## vendor-ti
 
@@ -14,6 +14,7 @@ Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti,
 - Arctic Wolf (swept, 2026-11-17) — https://arcticwolf.com/resources/blog/
 - Avast/Gen Digital (swept, 2026-11-17) — https://www.gendigital.com/blog/insights/research
 - Barracuda (swept, 2026-11-17) — https://barracuda.com/
+- Beazley Security Labs (cited) — https://labs.beazley.security/
 - BioCatch (swept, 2026-11-17) — https://biocatch.com/
 - Bitdefender (swept, 2026-11-17) — https://www.bitdefender.com/en-us/blog/labs/
 - Blackpoint (swept, 2026-11-17) — https://blackpointcyber.com/
@@ -33,6 +34,7 @@ Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti,
 - Cybersixgill (unreachable) — https://cybersixgill.com/
 - Cyble (swept, 2026-11-17) — https://cyble.com/blog/
 - Cyera (swept, 2026-11-17) — https://cyera.com/
+- Cyware (cited) — https://www.cyware.com/
 - Darktrace (swept, 2026-11-17) — https://darktrace.com/blog
 - Datadog Security Labs (swept, 2026-11-17) — https://securitylabs.datadoghq.com/
 - Deep Instinct (swept, 2026-11-17) — https://deepinstinct.com/
@@ -173,6 +175,8 @@ Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti,
 - BleepingComputer (swept, 2026-11-17) — https://www.bleepingcomputer.com/
 - Bloomberg (unreachable) — https://www.bloomberg.com/
 - CBS News (swept, 2026-11-17) — https://www.cbsnews.com/
+- CIO Monitor (cited) — https://ciomonitor.com/
+- CISO Voice (cited) — https://cisovoice.com/
 - CNN (swept, 2026-11-17) — https://edition.cnn.com/
 - CyberScoop (swept, 2026-11-17) — https://cyberscoop.com/
 - Cybersecurity Dive (swept, 2026-11-17) — https://www.cybersecuritydive.com/
@@ -181,6 +185,7 @@ Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti,
 - Engadget (swept, 2026-11-17) — https://www.engadget.com/
 - Euronews (unreachable) — https://www.euronews.com/
 - Financial Times (unreachable) — https://www.ft.com/
+- Financial Times Media Intelligence (cited) — https://security.ftmq.com/
 - Focus Taiwan (swept, 2026-11-17) — https://focustaiwan.tw/
 - Forbes (unreachable) — https://www.forbes.com/sites/steveweisman/2025/10/07/millions-stolen-through-giselle-bundchen-deepfake-scam/
 - Fortune (swept, 2026-11-17) — https://fortune.com/
@@ -193,11 +198,14 @@ Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti,
 - Korea JoongAng Daily (swept, 2026-11-17) — https://www.koreajoongangdaily.com/
 - Krebs on Security (swept, 2026-11-17) — https://krebsonsecurity.com/
 - machine.net (swept, 2026-11-17) — https://machine.net/
+- MorningStar Security (cited) — https://morningstarsecurity.com/
 - Mothership.sg (swept, 2026-11-17) — https://mothership.sg/
 - NBC News (swept, 2026-11-17) — https://www.nbcnews.com/
 - Nikkei Asia (swept, 2026-11-17) — https://asia.nikkei.com/
 - NL Times (swept, 2026-11-17) — https://nltimes.nl/
 - NPR (swept, 2026-11-17) — https://www.npr.org/
+- PlayCISO (cited) — https://playciso.com/
+- Resilient Cyber (cited) — https://www.resilientcyber.io/p/from-industrialized-discovery-to-operations
 - Resultsense (swept, 2026-11-17) — https://www.resultsense.com/
 - Reuters (unreachable) — https://www.reuters.com/
 - Risky Business (swept, 2026-11-17) — https://news.risky.biz/
@@ -209,8 +217,10 @@ Every source in the registry as of 2026-11-17: 270 in 8 families (160 vendor-ti,
 - Tech Wire Asia (swept, 2026-11-17) — https://techwireasia.com/
 - TechCrunch (swept, 2026-11-17) — https://techcrunch.com/
 - TechTimes (swept, 2026-11-17) — https://www.techtimes.com/
+- The Canadian Press via CityNews Montreal (cited) — https://montreal.citynews.ca/
 - The Guardian (swept, 2026-11-17) — https://www.theguardian.com/
 - The Hacker News (swept, 2026-11-17) — https://thehackernews.com/
+- The Indian Express (cited) — https://indianexpress.com/
 - The Pragmatic Engineer (swept, 2026-11-17) — https://newsletter.pragmaticengineer.com/
 - The Record (Recorded Future News) (swept, 2026-11-17) — https://therecord.media/
 - The Register (swept, 2026-11-17) — https://www.theregister.com/

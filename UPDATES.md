@@ -7,6 +7,10 @@ This file tracks all significant changes, additions, and milestones in the Subst
 ## 🚀 Recent Updates
 
 <!-- export:AI-Hacking-Incidents:2026-11-17 -->
+<!-- export:AI-Hacking-Incidents:2026-12-08 -->
+> **2026-12-08:** Refreshed dataset **[AI-Hacking-Incidents](Data/AI-Hacking-Incidents/README.md)** — 302 publicly reported cyberattacks since January 2023 in which attackers used AI, graded 149 Confirmed, 112 Strong and 41 Suspected by the strength of the evidence, with 240 swept sources, every sweep candidate and its disposition (388), and an independent second grading. A count of published reports, not of attacks. Research project `research/ai-hacking-incidents-2026-11/` carries the methodology, the held-out test (the sweep found 58 of 70) and what is not counted. Powers **https://hackingincidents.ai**.
+<!-- /export:AI-Hacking-Incidents:2026-12-08 -->
+
 > **2026-11-17:** New dataset **[AI-Hacking-Incidents](Data/AI-Hacking-Incidents/README.md)** — 286 publicly reported cyberattacks since January 2023 in which attackers used AI, graded 145 Confirmed, 109 Strong and 32 Suspected by the strength of the evidence, with 240 swept sources, every sweep candidate and its disposition (371), and an independent second grading. A count of published reports, not of attacks. Research project `research/ai-hacking-incidents-2026-11/` carries the methodology, the held-out test (the sweep found 58 of 70) and what is not counted. Powers **https://hackingincidents.ai**.
 <!-- /export:AI-Hacking-Incidents:2026-11-17 -->
 

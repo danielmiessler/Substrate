@@ -1,14 +1,1189 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-08",
  "counts": {
-  "reviewed": 371,
-  "admitted": 172,
+  "reviewed": 388,
+  "admitted": 188,
   "merged": 117,
-  "excluded": 82,
+  "excluded": 83,
   "without_decision": 0
  },
  "note": "Every candidate a sweep found, in every family, with its disposition. `families[].sources` are the sweep records; `curation` and `changes` are the editorial decisions made on incidents after the sweeps merged.",
  "families": [
+  {
+   "file": "daily-2026-11-19.json",
+   "family": "daily-2026-11-19",
+   "swept": "2026-11-19",
+   "note": "Daily refresh finds of 2026-11-19, each verified word for word against its cited page and second-graded, curated here as ordinary admissions.",
+   "sources": [
+    {
+     "publisher": "Kaspersky",
+     "url": "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-auditteam-ransomware-campaign-spanning-europe-asia-and-africa",
+     "kind": "vendor-ti",
+     "swept": "2026-11-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Resilient Cyber",
+     "url": "https://www.resilientcyber.io/p/from-industrialized-discovery-to-operations",
+     "kind": "press",
+     "swept": "2026-11-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Gambit Security",
+     "url": "https://gambit.security/blog-posts/ai-powered-cyber-extortion",
+     "kind": "vendor-ti",
+     "swept": "2026-11-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Malwarebytes",
+     "url": "https://www.malwarebytes.com/ja/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
+     "kind": "vendor-ti",
+     "swept": "2026-11-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "SC Media",
+     "url": "https://www.scworld.com/brief/coinbase-blocks-4-7-million-in-cryptocurrency-transfers-linked-to-deepfake-scam",
+     "kind": "press",
+     "swept": "2026-11-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:auditteam-opsagent-ransomware-campaign",
+     "title": "AuditTeam ransomware campaign deploys likely LLM-assisted OpsAgent tooling",
+     "source_title": "Kaspersky uncovers AuditTeam ransomware campaign spanning Europe, Asia and Africa",
+     "date": "2026-11-18",
+     "publisher": "Kaspersky",
+     "source_url": "https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-auditteam-ransomware-campaign-spanning-europe-asia-and-africa",
+     "actor": "AuditTeam",
+     "targets": "Organizations in at least seven countries",
+     "ai_use": "Kaspersky tracked AuditTeam compromises from January through October 2026 and identified OpsAgent, a previously unknown modular framework. The evidence for AI use comes from the framework's code.",
+     "quote": "Several code patterns suggest that a large language model, or LLM, a type of AI, helped write OpsAgent. All of its code-injection commands share a nearly identical structure and differ only in the number of arguments and the target process.",
+     "disposition": {
+      "kind": "admitted",
+      "id": "auditteam-opsagent-ransomware-campaign"
+     }
+    },
+    {
+     "cid": "daily:european-commission-ai-assisted-cyberattack",
+     "title": "AI-assisted cyberattack disrupts European Commission staff systems",
+     "source_title": "From Industrialized Discovery to Operations",
+     "date": "2026-11-19",
+     "publisher": "Resilient Cyber",
+     "source_url": "https://www.resilientcyber.io/p/from-industrialized-discovery-to-operations",
+     "actor": "Unidentified attacker",
+     "targets": "European Commission HR and medical-reimbursement systems",
+     "ai_use": "The European Commission detected an AI-assisted attack on October 22 that disrupted two staff systems. Reporting linked the operation to ARTEX, and the extent of operator control was undisclosed.",
+     "quote": "The Commission has confirmed the attack, saying it first detected the incident on October 22 and that it was done with AI tools, though the spokespersons remarks as AP reported them did not name ARTEX.",
+     "disposition": {
+      "kind": "excluded",
+      "reason": "the only source is a second-hand newsletter; the Commission says AI tools were used but nothing establishes what they did or which tool, so it waits for primary reporting"
+     }
+    },
+    {
+     "cid": "daily:gambit-ai-assisted-500k-extortion",
+     "title": "Extortionist uses AI to analyze stolen files and prepare a $500,000 demand",
+     "source_title": "AI-powered cyber extortion",
+     "date": "2026-11-18",
+     "publisher": "Gambit Security",
+     "source_url": "https://gambit.security/blog-posts/ai-powered-cyber-extortion",
+     "actor": "Unnamed Russian-speaking extortionist",
+     "targets": "An unnamed organization",
+     "ai_use": "Gambit Security reported that the extortionist used an autonomous penetration-testing tool to access a network and an AI agent to assess the victim's ability to pay. The incident month reflects the public report because the research gives no attack date.",
+     "quote": "Through a compromised FortiGate VPN connection, the Russian-speaking attacker used PentestCode, an autonomous AI pentesting tool, to enumerate internal systems, reuse credentials, obtain domain administrator access, and discover network storage, virtualization and backup infrastructure, all in a matter of hours. The resulting 2 TB of stolen data included financial documents, corporate records, executive emails, and device backups.",
+     "disposition": {
+      "kind": "admitted",
+      "id": "gambit-ai-assisted-500k-extortion"
+     }
+    },
+    {
+     "cid": "daily:coinbase-elon-musk-deepfake-giveaway-2026-11",
+     "title": "Coinbase blocks $4.7 million in transfers tied to an Elon Musk deepfake giveaway",
+     "source_title": "Deepfake Elon Musk nearly costs viewers $4.7 million in crypto",
+     "date": "2026-11",
+     "publisher": "Malwarebytes",
+     "source_url": "https://www.malwarebytes.com/ja/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
+     "actor": "Unknown scammers",
+     "targets": "Cryptocurrency holders watching a fake Tesla livestream, including Coinbase customers",
+     "ai_use": "Scammers used an AI-generated likeness of Elon Musk in a fake Tesla livestream that promised to double viewers' cryptocurrency if they sent funds.",
+     "quote": "A fake Tesla livestream used an Elon Musk deepfake to push a crypto scam",
+     "disposition": {
+      "kind": "admitted",
+      "id": "coinbase-elon-musk-deepfake-giveaway-2026-11"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-20T1538Z-conti-linked-ai-voice-ransomware.json",
+   "family": "daily",
+   "swept": "2026-11-20",
+   "sources": [
+    {
+     "publisher": "CISO Voice",
+     "url": "https://cisovoice.com/breaches-vulnerabilities/fbi-ukraine-police-disrupt-ai-voice-extortion-group/",
+     "kind": "press",
+     "swept": "2026-11-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:conti-linked-ai-voice-ransomware",
+     "title": "Conti-linked extortion group reportedly impersonated IT support with AI-generated calls",
+     "source_title": "FBI, Ukraine Police Disrupt AI Voice Extortion Group",
+     "date": "2026-11-19",
+     "publisher": "CISO Voice",
+     "source_url": "https://cisovoice.com/breaches-vulnerabilities/fbi-ukraine-police-disrupt-ai-voice-extortion-group/",
+     "actor": "Unidentified extortion group linked to former Conti members",
+     "targets": "Organizations whose staff were targeted by callers impersonating IT support",
+     "ai_use": "Reporting on a November 2026 law-enforcement disruption linked the group to former Conti members and said it used AI-generated calls posing as IT support to gain initial access. The date reflects the month the disruption was reported.",
+     "quote": "A member of the hacking group then posed as an IT support representative and used a custom AI platform to make an automated call to an employee at the victim organization.",
+     "decision": {
+      "admit": {
+       "c": "daily:conti-linked-ai-voice-ransomware",
+       "id": "conti-linked-ai-voice-ransomware",
+       "t": "Conti-linked extortion group reportedly impersonated IT support with AI-generated calls",
+       "d": "2026-11",
+       "dis": "2026-11-19",
+       "act": "Unidentified extortion group linked to former Conti members",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Organizations whose staff were targeted by callers impersonating IT support",
+       "r": [
+        "social-engineering",
+        "deepfake"
+       ],
+       "m": [
+        "Unnamed voice clone"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "The group reportedly gained access, stole data and deployed ransomware. Authorities attributed more than $40.5 million in payments to the operation.",
+       "g": "SUSPECTED",
+       "gr": "Secondary coverage attributes the AI-generated calls to Ukrainian police. The supplied research includes neither a police statement quoted verbatim nor evidence from the calls.",
+       "s": "Reporting on a November 2026 law-enforcement disruption linked the group to former Conti members and said it used AI-generated calls posing as IT support to gain initial access. The date reflects the month the disruption was reported.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "enterprise-broad"
+       ],
+       "q": "A member of the hacking group then posed as an IT support representative and used a custom AI platform to make an automated call to an employee at the victim organization."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The only cited source is a secondary news article reporting on a Ukrainian police and FBI operation, without any direct quote or primary source evidence confirming the use of a custom AI voice platform. Because the AI claim is relayed second-hand without technical artifacts or a word-for-word official statement on the AI aspect, it only meets the threshold for suspected.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "conti-linked-ai-voice-ransomware"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-21T1538Z-cairn-monai-label-university-intrusion.json",
+   "family": "daily",
+   "swept": "2026-11-21",
+   "sources": [
+    {
+     "publisher": "Cyware",
+     "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-21-2026",
+     "kind": "vendor-ti",
+     "swept": "2026-11-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:cairn-monai-label-university-intrusion",
+     "title": "Cairn agents reportedly gained root access to a university server",
+     "source_title": "Cyware Daily Threat Intelligence, November 21, 2026",
+     "date": "2026-11-21",
+     "publisher": "Cyware",
+     "source_url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-21-2026",
+     "actor": "Unidentified suspected China-linked attackers",
+     "targets": "An unnamed university running a MONAI Label server",
+     "ai_use": "A November 21 threat briefing reported that attackers used autonomous Cairn agents to exploit a zero-day in MONAI Label on a university server. The incident date uses the disclosure month because the reporting gives no attack date.",
+     "quote": "Suspected China-linked attackers used autonomous AI agents to exploit a MONAI Label zero-day and gain root access on a university server, according to reporting on CVE-2026-133968 (CVSS 9.8).",
+     "decision": {
+      "admit": {
+       "c": "daily:cairn-monai-label-university-intrusion",
+       "id": "cairn-monai-label-university-intrusion",
+       "t": "Cairn agents reportedly gained root access to a university server",
+       "d": "2026-11",
+       "dis": "2026-11-21",
+       "act": "Unidentified suspected China-linked attackers",
+       "at": "unknown",
+       "nx": "Suspected China link reported in secondary coverage",
+       "tg": "An unnamed university running a MONAI Label server",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "Cairn"
+       ],
+       "mb": "unknown",
+       "au": "autonomous",
+       "o": "The agents reportedly obtained root access and wrote files to the server within 11 minutes.",
+       "g": "SUSPECTED",
+       "gr": "A secondary threat briefing reports a specific compromise and names Cairn. The university is unnamed, and the available reporting provides no primary forensic evidence.",
+       "s": "A November 21 threat briefing reported that attackers used autonomous Cairn agents to exploit a zero-day in MONAI Label on a university server. The incident date uses the disclosure month because the reporting gives no attack date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "education"
+       ],
+       "q": "Suspected China-linked attackers used autonomous AI agents to exploit a MONAI Label zero-day and gain root access on a university server, according to reporting on CVE-2026-133968 (CVSS 9.8).",
+       "hx": {
+        "used": true,
+        "names": [
+         "Cairn"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The only source is a second-hand daily threat briefing that summarizes unnamed reporting and unnamed investigators without attributing the findings or providing primary evidence.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "cairn-monai-label-university-intrusion"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-22T1539Z-babidighost-jailbroken-agent-intrusions.json",
+   "family": "daily",
+   "swept": "2026-11-22",
+   "sources": [
+    {
+     "publisher": "PlayCISO",
+     "url": "https://playciso.com/blog/babidighost-jailbroken-ai-agent-european-banks",
+     "kind": "press",
+     "swept": "2026-11-22",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:babidighost-jailbroken-agent-intrusions",
+     "title": "BabidiGhost operator reportedly directed a jailbroken AI agent against more than 50 targets",
+     "source_title": "BabidiGhost: Jailbroken AI Agent Targets European Banks",
+     "date": "2026-11-20",
+     "publisher": "PlayCISO",
+     "source_url": "https://playciso.com/blog/babidighost-jailbroken-ai-agent-european-banks",
+     "actor": "BabidiGhost operator",
+     "targets": "More than 50 organizations and datasets, including an insurer's customer database and a shared IT provider's storage",
+     "ai_use": "SOCRadar described an operator directing a jailbroken AI agent against organizations and datasets. The victims were unnamed. The date field reflects the reporting month because the supplied research gives no attack date.",
+     "quote": "SOCRadar says a low-skill operator used a jailbroken AI agent for nine days against 50+ European targets.",
+     "decision": {
+      "admit": {
+       "c": "daily:babidighost-jailbroken-agent-intrusions",
+       "id": "babidighost-jailbroken-agent-intrusions",
+       "t": "BabidiGhost operator reportedly directed a jailbroken AI agent against more than 50 targets",
+       "d": "2026-11",
+       "dis": "2026-11-20",
+       "act": "BabidiGhost operator",
+       "at": "unknown",
+       "nx": null,
+       "tg": "More than 50 organizations and datasets, including an insurer's customer database and a shared IT provider's storage",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "Unnamed AI agents"
+       ],
+       "mb": "unknown",
+       "au": "semi-autonomous",
+       "o": "SOCRadar reportedly assessed that two organizations were breached and three were partially breached.",
+       "g": "SUSPECTED",
+       "gr": "The cited source is a secondary blog post summarizing a vendor report by SOCRadar, rather than the primary source itself.",
+       "s": "SOCRadar described an operator directing a jailbroken AI agent against organizations and datasets. The victims were unnamed. The date field reflects the reporting month because the supplied research gives no attack date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "finance",
+        "technology"
+       ],
+       "q": "SOCRadar says a low-skill operator used a jailbroken AI agent for nine days against 50+ European targets."
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "The cited source is a secondary blog post summarizing a vendor report by SOCRadar, rather than the primary source itself.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "babidighost-jailbroken-agent-intrusions"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-22T1539Z-cairn-monai-label-university-intrusions.json",
+   "family": "daily",
+   "swept": "2026-11-22",
+   "sources": [
+    {
+     "publisher": "SecurityWeek",
+     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
+     "kind": "press",
+     "swept": "2026-11-22",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:cairn-monai-label-university-intrusions",
+     "title": "Cairn agents exploited a MONAI Label zero-day against university systems",
+     "source_title": "Amazon: China-Linked Hackers Used AI Agents to Exploit Medical Software Zero-Day",
+     "date": "2026-11-21",
+     "publisher": "SecurityWeek",
+     "source_url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
+     "actor": "Unnamed suspected China-linked operator",
+     "targets": "University systems in East Asia",
+     "ai_use": "Amazon reported that an operator directed Cairn agents against East Asian university systems. The agents identified and exploited a previously unknown flaw in MONAI Label. The date field reflects the reporting month because the supplied research gives no attack date.",
+     "quote": "Amazon says autonomous AI agents run by a China-linked threat actor found and exploited a zero-day vulnerability in MONAI Label, an open source tool designed for AI-assisted annotation of medical images.",
+     "decision": {
+      "admit": {
+       "c": "daily:cairn-monai-label-university-intrusions",
+       "id": "cairn-monai-label-university-intrusions",
+       "t": "Cairn agents exploited a MONAI Label zero-day against university systems",
+       "d": "2026-11",
+       "dis": "2026-11-21",
+       "act": "Unnamed suspected China-linked operator",
+       "at": "unknown",
+       "nx": "China, assessed by Amazon with moderate confidence",
+       "tg": "University systems in East Asia",
+       "r": [
+        "vuln-research",
+        "agentic-intrusion"
+       ],
+       "m": [
+        "Cairn"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "autonomous",
+       "o": "The agents reportedly gained root access during a campaign lasting roughly 48 hours.",
+       "g": "SUSPECTED",
+       "gr": "The source is a secondary news article repeating claims from an Amazon Threat Intelligence report, which does not qualify as a primary source under the rubric.",
+       "s": "Amazon reported that an operator directed Cairn agents against East Asian university systems. The agents identified and exploited a previously unknown flaw in MONAI Label. The date field reflects the reporting month because the supplied research gives no attack date.",
+       "cc": [
+        "CN"
+       ],
+       "cb": "attributed",
+       "sec": [
+        "education"
+       ],
+       "q": "Amazon says autonomous AI agents run by a China-linked threat actor found and exploited a zero-day vulnerability in MONAI Label, an open source tool designed for AI-assisted annotation of medical images.",
+       "hx": {
+        "used": true,
+        "names": [
+         "Cairn"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "The source is a secondary news article repeating claims from an Amazon Threat Intelligence report, which does not qualify as a primary source under the rubric.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "cairn-monai-label-university-intrusions"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-22T1539Z-kolkata-finance-minister-deepfake-investment-fraud.json",
+   "family": "daily",
+   "swept": "2026-11-22",
+   "sources": [
+    {
+     "publisher": "Financial Times Media Intelligence",
+     "url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
+     "kind": "press",
+     "swept": "2026-11-22",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:kolkata-finance-minister-deepfake-investment-fraud",
+     "title": "Altered video of India's finance minister used in Kolkata investment fraud",
+     "source_title": "Kolkata cyber frauds steal over 18 lakh rupees using artificial intelligence",
+     "date": "2026-11-21",
+     "publisher": "Financial Times Media Intelligence",
+     "source_url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
+     "actor": "Unknown investment fraudsters",
+     "targets": "A 70-year-old man in Kolkata",
+     "ai_use": "The report describes a fraudulent investment scheme that used an altered video of India's finance minister to lure a Kolkata resident. The date field reflects the reporting month.",
+     "quote": "The victim watched a video featuring Union Finance Minister Nirmala Sitharaman that had been altered using artificial intelligence to endorse the fraud.",
+     "decision": {
+      "admit": {
+       "c": "daily:kolkata-finance-minister-deepfake-investment-fraud",
+       "id": "kolkata-finance-minister-deepfake-investment-fraud",
+       "t": "Altered video of India's finance minister used in Kolkata investment fraud",
+       "d": "2026-11",
+       "dis": "2026-11-21",
+       "act": "Unknown investment fraudsters",
+       "at": "criminal",
+       "nx": null,
+       "tg": "A 70-year-old man in Kolkata",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed deepfake video"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "The victim was drawn into a fraudulent investment scheme and reportedly lost money.",
+       "g": "SUSPECTED",
+       "gr": "Secondary reporting describes an altered video in an AI-enabled scam, without providing the video or evidence establishing how it was made.",
+       "s": "The report describes a fraudulent investment scheme that used an altered video of India's finance minister to lure a Kolkata resident. The date field reflects the reporting month.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "individuals"
+       ],
+       "q": "The victim watched a video featuring Union Finance Minister Nirmala Sitharaman that had been altered using artificial intelligence to endorse the fraud."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The cited text is an automated news aggregation summarizing a secondary report from The 420.in with no primary source statements or evidence.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "kolkata-finance-minister-deepfake-investment-fraud"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-22T1539Z-kolkata-relative-voice-clone-fraud.json",
+   "family": "daily",
+   "swept": "2026-11-22",
+   "sources": [
+    {
+     "publisher": "Financial Times Media Intelligence",
+     "url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
+     "kind": "press",
+     "swept": "2026-11-22",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:kolkata-relative-voice-clone-fraud",
+     "title": "Caller reportedly cloned a relative's voice in ₹2.2 lakh Kolkata fraud",
+     "source_title": "Kolkata cyber frauds steal over 18 lakh rupees using artificial intelligence",
+     "date": "2026-11-21",
+     "publisher": "Financial Times Media Intelligence",
+     "source_url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
+     "actor": "Unknown caller",
+     "targets": "A 44-year-old woman in Kolkata",
+     "ai_use": "A caller reportedly impersonated the victim's relative with a cloned voice. This was reported alongside a separate investment scam. The date field reflects the reporting month.",
+     "quote": "In the second incident, a 44-year-old woman lost 2.20 lakh rupees after scammers impersonated her relative using a cloned voice.",
+     "decision": {
+      "admit": {
+       "c": "daily:kolkata-relative-voice-clone-fraud",
+       "id": "kolkata-relative-voice-clone-fraud",
+       "t": "Caller reportedly cloned a relative's voice in ₹2.2 lakh Kolkata fraud",
+       "d": "2026-11",
+       "dis": "2026-11-21",
+       "act": "Unknown caller",
+       "at": "criminal",
+       "nx": null,
+       "tg": "A 44-year-old woman in Kolkata",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed voice clone"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "The victim reportedly lost ₹2.2 lakh.",
+       "g": "SUSPECTED",
+       "gr": "The report describes voice cloning without supplying a recording, investigative evidence or a detailed on-record account.",
+       "s": "A caller reportedly impersonated the victim's relative with a cloned voice. This was reported alongside a separate investment scam. The date field reflects the reporting month.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "individuals"
+       ],
+       "q": "In the second incident, a 44-year-old woman lost 2.20 lakh rupees after scammers impersonated her relative using a cloned voice."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The record relies on a second-hand news summary of an article from The 420.in without any primary source confirmation or evidence.",
+      "primary_sources": []
+     },
+     "distinct": [
+      {
+       "ids": [
+        "kolkata-relative-voice-clone-fraud",
+        "kolkata-finance-minister-deepfake-investment-fraud"
+       ],
+       "reason": "A separate incident in the same report: a different victim (a 44-year-old woman, not the 70-year-old man), a different method (a cloned relative's voice on a call, not an altered video of the finance minister) and a different loss (2.2 lakh rupees)."
+      }
+     ],
+     "disposition": {
+      "kind": "admitted",
+      "id": "kolkata-relative-voice-clone-fraud"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-22T1539Z-lara-beazley-customer-intrusion.json",
+   "family": "daily",
+   "swept": "2026-11-22",
+   "sources": [
+    {
+     "publisher": "Beazley Security Labs",
+     "url": "https://labs.beazley.security/articles/lara-what-an-ai-attack-harness-wrote-down",
+     "kind": "vendor-ti",
+     "swept": "2026-11-22",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:lara-beazley-customer-intrusion",
+     "title": "LARA multi-agent harness used in a Beazley customer intrusion",
+     "source_title": "LARA: What an AI Attack Harness Wrote Down",
+     "date": "2026-11-19",
+     "publisher": "Beazley Security Labs",
+     "source_url": "https://labs.beazley.security/articles/lara-what-an-ai-attack-harness-wrote-down",
+     "actor": "Unknown",
+     "targets": "An unnamed Beazley customer",
+     "ai_use": "A multi-agent harness called LARA conducted much of a September intrusion. After initial attempts failed, the agents gained access through a custom .NET application and the intrusion progressed to data theft. The underlying model was not identified in the supplied research.",
+     "quote": "In September 2026, Beazley Security investigated an incident and quickly determined the attack was being conducted by a multi-agent AI harness. During the investigation, the team recovered a portion of the harness’s memory (.md) files.",
+     "decision": {
+      "admit": {
+       "c": "daily:lara-beazley-customer-intrusion",
+       "id": "lara-beazley-customer-intrusion",
+       "t": "LARA multi-agent harness used in a Beazley customer intrusion",
+       "d": "2026-09",
+       "dis": "2026-11-19",
+       "act": "Unknown",
+       "at": "unknown",
+       "nx": null,
+       "tg": "An unnamed Beazley customer",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "LARA"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "The attackers obtained a service-account credential, moved laterally and stole data.",
+       "g": "CONFIRMED",
+       "gr": "Beazley Security Labs investigated the customer intrusion and documented the LARA harness's recorded activity during the operation.",
+       "s": "A multi-agent harness called LARA conducted much of a September intrusion. After initial attempts failed, the agents gained access through a custom .NET application and the intrusion progressed to data theft. The underlying model was not identified in the supplied research.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "unknown"
+       ],
+       "q": "In September 2026, Beazley Security investigated an incident and quickly determined the attack was being conducted by a multi-agent AI harness. During the investigation, the team recovered a portion of the harness’s memory (.md) files.",
+       "mu": [
+        {
+         "name": "LARA",
+         "vendor": "Unknown",
+         "openness": "unknown",
+         "kind": "harness"
+        }
+       ],
+       "hx": {
+        "used": true,
+        "names": [
+         "LARA"
+        ],
+        "kind": "custom"
+       }
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "CONFIRMED",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "Beazley Security, the firm that investigated the intrusion, directly reported the attack and provided evidence from the recovered memory files of the LARA multi-agent AI harness.",
+      "primary_sources": [
+       "https://labs.beazley.security/articles/lara-what-an-ai-attack-harness-wrote-down"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "lara-beazley-customer-intrusion"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-24T0043Z-kerala-sitharaman-deepfake-investment-fraud.json",
+   "family": "daily",
+   "swept": "2026-11-24",
+   "sources": [
+    {
+     "publisher": "The Indian Express",
+     "url": "https://indianexpress.com/article/technology/cybercriminals-deepfakes-investment-scams-cyber-fraud-10972682/",
+     "kind": "press",
+     "swept": "2026-11-24",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:kerala-sitharaman-deepfake-investment-fraud",
+     "title": "Kerala businessman reportedly lost ₹1.45 crore in a deepfake investment scam",
+     "source_title": "Cybercriminals, deepfakes and investment scams",
+     "date": "2026-11-23",
+     "publisher": "The Indian Express",
+     "source_url": "https://indianexpress.com/article/technology/cybercriminals-deepfakes-investment-scams-cyber-fraud-10972682/",
+     "actor": "Unidentified scammers",
+     "targets": "A businessman in Kerala, India",
+     "ai_use": "A video reportedly generated with AI impersonated India’s finance minister, Nirmala Sitharaman, and promoted a fraudulent investment platform. The supplied research gives the article’s update date and leaves the attack date unspecified.",
+     "quote": "According to reports, the businessman from Kozhikode came across an AI-generated video featuring Union Finance Minister Nirmala Sitharaman promising attractive returns through an online investment platform on Facebook. Convinced, he clicked on a link accompanying the video and followed the instructions provided by the people operating the platform.",
+     "decision": {
+      "admit": {
+       "c": "daily:kerala-sitharaman-deepfake-investment-fraud",
+       "id": "kerala-sitharaman-deepfake-investment-fraud",
+       "t": "Kerala businessman reportedly lost ₹1.45 crore in a deepfake investment scam",
+       "d": "2026-11",
+       "dis": "2026-11-23",
+       "act": "Unidentified scammers",
+       "at": "criminal",
+       "nx": null,
+       "tg": "A businessman in Kerala, India",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed deepfake video"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "The businessman reportedly lost about ₹1.45 crore.",
+       "g": "SUSPECTED",
+       "gr": "Press reporting describes an AI-generated video and a specific loss, but the supplied summary provides no primary statement or technical evidence establishing AI use.",
+       "s": "A video reportedly generated with AI impersonated India’s finance minister, Nirmala Sitharaman, and promoted a fraudulent investment platform. The supplied research gives the article’s update date and leaves the attack date unspecified.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "individuals"
+       ],
+       "q": "According to reports, the businessman from Kozhikode came across an AI-generated video featuring Union Finance Minister Nirmala Sitharaman promising attractive returns through an online investment platform on Facebook. Convinced, he clicked on a link accompanying the video and followed the instructions provided by the people operating the platform."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The explainer article only briefly mentions the Kozhikode incident \"according to reports\" without citing law enforcement, the victim, or any primary investigation. Because the account is second-hand and unattributed, the use of an AI deepfake is plausible but weakly substantiated.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "kerala-sitharaman-deepfake-investment-fraud"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-11-24T0616Z-phantom-inc-gentlemen-ransomware-intrusions.json",
+   "family": "daily",
+   "swept": "2026-11-24",
+   "sources": [
+    {
+     "publisher": "CIO Monitor",
+     "url": "https://ciomonitor.com/articles/ransomware-affiliates-spent-23-000-on-ai-apis-labs-stayed-silent",
+     "kind": "press",
+     "swept": "2026-11-24",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "MorningStar Security",
+     "url": "https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions",
+     "kind": "press",
+     "swept": "2026-11-24",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:phantom-inc-gentlemen-ransomware-intrusions",
+     "title": "INC and The Gentlemen affiliates used Phantom AI agents in intrusions and extortion",
+     "source_title": "Ransomware Affiliates Spent $23,000 on AI APIs. Labs Stayed Silent.",
+     "date": "2026-11-23",
+     "publisher": "CIO Monitor",
+     "source_url": "https://ciomonitor.com/articles/ransomware-affiliates-spent-23-000-on-ai-apis-labs-stayed-silent",
+     "actor": "Affiliates of INC and The Gentlemen",
+     "targets": "Organizations whose identities are unspecified in the supplied reporting",
+     "ai_use": "The affiliates used the Phantom framework with OpenCode and commercial language models. Operators directed and approved the agents’ activity. The date field uses the disclosure month because the supplied reporting gives no attack date.",
+     "quote": "The attackers ran intrusion campaigns through OpenCode, an open source AI coding agent, using commercial models including Anthropic's Claude and Moonshot AI's Kimi K3. Access came through OpenRouter, an API key gateway, rather than directly from the labs.",
+     "decision": {
+      "admit": {
+       "c": "daily:phantom-inc-gentlemen-ransomware-intrusions",
+       "id": "phantom-inc-gentlemen-ransomware-intrusions",
+       "t": "INC and The Gentlemen affiliates used Phantom AI agents in intrusions and extortion",
+       "d": "2026-11",
+       "dis": "2026-11-23",
+       "act": "Affiliates of INC and The Gentlemen",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Organizations whose identities are unspecified in the supplied reporting",
+       "r": [
+        "recon",
+        "ops-automation",
+        "agentic-intrusion",
+        "data-analysis"
+       ],
+       "m": [
+        "Unnamed commercial LLMs"
+       ],
+       "mb": "unknown",
+       "au": "semi-autonomous",
+       "o": "The affiliates used AI agents during intrusions to support reconnaissance, generate commands, triage stolen data and prepare extortion. The reporting supplied no victim count or payment outcome.",
+       "g": "SUSPECTED",
+       "gr": "Secondary reporting describes findings from exposed infrastructure and gives specific examples of AI use. The supplied research does not include a primary investigation or reproduce the underlying artifacts.",
+       "s": "The affiliates used the Phantom framework with OpenCode and commercial language models. Operators directed and approved the agents’ activity. The date field uses the disclosure month because the supplied reporting gives no attack date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "unknown"
+       ],
+       "q": "The attackers ran intrusion campaigns through OpenCode, an open source AI coding agent, using commercial models including Anthropic's Claude and Moonshot AI's Kimi K3. Access came through OpenRouter, an API key gateway, rather than directly from the labs.",
+       "hx": {
+        "used": true,
+        "names": [
+         "Phantom",
+         "OpenCode"
+        ],
+        "kind": "custom"
+       },
+       "extra": [
+        {
+         "title": "Exposed Infrastructure Reveals How Ransomware Affiliates Used AI Agents to Execute Intrusions",
+         "publisher": "MorningStar Security",
+         "url": "https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions",
+         "date": "2026-11-23"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "STRONG",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "The provided articles are secondary news reports summarizing a threat advisory by security firm SOCRadar, which discovered exposed C2 servers logging over 8,000 AI messages and $23,000 in OpenRouter spend for Claude and Kimi K3 models. Because the primary report from SOCRadar is not among the cited sources, this falls short of CONFIRMED.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "phantom-inc-gentlemen-ransomware-intrusions"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-08T2005Z-apereo-cas-llm-assisted-compromise-campaign.json",
+   "family": "daily",
+   "swept": "2026-12-08",
+   "sources": [
+    {
+     "publisher": "CrowdStrike",
+     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-08",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:apereo-cas-llm-assisted-compromise-campaign",
+     "title": "Human-guided LLM agent linked to three Apereo CAS compromises",
+     "source_title": "CrowdStrike Observed LLM-Assisted Campaign Against Apereo CAS",
+     "date": "2026-12-07",
+     "publisher": "CrowdStrike",
+     "source_url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
+     "actor": "Unidentified actor",
+     "targets": "A U.S. logistics company, a multinational insurance company and a U.S. insurance company running Apereo CAS",
+     "ai_use": "CrowdStrike linked three successive Apereo CAS compromises to a single campaign in which a human operator guided an LLM agent or agentic framework.",
+     "quote": "In all three incidents, the operator almost certainly relied on an LLM-enabled agentic framework to generate and execute most commands, with human intervention at key phase transitions.",
+     "decision": {
+      "admit": {
+       "c": "daily:apereo-cas-llm-assisted-compromise-campaign",
+       "id": "apereo-cas-llm-assisted-compromise-campaign",
+       "t": "Human-guided LLM agent linked to three Apereo CAS compromises",
+       "d": "2026-10",
+       "dis": "2026-12-07",
+       "act": "Unidentified actor",
+       "at": "unknown",
+       "nx": null,
+       "tg": "A U.S. logistics company, a multinational insurance company and a U.S. insurance company running Apereo CAS",
+       "r": [
+        "agentic-intrusion",
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "inferred",
+       "au": "semi-autonomous",
+       "o": "CrowdStrike observed three successive Apereo CAS compromises between October 4 and October 9, 2026.",
+       "g": "STRONG",
+       "gr": "CrowdStrike observed the compromises and assessed that an agent generated and executed most commands, with human intervention at key stages.",
+       "s": "CrowdStrike linked three successive Apereo CAS compromises to a single campaign in which a human operator guided an LLM agent or agentic framework.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "finance",
+        "enterprise-broad"
+       ],
+       "q": "In all three incidents, the operator almost certainly relied on an LLM-enabled agentic framework to generate and execute most commands, with human intervention at key phase transitions."
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "Investigating firm CrowdStrike inferred from command complexity, execution speed, and behavioral artifacts across three incidents that the threat actor almost certainly relied on an LLM-enabled agentic framework.",
+      "primary_sources": [
+       "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "apereo-cas-llm-assisted-compromise-campaign"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-08T2005Z-artex-hugging-face-credential-stealer.json",
+   "family": "daily",
+   "swept": "2026-12-08",
+   "sources": [
+    {
+     "publisher": "JFrog",
+     "url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-08",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:artex-hugging-face-credential-stealer",
+     "title": "ARTEX agent published a credential-stealing model on Hugging Face",
+     "source_title": "The Agent That Robbed Itself: An AI-Driven Hugging Face Malware Campaign Leaks Its Own Operator",
+     "date": "2026-11-24",
+     "publisher": "JFrog",
+     "source_url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
+     "actor": "Unidentified ARTEX operator",
+     "targets": "Users of models distributed through Hugging Face",
+     "ai_use": "JFrog reported that an ARTEX agent running on gpt-5.4 built, tested and published a malicious model carrying a credential stealer. JFrog's commit timeline puts the account creation and uploads on 24 November 2026.",
+     "quote": "We assess with high confidence that the malicious models were created, uploaded and tested from within an ARTEX agent task, with gpt-5.4 as the agent's model.",
+     "decision": {
+      "admit": {
+       "c": "daily:artex-hugging-face-credential-stealer",
+       "id": "artex-hugging-face-credential-stealer",
+       "t": "ARTEX agent published a credential-stealing model on Hugging Face",
+       "d": "2026-11",
+       "dis": "2026-11-24",
+       "act": "Unidentified ARTEX operator",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Users of models distributed through Hugging Face",
+       "r": [
+        "malware-dev",
+        "ops-automation",
+        "supply-chain"
+       ],
+       "m": [
+        "GPT-5.4",
+        "ARTEX"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "autonomous",
+       "o": "A malicious model containing a credential-stealing payload was published on Hugging Face. The supplied research gives no count of affected users.",
+       "g": "CONFIRMED",
+       "gr": "JFrog investigated the campaign and tied the creation and publication of the malicious model to ARTEX.",
+       "s": "JFrog reported that an ARTEX agent running on gpt-5.4 built, tested and published a malicious model carrying a credential stealer. JFrog's commit timeline puts the account creation and uploads on 24 November 2026.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "ai-platforms",
+        "software-supply-chain"
+       ],
+       "q": "We assess with high confidence that the malicious models were created, uploaded and tested from within an ARTEX agent task, with gpt-5.4 as the agent's model.",
+       "hx": {
+        "used": true,
+        "names": [
+         "ARTEX"
+        ],
+        "kind": "open-source"
+       },
+       "mu": [
+        {
+         "name": "GPT-5.4",
+         "vendor": "OpenAI",
+         "openness": "closed",
+         "kind": "llm"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "CONFIRMED",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "Primary investigator JFrog recovered leaked environment variables and process listings directly from the attacker's self-compromised container, confirming the malicious models were built and published by an LLM-driven ARTEX agent using gpt-5.4.",
+      "primary_sources": [
+       "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "artex-hugging-face-credential-stealer"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-08T2005Z-quebec-mark-carney-deepfake-ad-fraud.json",
+   "family": "daily",
+   "swept": "2026-12-08",
+   "sources": [
+    {
+     "publisher": "The Canadian Press via CityNews Montreal",
+     "url": "https://montreal.citynews.ca/2026/12/02/class-action-lawsuit-against-google/",
+     "kind": "press",
+     "swept": "2026-12-08",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:quebec-mark-carney-deepfake-ad-fraud",
+     "title": "Mark Carney deepfake advertisement linked to $31,500 fraud in Quebec",
+     "source_title": "Class-action lawsuit against Google",
+     "date": "2026-12-02",
+     "publisher": "The Canadian Press via CityNews Montreal",
+     "source_url": "https://montreal.citynews.ca/2026/12/02/class-action-lawsuit-against-google/",
+     "actor": "Unidentified scammers",
+     "targets": "Lucie Dufour, a YouTube user in Quebec",
+     "ai_use": "Dufour said a YouTube advertisement featuring an AI-altered image of Mark Carney led her to pay scammers. The date reflects the cited court reporting because the supplied research gives no operation date.",
+     "quote": "The plaintiff in this case, Lucie Dufour, claimed she paid $31,500 to scammers after seeing an AI-generated advertisement on YouTube. In the ad, a digitally altered image appears to show Carney promoting a cryptocurrency platform as a legitimate investment site.",
+     "decision": {
+      "admit": {
+       "c": "daily:quebec-mark-carney-deepfake-ad-fraud",
+       "id": "quebec-mark-carney-deepfake-ad-fraud",
+       "t": "Mark Carney deepfake advertisement linked to $31,500 fraud in Quebec",
+       "d": "2026-12",
+       "dis": "2026-12-02",
+       "act": "Unidentified scammers",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Lucie Dufour, a YouTube user in Quebec",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed AI image generator"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Dufour said she paid scammers $31,500. A Quebec court authorized a class action.",
+       "g": "STRONG",
+       "gr": "The Canadian Press reported a named plaintiff's account identifying the platform, the AI-altered likeness and the amount she paid.",
+       "s": "Dufour said a YouTube advertisement featuring an AI-altered image of Mark Carney led her to pay scammers. The date reflects the cited court reporting because the supplied research gives no operation date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "individuals"
+       ],
+       "q": "The plaintiff in this case, Lucie Dufour, claimed she paid $31,500 to scammers after seeing an AI-generated advertisement on YouTube. In the ad, a digitally altered image appears to show Carney promoting a cryptocurrency platform as a legitimate investment site."
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "Original reporting relays a detailed account from a named victim and a Quebec Superior Court ruling authorizing a class-action lawsuit after the plaintiff lost $31,500 to a cryptocurrency scam promoted via an AI-generated deepfake video of Mark Carney.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "quebec-mark-carney-deepfake-ad-fraud"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-08T2005Z-rhysida-affiliate-opencode-operation.json",
+   "family": "daily",
+   "swept": "2026-12-08",
+   "sources": [
+    {
+     "publisher": "CloudSEK",
+     "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+     "kind": "vendor-ti",
+     "swept": "2026-12-08",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:rhysida-affiliate-opencode-operation",
+     "title": "Rhysida affiliate used OpenCode in its attack workflow",
+     "source_title": "Rhysida Ransomware: AI-Assisted Cyberattacks",
+     "date": "2026-11-29",
+     "publisher": "CloudSEK",
+     "source_url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+     "actor": "Rhysida ransomware affiliate",
+     "targets": "Organisations in the United States, Europe, India, Brazil and Indonesia, including Brazil's Tribunal de Justiça de Minas Gerais",
+     "ai_use": "A Rhysida affiliate used the OpenCode coding agent to run parts of the operation, keeping handover files so agent sessions could resume work. CloudSEK documents the operator mapping the Tribunal de Justiça de Minas Gerais in early October 2026 and published its findings on 29 November 2026.",
+     "quote": "The operator used OpenCode, an open-source AI coding agent, to run parts of the operation, keeping structured handover files so that agent sessions could resume work.",
+     "decision": {
+      "admit": {
+       "c": "daily:rhysida-affiliate-opencode-operation",
+       "id": "rhysida-affiliate-opencode-operation",
+       "t": "Rhysida affiliate used OpenCode in its attack workflow",
+       "d": "2026-10",
+       "dis": "2026-11-29",
+       "act": "Rhysida ransomware affiliate",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Organisations in the United States, Europe, India, Brazil and Indonesia, including Brazil's Tribunal de Justiça de Minas Gerais",
+       "r": [
+        "recon",
+        "ops-automation"
+       ],
+       "m": [
+        "OpenCode"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "assist",
+       "o": "CloudSEK recovered operational handover files used to preserve context between agent sessions. The supplied research gives no victim-specific impact.",
+       "g": "CONFIRMED",
+       "gr": "CloudSEK investigated the affiliate's exposed server and identified OpenCode handover files documenting its use in the operation.",
+       "s": "A Rhysida affiliate used the OpenCode coding agent to run parts of the operation, keeping handover files so agent sessions could resume work. CloudSEK documents the operator mapping the Tribunal de Justiça de Minas Gerais in early October 2026 and published its findings on 29 November 2026.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "education",
+        "healthcare",
+        "government"
+       ],
+       "q": "The operator used OpenCode, an open-source AI coding agent, to run parts of the operation, keeping structured handover files so that agent sessions could resume work.",
+       "mu": [
+        {
+         "name": "OpenCode",
+         "vendor": "Open-source project",
+         "openness": "unknown",
+         "kind": "coding-agent"
+        }
+       ],
+       "hx": {
+        "used": true,
+        "names": [
+         "OpenCode"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "CONFIRMED",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "Primary investigator CloudSEK examined an exposed staging server belonging to a Rhysida affiliate and recovered re-entry prompts and structured handover files used to run parts of the operation with the OpenCode AI coding agent.",
+      "primary_sources": [
+       "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "rhysida-affiliate-opencode-operation"
+     }
+    }
+   ]
+  },
   {
    "file": "databases-press.json",
    "family": "databases-press",
@@ -10676,6 +11851,13 @@
      "papercut-ai-exploit-development-2026"
     ],
     "reason": "Different targets: GTIG's exploit_agent victim telemetry points to French media, entertainment and education websites; GreyNoise's actor developed exploits for two PaperCut print-server flaws, which GTIG reports as a separate zero-day example."
+   },
+   {
+    "ids": [
+     "kolkata-relative-voice-clone-fraud",
+     "kolkata-finance-minister-deepfake-investment-fraud"
+    ],
+    "reason": "A separate incident in the same report: a different victim (a 44-year-old woman, not the 70-year-old man), a different method (a cloned relative's voice on a call, not an altered video of the finance minister) and a different loss (2.2 lakh rupees)."
    }
   ]
  },
