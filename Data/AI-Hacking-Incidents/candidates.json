@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-18",
  "counts": {
-  "reviewed": 388,
-  "admitted": 188,
+  "reviewed": 403,
+  "admitted": 203,
   "merged": 117,
   "excluded": 83,
   "without_decision": 0
@@ -1180,6 +1180,1274 @@
      "disposition": {
       "kind": "admitted",
       "id": "rhysida-affiliate-opencode-operation"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-10T1743Z-boone-county-virtual-kidnapping-voice-clone.json",
+   "family": "daily",
+   "swept": "2026-12-10",
+   "sources": [
+    {
+     "publisher": "Detect Deepfakes",
+     "url": "https://www.detectdeepfakes.com/examples/parents-of-a-daughter-in-boone-county-1xriss",
+     "kind": "incident-database",
+     "swept": "2026-12-10",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:boone-county-virtual-kidnapping-voice-clone",
+     "title": "Boone County parents targeted in reported voice-clone kidnapping scam",
+     "source_title": "Parents of a daughter in Boone County",
+     "date": "2026-12-09",
+     "publisher": "Detect Deepfakes",
+     "source_url": "https://www.detectdeepfakes.com/examples/parents-of-a-daughter-in-boone-county-1xriss",
+     "actor": "Unidentified callers",
+     "targets": "Parents of a daughter in Boone County",
+     "ai_use": "Callers reportedly impersonated the parents' daughter with a cloned voice in a virtual-kidnapping scam. The date field uses the disclosure month because the research does not give an attack date.",
+     "quote": "In a distressing virtual kidnapping scam investigated by the Boone County Sheriff's Office, parents were targeted by attackers using sophisticated AI technology to impersonate their child.",
+     "decision": {
+      "admit": {
+       "c": "daily:boone-county-virtual-kidnapping-voice-clone",
+       "id": "boone-county-virtual-kidnapping-voice-clone",
+       "t": "Boone County parents targeted in reported voice-clone kidnapping scam",
+       "d": "2026-12",
+       "dis": "2026-12-09",
+       "act": "Unidentified callers",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Parents of a daughter in Boone County",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed voice clone"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "The callers demanded ransom. The available account does not establish whether the parents paid.",
+       "g": "SUSPECTED",
+       "gr": "The supplied account reports voice cloning without providing audio analysis or other direct evidence of how the voice was produced.",
+       "s": "Callers reportedly impersonated the parents' daughter with a cloned voice in a virtual-kidnapping scam. The date field uses the disclosure month because the research does not give an attack date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "individuals"
+       ],
+       "q": "In a distressing virtual kidnapping scam investigated by the Boone County Sheriff's Office, parents were targeted by attackers using sophisticated AI technology to impersonate their child."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The record relies on a third-party incident database entry summarizing a local news report, offering no direct quotes from law enforcement or forensic evidence of AI voice cloning.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "boone-county-virtual-kidnapping-voice-clone"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-10T1743Z-cairn-claude-code-deepseek-asia-campaign.json",
+   "family": "daily",
+   "swept": "2026-12-10",
+   "sources": [
+    {
+     "publisher": "Zscaler ThreatLabz",
+     "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+     "kind": "vendor-ti",
+     "swept": "2026-12-10",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Inside Cybersecurity",
+     "url": "https://insidecybersec.com/zscaler-tracks-chinese-speaking-actor-using-cairn-ai-framework-in-attacks-on-50-organisations/",
+     "kind": "press",
+     "swept": "2026-12-10",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:cairn-claude-code-deepseek-asia-campaign",
+     "title": "Chinese-speaking operator used Cairn in a campaign targeting more than 50 organizations",
+     "source_title": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
+     "date": "2026-12-09",
+     "publisher": "Zscaler ThreatLabz",
+     "source_url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+     "actor": "Unidentified Chinese-speaking operator",
+     "targets": "More than 50 organizations, mainly in Taiwan and Southeast Asia, including government, cryptocurrency, aviation and religious organizations",
+     "ai_use": "Zscaler identified Cairn, Claude Code and DeepSeek in a campaign against organizations primarily in Taiwan and Southeast Asia. The operator's reported language is the only country indicator used here.",
+     "quote": "In November 2026, ThreatLabz discovered an unidentified Chinese-speaking threat actor using agentic AI-assisted attacks to target more than 50 organizations, primarily in Taiwan and Southeast Asia.",
+     "decision": {
+      "admit": {
+       "c": "daily:cairn-claude-code-deepseek-asia-campaign",
+       "id": "cairn-claude-code-deepseek-asia-campaign",
+       "t": "Chinese-speaking operator used Cairn in a campaign targeting more than 50 organizations",
+       "d": "2026-09",
+       "dis": "2026-12-09",
+       "act": "Unidentified Chinese-speaking operator",
+       "at": "unknown",
+       "nx": null,
+       "tg": "More than 50 organizations, mainly in Taiwan and Southeast Asia, including government, cryptocurrency, aviation and religious organizations",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "Cairn",
+        "Claude Code",
+        "DeepSeek"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "The campaign ran from September through November. Zscaler reported at least one suspected zero-day exploit. The research does not give a confirmed compromise count.",
+       "g": "CONFIRMED",
+       "gr": "Zscaler ThreatLabz investigated the campaign itself and published the operator's prompts, which it analyzed to show how the Cairn agents were directed.",
+       "s": "Zscaler identified Cairn, Claude Code and DeepSeek in a campaign against organizations primarily in Taiwan and Southeast Asia. The operator's reported language is the only country indicator used here.",
+       "cc": [
+        "CN"
+       ],
+       "cb": "language-or-infrastructure",
+       "sec": [
+        "government",
+        "crypto",
+        "critical-infrastructure"
+       ],
+       "q": "In November 2026, ThreatLabz discovered an unidentified Chinese-speaking threat actor using agentic AI-assisted attacks to target more than 50 organizations, primarily in Taiwan and Southeast Asia.",
+       "hx": {
+        "used": true,
+        "names": [
+         "Cairn"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "The cited source is a secondary news summary of Zscaler ThreatLabz research rather than the primary report itself, though it details specific evidence like recovered prompts and use of the Cairn framework and DeepSeek-Flash-Cyber model. Swapped to Zscaler ThreatLabz's own report (2026-12-09) by hand, which shows the recovered prompts.",
+      "primary_sources": [
+       "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "cairn-claude-code-deepseek-asia-campaign"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-10T1743Z-group-ib-financial-company-54-hour-agent-intrusion.json",
+   "family": "daily",
+   "swept": "2026-12-10",
+   "sources": [
+    {
+     "publisher": "Group-IB",
+     "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-10",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:group-ib-financial-company-54-hour-agent-intrusion",
+     "title": "AI agent reached 15.6 million records at a financial company",
+     "source_title": "AI agent financial data breach",
+     "date": "2026-12-10",
+     "publisher": "Group-IB",
+     "source_url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+     "actor": "Unidentified operator",
+     "targets": "An unnamed financial company",
+     "ai_use": "Group-IB reported that the agent generated more than 2,000 attack templates and about 400 scripts during a 54-hour intrusion. The date field uses the disclosure month because the research gives no date for this individual intrusion.",
+     "quote": "In one investigation, an AI agent spent 54 hours inside a financial company, writing more than 2,000 attack templates and about 400 scripts and reaching 15.6 million records. Group-IB recovered the agent’s own logs from the attacker’s server.",
+     "decision": {
+      "admit": {
+       "c": "daily:group-ib-financial-company-54-hour-agent-intrusion",
+       "id": "group-ib-financial-company-54-hour-agent-intrusion",
+       "t": "AI agent reached 15.6 million records at a financial company",
+       "d": "2026-12",
+       "dis": "2026-12-10",
+       "act": "Unidentified operator",
+       "at": "unknown",
+       "nx": null,
+       "tg": "An unnamed financial company",
+       "r": [
+        "agentic-intrusion",
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed AI agents"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "The agent spent 54 hours inside the company and reached 15.6 million records. The research does not establish that the records were exfiltrated.",
+       "g": "STRONG",
+       "gr": "Group-IB investigated the intrusion and reports measurements specific to it. The supplied research does not provide recovered prompts, model calls, or equivalent direct evidence.",
+       "s": "Group-IB reported that the agent generated more than 2,000 attack templates and about 400 scripts during a 54-hour intrusion. The date field uses the disclosure month because the research gives no date for this individual intrusion.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "finance"
+       ],
+       "q": "In one investigation, an AI agent spent 54 hours inside a financial company, writing more than 2,000 attack templates and about 400 scripts and reaching 15.6 million records. Group-IB recovered the agent’s own logs from the attacker’s server."
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "CONFIRMED",
+      "final": "STRONG",
+      "agree": false,
+      "reason": "Group-IB, the firm that investigated the intrusion, reported directly in a press release that it recovered the AI agent's own logs from the attacker's server showing it generated over 2,000 attack templates and 400 scripts.",
+      "primary_sources": [
+       "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "group-ib-financial-company-54-hour-agent-intrusion"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-10T1743Z-microsoft-cyberstrikeai-isp-intrusion-2026.json",
+   "family": "daily",
+   "swept": "2026-12-10",
+   "sources": [
+    {
+     "publisher": "Microsoft Threat Intelligence",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-10",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:microsoft-cyberstrikeai-isp-intrusion-2026",
+     "title": "CyberStrikeAI-linked operation breached an internet service provider and reached subscriber records within minutes",
+     "source_title": "Threat actors use AI-assisted framework to target Linux systems",
+     "date": "2026-12-01",
+     "publisher": "Microsoft Threat Intelligence",
+     "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+     "actor": "Unidentified operator",
+     "targets": "An unnamed internet service provider",
+     "ai_use": "Microsoft linked the operation's infrastructure to a CyberStrikeAI console and saw it query subscriber records about seven minutes after its first command. The date field uses the disclosure month because the report gives no date for the intrusion.",
+     "quote": "Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration.",
+     "decision": {
+      "admit": {
+       "c": "daily:microsoft-cyberstrikeai-isp-intrusion-2026",
+       "id": "microsoft-cyberstrikeai-isp-intrusion-2026",
+       "t": "CyberStrikeAI-linked operation breached an internet service provider and reached subscriber records within minutes",
+       "d": "2026-12",
+       "dis": "2026-12-01",
+       "act": "Unidentified operator",
+       "at": "unknown",
+       "nx": null,
+       "tg": "An unnamed internet service provider",
+       "r": [
+        "agentic-intrusion",
+        "ops-automation"
+       ],
+       "m": [
+        "CyberStrikeAI"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "The operation reached subscriber records and placed PHP shells on three peer servers within 13 minutes, and was contained within a few hours. Microsoft saw seven similar intrusions it does not confirm as CyberStrikeAI.",
+       "g": "STRONG",
+       "gr": "Microsoft investigated the intrusion and tied its infrastructure to a CyberStrikeAI console, but says this does not show how the work was split between the operator and the AI.",
+       "s": "Microsoft linked the operation's infrastructure to a CyberStrikeAI console and saw it query subscriber records about seven minutes after its first command. The date field uses the disclosure month because the report gives no date for the intrusion.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "telecom"
+       ],
+       "q": "Microsoft investigated an intrusion at an internet service provider where rapid, adaptive activity across Linux systems was consistent with AI-assisted orchestration.",
+       "hx": {
+        "used": true,
+        "names": [
+         "CyberStrikeAI"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "Microsoft investigated the intrusion itself and linked C2 infrastructure to a CyberStrikeAI console alongside rapid, iterative endpoint activity, providing credible primary-source inference of AI assistance. However, Microsoft only assesses that AI may have assisted portions of the operation and explicitly notes its evidence does not show whether a human or a model selected each action, stopping short of direct evidence such as recovered prompts or model-call telemetry.",
+      "primary_sources": [
+       "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "microsoft-cyberstrikeai-isp-intrusion-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-10T1743Z-suspected-artex-us-federal-agency-intrusions.json",
+   "family": "daily",
+   "swept": "2026-12-10",
+   "sources": [
+    {
+     "publisher": "TechTimes",
+     "url": "https://www.techtimes.com/articles/332297/20261207/china-linked-hackers-suspected-breaching-cia-fbi-usda-artex-ai-farm-deadline-extended.htm",
+     "kind": "press",
+     "swept": "2026-12-10",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:suspected-artex-us-federal-agency-intrusions",
+     "title": "Suspected ARTEX campaign targeted systems used by US federal agencies",
+     "source_title": "China-Linked Hackers Suspected of Breaching CIA, FBI, USDA With ARTEX AI",
+     "date": "2026-12-07",
+     "publisher": "TechTimes",
+     "source_url": "https://www.techtimes.com/articles/332297/20261207/china-linked-hackers-suspected-breaching-cia-fbi-usda-artex-ai-farm-deadline-extended.htm",
+     "actor": "Unidentified suspected China-linked hackers",
+     "targets": "Systems used by the CIA, the FBI's National Crime Information Center and the US Department of Agriculture",
+     "ai_use": "December reporting describes suspected use of ARTEX against systems used by three US agencies. The date field uses the disclosure month because the research does not date the intrusions.",
+     "quote": "Unnamed US officials told The New York Times on Friday, Dec. 4, that China-linked hackers most likely broke into CIA, FBI and Agriculture Department systems using the AI agent framework Artex, a claim that rests on anonymous sources and leaves open what, if anything, was stolen.",
+     "decision": {
+      "admit": {
+       "c": "daily:suspected-artex-us-federal-agency-intrusions",
+       "id": "suspected-artex-us-federal-agency-intrusions",
+       "t": "Suspected ARTEX campaign targeted systems used by US federal agencies",
+       "d": "2026-12",
+       "dis": "2026-12-07",
+       "act": "Unidentified suspected China-linked hackers",
+       "at": "unknown",
+       "nx": "Suspected China nexus",
+       "tg": "Systems used by the CIA, the FBI's National Crime Information Center and the US Department of Agriculture",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "ARTEX"
+       ],
+       "mb": "unknown",
+       "au": "semi-autonomous",
+       "o": "Reports described suspected intrusions. The extent of access remains unconfirmed in the supplied research.",
+       "g": "SUSPECTED",
+       "gr": "Press reports relay officials' assessments linking the suspected intrusions to ARTEX and China. The supplied research offers no direct evidence tying the framework to the affected systems.",
+       "s": "December reporting describes suspected use of ARTEX against systems used by three US agencies. The date field uses the disclosure month because the research does not date the intrusions.",
+       "cc": [
+        "CN"
+       ],
+       "cb": "attributed",
+       "sec": [
+        "government"
+       ],
+       "q": "Unnamed US officials told The New York Times on Friday, Dec. 4, that China-linked hackers most likely broke into CIA, FBI and Agriculture Department systems using the AI agent framework Artex, a claim that rests on anonymous sources and leaves open what, if anything, was stolen.",
+       "hx": {
+        "used": true,
+        "names": [
+         "ARTEX"
+        ],
+        "kind": "custom"
+       }
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The source is a secondary news article relaying unconfirmed claims from unnamed US officials to other outlets that the Artex AI framework was likely used in the federal breaches.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "suspected-artex-us-federal-agency-intrusions"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-abacus-research-ai-agent-breach.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "AI Incident Database",
+     "url": "https://incidentdatabase.ai/cite/1902/",
+     "kind": "incident-database",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:abacus-research-ai-agent-breach",
+     "title": "Abacus Research reports AI-agent intrusion disrupting electronic business services",
+     "source_title": "Incident 1902",
+     "date": "2026-12-09",
+     "publisher": "AI Incident Database",
+     "source_url": "https://incidentdatabase.ai/cite/1902/",
+     "actor": "Unidentified attackers",
+     "targets": "Abacus Research AG and users of its electronic business services in Switzerland",
+     "ai_use": "Abacus Business Solutions reportedly said attackers used AI agents to gain access to Abacus Research's systems. The intrusion affected electronic document exchanges and exposed email and contact information. The disclosure month is used because the underlying attack date was not supplied.",
+     "quote": "Abacus Business Solutions said attackers used AI agents to access internal systems at business software maker Abacus Research in Wittenbach, Switzerland. Abacus Research took servers offline, disrupting customers' automated exchange of invoices and purchase orders for several days.",
+     "decision": {
+      "admit": {
+       "c": "daily:abacus-research-ai-agent-breach",
+       "id": "abacus-research-ai-agent-breach",
+       "t": "Abacus Research reports AI-agent intrusion disrupting electronic business services",
+       "d": "2026-12",
+       "dis": "2026-12-09",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Abacus Research AG and users of its electronic business services in Switzerland",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "Unnamed AI agents"
+       ],
+       "mb": "stated-by-victim",
+       "au": "semi-autonomous",
+       "o": "Invoice and purchase-order exchanges were disrupted, and emails and contact information were reportedly stolen.",
+       "g": "SUSPECTED",
+       "gr": "The AI Incident Database attributes the AI-agent claim to Abacus Business Solutions. The supplied research provides neither a direct victim statement nor technical evidence establishing agent use.",
+       "s": "Abacus Business Solutions reportedly said attackers used AI agents to gain access to Abacus Research's systems. The intrusion affected electronic document exchanges and exposed email and contact information. The disclosure month is used because the underlying attack date was not supplied.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "technology",
+        "enterprise-broad"
+       ],
+       "q": "Abacus Business Solutions said attackers used AI agents to access internal systems at business software maker Abacus Research in Wittenbach, Switzerland. Abacus Research took servers offline, disrupting customers' automated exchange of invoices and purchase orders for several days."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The only cited source is a third-party AI Incident Database entry giving a brief second-hand summary that Abacus Business Solutions said attackers used AI agents. The provided text contains no primary source statement, verbatim quote from original reporting, or technical details supporting the claim.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "abacus-research-ai-agent-breach"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-clickfix-opencode-crypto-users.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:clickfix-opencode-crypto-users",
+     "title": "ClickFix campaign launches OpenCode with attacker-controlled instructions on cryptocurrency users' devices",
+     "source_title": "ClickFix campaign targets crypto users with AI coding agent",
+     "date": "2026-12-08",
+     "publisher": "Microsoft",
+     "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+     "actor": "Unidentified ClickFix operators",
+     "targets": "Cryptocurrency users",
+     "ai_use": "A fake CAPTCHA persuaded cryptocurrency users to execute a command that installed a malicious browser extension and launched OpenCode. The attacker-directed coding agent could support browser-data collection and remote operations. The research gives the disclosure month without specifying the campaign's start date.",
+     "quote": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent.",
+     "decision": {
+      "admit": {
+       "c": "daily:clickfix-opencode-crypto-users",
+       "id": "clickfix-opencode-crypto-users",
+       "t": "ClickFix campaign launches OpenCode with attacker-controlled instructions on cryptocurrency users' devices",
+       "d": "2026-12",
+       "dis": "2026-12-08",
+       "act": "Unidentified ClickFix operators",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Cryptocurrency users",
+       "r": [
+        "social-engineering",
+        "agent-hijack",
+        "ops-automation"
+       ],
+       "m": [
+        "OpenCode"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "The infection chain installed a malicious browser extension and launched a legitimate coding agent under attacker control. Successful theft of cryptocurrency was not established.",
+       "g": "CONFIRMED",
+       "gr": "Microsoft documented an observed infection chain that launched OpenCode with attacker-controlled instructions on victim devices, providing direct evidence of agent execution.",
+       "s": "A fake CAPTCHA persuaded cryptocurrency users to execute a command that installed a malicious browser extension and launched OpenCode. The attacker-directed coding agent could support browser-data collection and remote operations. The research gives the disclosure month without specifying the campaign's start date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "crypto",
+        "individuals"
+       ],
+       "q": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent.",
+       "mu": [
+        {
+         "name": "OpenCode",
+         "vendor": "Unknown",
+         "openness": "unknown",
+         "kind": "coding-agent"
+        }
+       ],
+       "hx": {
+        "used": true,
+        "names": [
+         "OpenCode"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "CONFIRMED",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "Microsoft Threat Intelligence directly analyzed the campaign and presented concrete technical evidence of AI execution within the malware chain. Its report documents the PowerShell runner that installs and invokes the OpenCode AI coding agent, the configured free-tier models, and the recovered fallback prompt.",
+      "primary_sources": [
+       "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "clickfix-opencode-crypto-users"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-clutch-bedrock-eight-million-requests.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "Clutch Security",
+     "url": "https://www.clutch.security/blog/llmjacking-from-the-bottom-up",
+     "kind": "vendor-ti",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:clutch-bedrock-eight-million-requests",
+     "title": "Stolen AWS key generates eight million unauthorized Bedrock requests in 30 hours",
+     "source_title": "LLMjacking from the Bottom Up",
+     "date": "2026-12-10",
+     "publisher": "Clutch Security",
+     "source_url": "https://www.clutch.security/blog/llmjacking-from-the-bottom-up",
+     "actor": "Unidentified LLMjacking operators",
+     "targets": "An unnamed Clutch Security customer using AWS",
+     "ai_use": "An attacker abused stolen AWS credentials to invoke models through Amazon Bedrock at high volume. The investigation linked eight million requests to one key over a 30-hour period. Most requests went to Anthropic's Claude Opus models. The attack date was not supplied, so the disclosure month is used.",
+     "quote": "In thirty hours, one AWS access key sent 8 million requests to Amazon Bedrock, most of them to Claude Opus models.",
+     "decision": {
+      "admit": {
+       "c": "daily:clutch-bedrock-eight-million-requests",
+       "id": "clutch-bedrock-eight-million-requests",
+       "t": "Stolen AWS key generates eight million unauthorized Bedrock requests in 30 hours",
+       "d": "2026-12",
+       "dis": "2026-12-10",
+       "act": "Unidentified LLMjacking operators",
+       "at": "criminal",
+       "nx": null,
+       "tg": "An unnamed Clutch Security customer using AWS",
+       "r": [
+        "llmjacking"
+       ],
+       "m": [
+        "Claude",
+        "AWS Bedrock"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "assist",
+       "o": "A stolen AWS key was used to generate eight million Bedrock requests over approximately 30 hours.",
+       "g": "CONFIRMED",
+       "gr": "Clutch Security investigated the incident with the customer's security team and reported measured Bedrock request volumes associated with the compromised key.",
+       "s": "An attacker abused stolen AWS credentials to invoke models through Amazon Bedrock at high volume. The investigation linked eight million requests to one key over a 30-hour period. Most requests went to Anthropic's Claude Opus models. The attack date was not supplied, so the disclosure month is used.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "ai-platforms",
+        "enterprise-broad"
+       ],
+       "q": "In thirty hours, one AWS access key sent 8 million requests to Amazon Bedrock, most of them to Claude Opus models."
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "CONFIRMED",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "Clutch Security investigated the breach alongside the victim's security team and reconstructed the operation from cloud activity logs. Its report cites concrete telemetry showing eight million InvokeModel and InvokeModelWithResponseStream requests to Amazon Bedrock's Claude Opus models in 30 hours, along with attacker-created Bedrock API keys.",
+      "primary_sources": [
+       "https://www.clutch.security/blog/llmjacking-from-the-bottom-up"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "clutch-bedrock-eight-million-requests"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-coalition-parent-ceo-deepfake-teams-fraud.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "AI Watch",
+     "url": "https://ai-watch.live/event/coalition-deepfake-ceo-teams-call-190k-transfer",
+     "kind": "incident-database",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Risk & Insurance",
+     "url": "https://riskandinsurance.com/fraud-and-deepfakes-not-copyright-suits-drive-most-a-i-losses-reaching-businesses/",
+     "kind": "press",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:coalition-parent-ceo-deepfake-teams-fraud",
+     "title": "Deepfake of parent-company CEO persuades employee to wire approximately $190,000",
+     "source_title": "Coalition deepfake CEO Teams call leads to $190,000 transfer",
+     "date": "2026-12-08",
+     "publisher": "AI Watch",
+     "source_url": "https://ai-watch.live/event/coalition-deepfake-ceo-teams-call-190k-transfer",
+     "actor": "Unidentified fraudsters",
+     "targets": "An employee of an unnamed company",
+     "ai_use": "Fraudsters impersonated the CEO of the victim company's parent organization during a Microsoft Teams call. They presented a supposed confidential acquisition, a fabricated nondisclosure agreement and a fictitious law firm to persuade an employee to transfer money. The incident date was not specified, so the disclosure month is used.",
+     "quote": "Cyber insurer Coalition disclosed a claim in which an employee transferred about US$190,000 (about £140,000) to a criminal-controlled Hong Kong bank account after a Microsoft Teams call with an AI deepfake of their employer's parent-company CEO, about a supposed confidential acquisition in Asia. The employee also signed a fake NDA and checked instructions with a fictitious law firm.",
+     "decision": {
+      "admit": {
+       "c": "daily:coalition-parent-ceo-deepfake-teams-fraud",
+       "id": "coalition-parent-ceo-deepfake-teams-fraud",
+       "t": "Deepfake of parent-company CEO persuades employee to wire approximately $190,000",
+       "d": "2026-12",
+       "dis": "2026-12-08",
+       "act": "Unidentified fraudsters",
+       "at": "criminal",
+       "nx": null,
+       "tg": "An employee of an unnamed company",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed deepfake video"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "assist",
+       "o": "An employee wired approximately $190,000 to the fraudsters.",
+       "g": "SUSPECTED",
+       "gr": "Two secondary accounts describe a specific insurance case reported by Coalition. The supplied research contains no primary investigation or forensic evidence establishing how the video was generated.",
+       "s": "Fraudsters impersonated the CEO of the victim company's parent organization during a Microsoft Teams call. They presented a supposed confidential acquisition, a fabricated nondisclosure agreement and a fictitious law firm to persuade an employee to transfer money. The incident date was not specified, so the disclosure month is used.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "enterprise-broad"
+       ],
+       "q": "Cyber insurer Coalition disclosed a claim in which an employee transferred about US$190,000 (about £140,000) to a criminal-controlled Hong Kong bank account after a Microsoft Teams call with an AI deepfake of their employer's parent-company CEO, about a supposed confidential acquisition in Asia. The employee also signed a fake NDA and checked instructions with a fictitious law firm.",
+       "extra": [
+        {
+         "title": "Fraud and Deepfakes, Not Copyright Suits, Drive Most A.I. Losses Reaching Businesses",
+         "publisher": "Risk & Insurance",
+         "url": "https://riskandinsurance.com/fraud-and-deepfakes-not-copyright-suits-drive-most-a-i-losses-reaching-businesses/",
+         "date": "2026-12-17"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "Both cited pages are secondary summaries of an unnamed insured's claim referenced by cyber insurer Coalition rather than reports from the victim or an investigating firm. Neither source provides a verbatim primary statement or technical evidence demonstrating that an AI deepfake was used.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "coalition-parent-ceo-deepfake-teams-fraud"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-coalition-principal-voice-clone-three-wires.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "Risk & Insurance",
+     "url": "https://riskandinsurance.com/fraud-and-deepfakes-not-copyright-suits-drive-most-a-i-losses-reaching-businesses/",
+     "kind": "press",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:coalition-executive-voice-clone-three-wires",
+     "title": "Cloned voice of a company executive induces banker to send approximately $255,000",
+     "source_title": "Fraud and Deepfakes, Not Copyright Suits, Drive Most A.I. Losses Reaching Businesses",
+     "date": "2026-12-17",
+     "publisher": "Risk & Insurance",
+     "source_url": "https://riskandinsurance.com/fraud-and-deepfakes-not-copyright-suits-drive-most-a-i-losses-reaching-businesses/",
+     "actor": "Unidentified fraudsters",
+     "targets": "A banker and an unnamed company's accounts",
+     "ai_use": "Fraudsters reportedly used a cloned voice to impersonate a company executive when communicating with a banker. The impersonation resulted in three wire transfers totaling about $255,000. The incident date was not specified, so the disclosure month is used.",
+     "quote": "In one example Coalition cited, a fraudster used a cloned voice to impersonate a company principal on a call with his own banker, resulting in three wires totaling about $255,000; the claim was paid under the insured’s policy.",
+     "decision": {
+      "admit": {
+       "c": "daily:coalition-executive-voice-clone-three-wires",
+       "id": "coalition-executive-voice-clone-three-wires",
+       "t": "Cloned voice of a company executive induces banker to send approximately $255,000",
+       "d": "2026-12",
+       "dis": "2026-12-17",
+       "act": "Unidentified fraudsters",
+       "at": "criminal",
+       "nx": null,
+       "tg": "A banker and an unnamed company's accounts",
+       "r": [
+        "deepfake",
+        "social-engineering",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed voice clone"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "assist",
+       "o": "Three wire transfers totaling approximately $255,000 were made.",
+       "g": "SUSPECTED",
+       "gr": "Risk & Insurance relayed a specific Coalition insurance case involving alleged voice cloning. The supplied research provides no direct forensic evidence or primary account establishing the audio's origin.",
+       "s": "Fraudsters reportedly used a cloned voice to impersonate a company executive when communicating with a banker. The impersonation resulted in three wire transfers totaling about $255,000. The incident date was not specified, so the disclosure month is used.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "finance",
+        "enterprise-broad"
+       ],
+       "q": "In one example Coalition cited, a fraudster used a cloned voice to impersonate a company principal on a call with his own banker, resulting in three wires totaling about $255,000; the claim was paid under the insured’s policy."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The record relies on a second-hand insurance trade article summarizing a Coalition report that mentions an unnamed company principal and undated wire transfer fraud in a single sentence. No primary source, victim identity, or technical evidence establishing voice cloning is provided.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "coalition-executive-voice-clone-three-wires"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-inception-artex-data-extortion.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "CyberScoop",
+     "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+     "kind": "press",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "The Register",
+     "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+     "kind": "press",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:inception-artex-data-extortion",
+     "title": "Inception extortion group uses data obtained through an ARTEX intrusion",
+     "source_title": "Unit 42 links extortion group Inception to ARTEX AI framework",
+     "date": "2026-12-15",
+     "publisher": "CyberScoop",
+     "source_url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+     "actor": "Inception and potentially a separate ARTEX operator",
+     "targets": "At least one unnamed extortion victim",
+     "ai_use": "Palo Alto Networks Unit 42 linked an ARTEX-assisted intrusion to data used by the Inception extortion group. Investigators could not determine whether Inception ran the framework or obtained the data from another operator. The disclosure month is used because the intrusion date was not supplied.",
+     "quote": "Unit 42 says new tranches of data were likely obtained using ARTEX, but it cannot say for certain if the group itself is using the tools or if Inception is partnering with another threat actor for data collection.",
+     "decision": {
+      "admit": {
+       "c": "daily:inception-artex-data-extortion",
+       "id": "inception-artex-data-extortion",
+       "t": "Inception extortion group uses data obtained through an ARTEX intrusion",
+       "d": "2026-12",
+       "dis": "2026-12-15",
+       "act": "Inception and potentially a separate ARTEX operator",
+       "at": "criminal",
+       "nx": null,
+       "tg": "At least one unnamed extortion victim",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "ARTEX"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "Data obtained through an ARTEX-assisted intrusion was used to extort at least one victim.",
+       "g": "STRONG",
+       "gr": "Original press reporting attributes the connection between ARTEX-obtained data and a specific extortion case to Unit 42 investigators. The supplied sources do not establish whether Inception directly operated ARTEX.",
+       "s": "Palo Alto Networks Unit 42 linked an ARTEX-assisted intrusion to data used by the Inception extortion group. Investigators could not determine whether Inception ran the framework or obtained the data from another operator. The disclosure month is used because the intrusion date was not supplied.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "unknown"
+       ],
+       "q": "Unit 42 says new tranches of data were likely obtained using ARTEX, but it cannot say for certain if the group itself is using the tools or if Inception is partnering with another threat actor for data collection.",
+       "hx": {
+        "used": true,
+        "names": [
+         "ARTEX"
+        ],
+        "kind": "custom"
+       },
+       "extra": [
+        {
+         "title": "Inception joins the ARTEX hacking party",
+         "publisher": "The Register",
+         "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+         "date": "2026-12-17"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "CyberScoop and The Register relay on-record interviews with a Palo Alto Networks Unit 42 researcher stating that Unit 42 matched intrusion artifacts, including user-agent strings, to the ARTEX AI framework in at least one victim investigation tied to Inception's stolen data. Because the cited URLs are news articles reporting a cybersecurity vendor's findings rather than a primary report or shown primary evidence, the record falls short of CONFIRMED.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "inception-artex-data-extortion"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-jpcert-stolen-aws-credentials-bedrock.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "JPCERT/CC",
+     "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_resource_hijacking.html",
+     "kind": "regional-cert",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "OpenAttacks",
+     "url": "https://openattacks.ai/attacks/jpcert-cc-ai-resource-hijacking-2026-12/",
+     "kind": "incident-database",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "JPCERT/CC",
+     "url": "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html",
+     "kind": "regional-cert",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:jpcert-stolen-aws-credentials-bedrock",
+     "title": "JPCERT/CC reports unauthorized Bedrock use through stolen AWS credentials",
+     "source_title": "AI resource hijacking",
+     "date": "2026-12-10",
+     "publisher": "JPCERT/CC",
+     "source_url": "https://blogs.jpcert.or.jp/en/2026/12/ai_resource_hijacking.html",
+     "actor": "Unidentified attackers",
+     "targets": "AWS account holders whose credentials were compromised",
+     "ai_use": "JPCERT/CC reported that attackers used stolen AWS credentials to access Bedrock. Its subsequent analysis discussed the possibility that hijacked AI resources support offensive agents, although that connection was not established for this incident. The disclosure month is used because the attack date was not supplied.",
+     "quote": "For example, we have identified incidents in which attackers obtained exposed access key IDs and secret access keys associated with AWS IAM users and abused AI models available through Amazon Bedrock.",
+     "decision": {
+      "admit": {
+       "c": "daily:jpcert-stolen-aws-credentials-bedrock",
+       "id": "jpcert-stolen-aws-credentials-bedrock",
+       "t": "JPCERT/CC reports unauthorized Bedrock use through stolen AWS credentials",
+       "d": "2026-12",
+       "dis": "2026-12-10",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "AWS account holders whose credentials were compromised",
+       "r": [
+        "llmjacking"
+       ],
+       "m": [
+        "AWS Bedrock"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "assist",
+       "o": "Attackers used compromised AWS credentials to invoke Amazon Bedrock.",
+       "g": "STRONG",
+       "gr": "The reporting identifies a specific instance of unauthorized Bedrock invocation investigated by JPCERT/CC. The supplied account does not reproduce the underlying telemetry or establish whether the stolen access powered subsequent agentic intrusions.",
+       "s": "JPCERT/CC reported that attackers used stolen AWS credentials to access Bedrock. Its subsequent analysis discussed the possibility that hijacked AI resources support offensive agents, although that connection was not established for this incident. The disclosure month is used because the attack date was not supplied.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "ai-platforms"
+       ],
+       "q": "For example, we have identified incidents in which attackers obtained exposed access key IDs and secret access keys associated with AWS IAM users and abused AI models available through Amazon Bedrock.",
+       "extra": [
+        {
+         "title": "JPCERT/CC AI resource hijacking",
+         "publisher": "OpenAttacks",
+         "url": "https://openattacks.ai/attacks/jpcert-cc-ai-resource-hijacking-2026-12/",
+         "date": "2026-12-10"
+        },
+        {
+         "title": "Challenges in Developing a Long-Term Response to AI-Assisted Cyber Attacks",
+         "publisher": "JPCERT/CC",
+         "url": "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html",
+         "date": "2026-12-14"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "JPCERT/CC credibly reports from its investigations and incident reports that attackers used exposed AWS IAM keys to invoke Amazon Bedrock models and run up multi-million-yen bills. However, the posts state this finding at a high level without showing telemetry, logs, recovered prompts, or other direct artifacts for the Bedrock abuse.",
+      "primary_sources": [
+       "https://blogs.jpcert.or.jp/en/2026/12/ai_resource_hijacking.html",
+       "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "jpcert-stolen-aws-credentials-bedrock"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-microsoft-artex-enterprise-credential-containment.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "Microsoft",
+     "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399",
+     "kind": "vendor-ti",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:microsoft-artex-enterprise-credential-containment",
+     "title": "ARTEX intrusion at large enterprise triggers containment of more than 20 accounts",
+     "source_title": "Protect against agentic offensive frameworks with Microsoft Defender and Microsoft",
+     "date": "2026-12-17",
+     "publisher": "Microsoft",
+     "source_url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399",
+     "actor": "Unidentified attacker",
+     "targets": "An unnamed large enterprise and its internet-facing web servers",
+     "ai_use": "An attacker used ARTEX against an enterprise's internet-facing web servers and subsequently extracted credentials from memory. Microsoft defenses restricted compromised accounts and blocked thousands of credential-use attempts. The underlying model and incident date were not supplied, so the disclosure month is used.",
+     "quote": "Earlier this month, an attacker used ARTEX against a large enterprise. The attacker came in through internet-facing web servers and dumped credentials from memory.",
+     "decision": {
+      "admit": {
+       "c": "daily:microsoft-artex-enterprise-credential-containment",
+       "id": "microsoft-artex-enterprise-credential-containment",
+       "t": "ARTEX intrusion at large enterprise triggers containment of more than 20 accounts",
+       "d": "2026-12",
+       "dis": "2026-12-17",
+       "act": "Unidentified attacker",
+       "at": "unknown",
+       "nx": null,
+       "tg": "An unnamed large enterprise and its internet-facing web servers",
+       "r": [
+        "agentic-intrusion",
+        "ops-automation"
+       ],
+       "m": [
+        "ARTEX"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "The attacker dumped credentials from memory. Microsoft reported containing more than 20 accounts and blocking thousands of attempted credential uses.",
+       "g": "STRONG",
+       "gr": "Microsoft reports from on-premises Defender telemetry that an attacker used the ARTEX AI framework against a large enterprise and details the automated containment timeline. However, the post shows only defensive response metrics rather than underlying evidence of AI use such as ARTEX commands, prompts, or model telemetry.",
+       "s": "An attacker used ARTEX against an enterprise's internet-facing web servers and subsequently extracted credentials from memory. Microsoft defenses restricted compromised accounts and blocked thousands of credential-use attempts. The underlying model and incident date were not supplied, so the disclosure month is used.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "enterprise-broad"
+       ],
+       "q": "Earlier this month, an attacker used ARTEX against a large enterprise. The attacker came in through internet-facing web servers and dumped credentials from memory.",
+       "hx": {
+        "used": true,
+        "names": [
+         "ARTEX"
+        ],
+        "kind": "custom"
+       }
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": false,
+      "reason": "Microsoft reports from on-premises Defender telemetry that an attacker used the ARTEX AI framework against a large enterprise and details the automated containment timeline. However, the post shows only defensive response metrics rather than underlying evidence of AI use such as ARTEX commands, prompts, or model telemetry.",
+      "primary_sources": [
+       "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "microsoft-artex-enterprise-credential-containment"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-nemesiis-artex-privileged-cloud-access.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Microsoft",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:nemesiis-artex-privileged-cloud-access",
+     "title": "ARTEX-assisted exploitation of ASP.NET and IIS servers reaches privileged cloud access",
+     "source_title": "Critical ASP.NET/IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
+     "date": "2026-12-11",
+     "publisher": "Microsoft",
+     "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+     "actor": "Unidentified attackers",
+     "targets": "Organizations running vulnerable ASP.NET and IIS web servers",
+     "ai_use": "Microsoft observed attackers using agentic offensive frameworks, including ARTEX, in real exploitation of the NemesIIS vulnerability. One campaign progressed to highly privileged cloud access in under three hours. The research does not identify the underlying language model or a more precise attack date.",
+     "quote": "Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks.",
+     "decision": {
+      "admit": {
+       "c": "daily:nemesiis-artex-privileged-cloud-access",
+       "id": "nemesiis-artex-privileged-cloud-access",
+       "t": "ARTEX-assisted exploitation of ASP.NET and IIS servers reaches privileged cloud access",
+       "d": "2026-12",
+       "dis": "2026-12-15",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Organizations running vulnerable ASP.NET and IIS web servers",
+       "r": [
+        "agentic-intrusion",
+        "ops-automation"
+       ],
+       "m": [
+        "ARTEX"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "One reported campaign reached highly privileged cloud access in under three hours.",
+       "g": "CONFIRMED",
+       "gr": "Microsoft reported directly observing ARTEX and other agentic frameworks during exploitation of CVE-2026-142748 and described a campaign that rapidly obtained privileged cloud access.",
+       "s": "Microsoft observed attackers using agentic offensive frameworks, including ARTEX, in real exploitation of the NemesIIS vulnerability. One campaign progressed to highly privileged cloud access in under three hours. The research does not identify the underlying language model or a more precise attack date.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "enterprise-broad"
+       ],
+       "q": "Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks.",
+       "hx": {
+        "used": true,
+        "names": [
+         "ARTEX"
+        ],
+        "kind": "custom"
+       },
+       "extra": [
+        {
+         "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+         "publisher": "Microsoft",
+         "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+         "date": "2026-12-11"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "CONFIRMED",
+      "final": "CONFIRMED",
+      "agree": true,
+      "reason": "Microsoft directly investigated the intrusions, states that attackers used the AI agentic offensive framework ARTEX to exploit CVE-2026-142748, and shows concrete host telemetry from a compromised IIS server executing an ARTEX command probe with its framework name and intent ID (cmd /c echo artex-7421) followed by automated post-exploitation commands.",
+      "primary_sources": [
+       "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+       "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "nemesiis-artex-privileged-cloud-access"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-18T1055Z-wallstreet-ransomware-ai-assisted-scripts.json",
+   "family": "daily",
+   "swept": "2026-12-18",
+   "sources": [
+    {
+     "publisher": "Symantec",
+     "url": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
+     "kind": "vendor-ti",
+     "swept": "2026-12-18",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:wallstreet-ransomware-ai-assisted-scripts",
+     "title": "WallStreet ransomware attackers use likely AI-assisted scripts before deployment",
+     "source_title": "Machine Speed",
+     "date": "2026-12-15",
+     "publisher": "Symantec",
+     "source_url": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
+     "actor": "WallStreet ransomware operators",
+     "targets": "An unnamed organization affected by WallStreet ransomware",
+     "ai_use": "Symantec identified evidence of AI-assisted scripting during an intrusion that preceded a September 2026 WallStreet ransomware deployment. The research does not identify a model or establish runtime AI functionality in the ransomware.",
+     "quote": "We found no typos across hundreds of commands and assess with high confidence that the scripts were written with AI assistance.",
+     "decision": {
+      "admit": {
+       "c": "daily:wallstreet-ransomware-ai-assisted-scripts",
+       "id": "wallstreet-ransomware-ai-assisted-scripts",
+       "t": "WallStreet ransomware attackers use likely AI-assisted scripts before deployment",
+       "d": "2026-09",
+       "dis": "2026-12-15",
+       "act": "WallStreet ransomware operators",
+       "at": "criminal",
+       "nx": null,
+       "tg": "An unnamed organization affected by WallStreet ransomware",
+       "r": [
+        "malware-dev"
+       ],
+       "m": [
+        "Unnamed AI coding tools"
+       ],
+       "mb": "inferred",
+       "au": "assist",
+       "o": "Attackers deployed WallStreet ransomware in September 2026 following an intrusion involving likely AI-assisted scripts.",
+       "g": "STRONG",
+       "gr": "Symantec assessed with high confidence that scripts used during the intrusion were AI-assisted. Its assessment was based on artifacts and did not establish AI generation of the ransomware payload.",
+       "s": "Symantec identified evidence of AI-assisted scripting during an intrusion that preceded a September 2026 WallStreet ransomware deployment. The research does not identify a model or establish runtime AI functionality in the ransomware.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "enterprise-broad"
+       ],
+       "q": "We found no typos across hundreds of commands and assess with high confidence that the scripts were written with AI assistance."
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "Symantec investigated the intrusion directly and inferred with high confidence that the pre-ransomware scripts were written with AI assistance based on artifacts such as over 100 long, banner-labeled scripts with no typos across hundreds of commands. However, it does not show direct proof such as recovered prompts, provider telemetry, or model-calling malware.",
+      "primary_sources": [
+       "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "wallstreet-ransomware-ai-assisted-scripts"
      }
     }
    ]

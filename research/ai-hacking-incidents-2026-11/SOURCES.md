@@ -1,6 +1,6 @@
 # Sources
 
-Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti, 61 press, 16 government, 16 incident-database, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
+Every source in the registry as of 2026-12-18: 286 in 8 families (163 vendor-ti, 63 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
 
 ## vendor-ti
 
@@ -27,6 +27,7 @@ Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti,
 - Cleafy (swept, 2026-11-17) — https://cleafy.com/
 - Cloudflare Cloudforce One (swept, 2026-11-17) — https://blog.cloudflare.com/
 - CloudSEK (swept, 2026-11-17) — https://www.cloudsek.com/blog
+- Clutch Security (cited) — https://www.clutch.security/
 - Coalition (swept, 2026-11-17) — https://www.coalitioninc.com/
 - Cofense (swept, 2026-11-17) — https://cofense.com/
 - CrowdStrike (swept, 2026-11-17) — https://www.crowdstrike.com/en-us/blog/
@@ -193,6 +194,7 @@ Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti,
 - Hackread (swept, 2026-11-17) — https://hackread.com/
 - Hindustan Times (swept, 2026-11-17) — https://www.hindustantimes.com/india-news/deepfake-scammers-trick-indian-man-into-transferring-money-police-investigating-multi-million-rupee-scam-101689622291654.html
 - Infosecurity Magazine (swept, 2026-11-17) — https://www.infosecurity-magazine.com/
+- Inside Cybersecurity (cited) — https://insidecybersec.com/
 - Jalopnik (swept, 2026-11-17) — https://www.jalopnik.com/
 - Korea Herald (swept, 2026-11-17) — https://www.koreaherald.com/
 - Korea JoongAng Daily (swept, 2026-11-17) — https://www.koreajoongangdaily.com/
@@ -208,6 +210,7 @@ Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti,
 - Resilient Cyber (cited) — https://www.resilientcyber.io/p/from-industrialized-discovery-to-operations
 - Resultsense (swept, 2026-11-17) — https://www.resultsense.com/
 - Reuters (unreachable) — https://www.reuters.com/
+- Risk & Insurance (cited) — https://riskandinsurance.com/
 - Risky Business (swept, 2026-11-17) — https://news.risky.biz/
 - SC Media (unreachable) — https://www.scworld.com/
 - Security Affairs (swept, 2026-11-17) — https://securityaffairs.com/
@@ -231,6 +234,28 @@ Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti,
 - Yahoo News (swept, 2026-11-17) — https://www.yahoo.com/
 - Yomiuri Shimbun (swept, 2026-11-17) — https://www.yomiuri.co.jp/national/20250227-OYT1T50322/
 
+## incident-database
+
+- AI Adoption: AI-Powered Cyber Attacks record (swept, 2026-11-17) — https://aiadoption.org/record/ai-powered-cyber-attacks/
+- AI Incident Database (Responsible AI Collaborative) (swept, 2026-11-17) — https://incidentdatabase.ai/
+- AI Risk Wire: AI cyberattacks register (swept, 2026-11-17) — https://airiskwire.com/incidents/ai-cyberattacks
+- AI Threat Watch case files (aithreat.io) (swept, 2026-11-17) — https://aithreat.io/cases/
+- AI Threat Watch wire (ai-threat.watch) attackers-using-AI feed (swept, 2026-11-17) — https://ai-threat.watch/ai-enabled/
+- AI Watch (cited) — https://ai-watch.live/
+- Alignment Incident Database (swept, 2026-11-17) — https://mcscope.github.io/
+- CSIS Significant Cyber Incidents (swept, 2026-11-17) — https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
+- Cybersecurity Tracker takedowns and arrests (swept, 2026-11-17) — https://cybersecuritytracker.ai/takedowns/
+- Detect Deepfakes (cited) — https://www.detectdeepfakes.com/
+- GuardionAI AI Incidents Database (swept, 2026-11-17) — https://guardion.ai/ai-incidents
+- MIT AI Risk Repository AI incidents (unreachable) — https://airisk.mit.edu/ai-incidents
+- MITRE ATLAS case studies (swept, 2026-11-17) — https://atlas.mitre.org/atlas-data/dist/v6/ATLAS-2026.07.yaml
+- NOPE AI incident tracker (swept, 2026-11-17) — https://nope.net/incidents
+- OECD AI Incidents and Hazards Monitor (swept, 2026-11-17) — https://oecd.ai/en/incidents
+- OpenAttacks (cited) — https://openattacks.ai/
+- Resemble AI Global Deepfake and Agentic AI Incident Database (swept, 2026-11-17) — https://www.resemble.ai/learn/deepfake-incident-database/
+- Substrate datasets: Vulnerability & Breach Data ai-incidents and Offensive AI Harnesses (the maintainer's own) (swept, 2026-11-17) — https://github.com/danielmiessler/substrate/tree/main/Data/Vulnerability-And-Breach-Data
+- Tim McAllister AI cybersecurity incident dashboard (swept, 2026-11-17) — https://www.timmcallister.io/ai-incidents
+
 ## government
 
 - Australia ASD ACSC (swept, 2026-11-17) — https://www.cyber.gov.au/publication/annual-cyber-threat-report-2025-26/executive-summary
@@ -249,25 +274,6 @@ Every source in the registry as of 2026-12-08: 280 in 8 families (162 vendor-ti,
 - UK NCSC and National Crime Agency (swept, 2026-11-17) — https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027
 - Ukraine SSSCIP and CERT-UA (swept, 2026-11-17) — https://cip.gov.ua/en/statics/analitichni-materiali-derzhspeczv-yazku
 - US Department of the Treasury (OFAC press releases) (swept, 2026-11-17) — https://home.treasury.gov/news/press-releases
-
-## incident-database
-
-- AI Adoption: AI-Powered Cyber Attacks record (swept, 2026-11-17) — https://aiadoption.org/record/ai-powered-cyber-attacks/
-- AI Incident Database (Responsible AI Collaborative) (swept, 2026-11-17) — https://incidentdatabase.ai/
-- AI Risk Wire: AI cyberattacks register (swept, 2026-11-17) — https://airiskwire.com/incidents/ai-cyberattacks
-- AI Threat Watch case files (aithreat.io) (swept, 2026-11-17) — https://aithreat.io/cases/
-- AI Threat Watch wire (ai-threat.watch) attackers-using-AI feed (swept, 2026-11-17) — https://ai-threat.watch/ai-enabled/
-- Alignment Incident Database (swept, 2026-11-17) — https://mcscope.github.io/
-- CSIS Significant Cyber Incidents (swept, 2026-11-17) — https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents
-- Cybersecurity Tracker takedowns and arrests (swept, 2026-11-17) — https://cybersecuritytracker.ai/takedowns/
-- GuardionAI AI Incidents Database (swept, 2026-11-17) — https://guardion.ai/ai-incidents
-- MIT AI Risk Repository AI incidents (unreachable) — https://airisk.mit.edu/ai-incidents
-- MITRE ATLAS case studies (swept, 2026-11-17) — https://atlas.mitre.org/atlas-data/dist/v6/ATLAS-2026.07.yaml
-- NOPE AI incident tracker (swept, 2026-11-17) — https://nope.net/incidents
-- OECD AI Incidents and Hazards Monitor (swept, 2026-11-17) — https://oecd.ai/en/incidents
-- Resemble AI Global Deepfake and Agentic AI Incident Database (swept, 2026-11-17) — https://www.resemble.ai/learn/deepfake-incident-database/
-- Substrate datasets: Vulnerability & Breach Data ai-incidents and Offensive AI Harnesses (the maintainer's own) (swept, 2026-11-17) — https://github.com/danielmiessler/substrate/tree/main/Data/Vulnerability-And-Breach-Data
-- Tim McAllister AI cybersecurity incident dashboard (swept, 2026-11-17) — https://www.timmcallister.io/ai-incidents
 
 ## model-provider
 

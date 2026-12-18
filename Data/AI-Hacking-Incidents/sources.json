@@ -183,7 +183,7 @@
    "kind": "incident-database",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 22
+   "incidents_citing": 23
   },
   {
    "publisher": "AI Risk Wire: AI cyberattacks register",
@@ -210,6 +210,13 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "AI Watch",
+   "url": "https://ai-watch.live/",
+   "kind": "incident-database",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "Alignment Incident Database",
    "url": "https://mcscope.github.io/",
    "kind": "incident-database",
@@ -232,6 +239,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "Detect Deepfakes",
+   "url": "https://www.detectdeepfakes.com/",
+   "kind": "incident-database",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "GuardionAI AI Incidents Database",
@@ -273,6 +287,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "OpenAttacks",
+   "url": "https://openattacks.ai/",
+   "kind": "incident-database",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "Resemble AI Global Deepfake and Agentic AI Incident Database",
@@ -473,7 +494,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 5
+   "incidents_citing": 6
   },
   {
    "publisher": "Cybersecurity Dive",
@@ -589,6 +610,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 2
+  },
+  {
+   "publisher": "Inside Cybersecurity",
+   "url": "https://insidecybersec.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 0
   },
   {
    "publisher": "Jalopnik",
@@ -709,6 +737,13 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "Risk & Insurance",
+   "url": "https://riskandinsurance.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 2
+  },
+  {
    "publisher": "Risky Business",
    "url": "https://news.risky.biz/",
    "kind": "press",
@@ -780,7 +815,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "The Canadian Press via CityNews Montreal",
@@ -834,7 +869,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 5
+   "incidents_citing": 6
   },
   {
    "publisher": "The Standard (Hong Kong) and Hong Kong Government press releases",
@@ -923,7 +958,7 @@
    "kind": "regional-cert",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "KrCERT/CC (KISA)",
@@ -1132,6 +1167,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 3
+  },
+  {
+   "publisher": "Clutch Security",
+   "url": "https://www.clutch.security/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "Coalition",
@@ -1387,7 +1429,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "Halcyon",
@@ -1636,7 +1678,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 20
+   "incidents_citing": 24
   },
   {
    "publisher": "Mimecast",
@@ -2098,7 +2140,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "Sysdig",
@@ -2251,7 +2293,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 3
+   "incidents_citing": 4
   }
  ]
 }

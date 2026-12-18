@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-18",
  "fields": {
   "first": "the extractor's grade",
   "second": "the second grader's grade, derived from the fetched evidence without seeing the first",
@@ -10,10 +10,10 @@
   "primary_via": "a named party's on-record statement quoted by an outlet, where used"
  },
  "counts": {
-  "incidents": 302,
-  "regraded": 302,
-  "agreed": 217,
-  "disagreed": 85
+  "incidents": 317,
+  "regraded": 317,
+  "agreed": 230,
+  "disagreed": 87
  },
  "regrade": {
   "123-reg-ai-driven-intrusion-2026": {
@@ -33,6 +33,14 @@
     "https://www.bitdefender.com/en-us/blog/businessinsights/3am-ransomware-hybrid-ai-attack"
    ],
    "reason": "Bitdefender investigated and infers from behaviour that 'others behave like an AI agent working throughout the intrusion'; a hybrid, inference-based call."
+  },
+  "abacus-research-ai-agent-breach": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The only cited source is a third-party AI Incident Database entry giving a brief second-hand summary that Abacus Business Solutions said attackers used AI agents. The provided text contains no primary source statement, verbatim quote from original reporting, or technical details supporting the claim.",
+   "primary_sources": []
   },
   "aepd-first-agentic-ai-breach-spain-2026": {
    "first": "STRONG",
@@ -390,6 +398,14 @@
    ],
    "reason": "Kaspersky's own press release is now cited: \"The use of generative AI has enabled BlueNoroff to accelerate malware development and refine its attack techniques.\" The firm states it but the release shows no evidence, which is STRONG under ruling 8."
   },
+  "boone-county-virtual-kidnapping-voice-clone": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The record relies on a third-party incident database entry summarizing a local news report, offering no direct quotes from law enforcement or forensic evidence of AI voice cloning.",
+   "primary_sources": []
+  },
   "bossai-ai-agent-campaign": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -422,6 +438,16 @@
    "final": "STRONG",
    "agree": true,
    "primary_sources": []
+  },
+  "cairn-claude-code-deepseek-asia-campaign": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "CONFIRMED",
+   "agree": true,
+   "reason": "The cited source is a secondary news summary of Zscaler ThreatLabz research rather than the primary report itself, though it details specific evidence like recovered prompts and use of the Cairn framework and DeepSeek-Flash-Cyber model. Swapped to Zscaler ThreatLabz's own report (2026-12-09) by hand, which shows the recovered prompts.",
+   "primary_sources": [
+    "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack"
+   ]
   },
   "cairn-ecommerce-intrusion-campaign": {
    "first": "CONFIRMED",
@@ -639,6 +665,16 @@
    "agree": true,
    "primary_sources": []
   },
+  "clickfix-opencode-crypto-users": {
+   "first": "CONFIRMED",
+   "second": "CONFIRMED",
+   "final": "CONFIRMED",
+   "agree": true,
+   "reason": "Microsoft Threat Intelligence directly analyzed the campaign and presented concrete technical evidence of AI execution within the malware chain. Its report documents the PowerShell runner that installs and invokes the OpenCode AI coding agent, the configured free-tier models, and the recovered fallback prompt.",
+   "primary_sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+   ]
+  },
   "clickfix-shared-ai-chats-atomic-2025": {
    "first": "STRONG",
    "second": "CONFIRMED",
@@ -657,6 +693,32 @@
    "primary_sources": [
     "https://www.cloudsek.com/blog/ai-agent-driven-offensive-operation-crypto-wallet-credential-compromise"
    ]
+  },
+  "clutch-bedrock-eight-million-requests": {
+   "first": "CONFIRMED",
+   "second": "CONFIRMED",
+   "final": "CONFIRMED",
+   "agree": true,
+   "reason": "Clutch Security investigated the breach alongside the victim's security team and reconstructed the operation from cloud activity logs. Its report cites concrete telemetry showing eight million InvokeModel and InvokeModelWithResponseStream requests to Amazon Bedrock's Claude Opus models in 30 hours, along with attacker-created Bedrock API keys.",
+   "primary_sources": [
+    "https://www.clutch.security/blog/llmjacking-from-the-bottom-up"
+   ]
+  },
+  "coalition-executive-voice-clone-three-wires": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The record relies on a second-hand insurance trade article summarizing a Coalition report that mentions an unnamed company principal and undated wire transfer fraud in a single sentence. No primary source, victim identity, or technical evidence establishing voice cloning is provided.",
+   "primary_sources": []
+  },
+  "coalition-parent-ceo-deepfake-teams-fraud": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "Both cited pages are secondary summaries of an unnamed insured's claim referenced by cyber insurer Coalition rather than reports from the victim or an investigating firm. Neither source provides a verbatim primary statement or technical evidence demonstrating that an AI deepfake was used.",
+   "primary_sources": []
   },
   "coinbait-ai-phishing-kit-2025": {
    "first": "STRONG",
@@ -1075,6 +1137,16 @@
    "primary_sources": [],
    "reason": "The only source is a Hacker News page whose fetched text is the headline plus boilerplate. No investigator wording is visible."
   },
+  "group-ib-financial-company-54-hour-agent-intrusion": {
+   "first": "STRONG",
+   "second": "CONFIRMED",
+   "final": "STRONG",
+   "agree": false,
+   "reason": "Group-IB, the firm that investigated the intrusion, reported directly in a press release that it recovered the AI agent's own logs from the attacker's server showing it generated over 2,000 attack templates and 400 scripts.",
+   "primary_sources": [
+    "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+   ]
+  },
   "gtg-10007-exploit-foundry-2026": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -1308,6 +1380,14 @@
     "https://www.huntress.com/blog/ai-coded-malware-vibe-coding-active-directory"
    ]
   },
+  "inception-artex-data-extortion": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "CyberScoop and The Register relay on-record interviews with a Palo Alto Networks Unit 42 researcher stating that Unit 42 matched intrusion artifacts, including user-agent strings, to the ARTEX AI framework in at least one victim investigation tied to Inception's stolen data. Because the cited URLs are news articles reporting a cybersecurity vendor's findings rather than a primary report or shown primary evidence, the record falls short of CONFIRMED.",
+   "primary_sources": []
+  },
   "indonesian-speaking-claude-code-intrusions": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -1413,6 +1493,17 @@
    "agree": true,
    "primary_sources": [
     "https://blogs.jpcert.or.jp/en/2026/10/web_api_attacks.html"
+   ]
+  },
+  "jpcert-stolen-aws-credentials-bedrock": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "JPCERT/CC credibly reports from its investigations and incident reports that attackers used exposed AWS IAM keys to invoke Amazon Bedrock models and run up multi-million-yen bills. However, the posts state this finding at a high level without showing telemetry, logs, recovered prompts, or other direct artifacts for the Bedrock abuse.",
+   "primary_sources": [
+    "https://blogs.jpcert.or.jp/en/2026/12/ai_resource_hijacking.html",
+    "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html"
    ]
   },
   "kaikatsu-frontier-teen-ai-program-breach-2025": {
@@ -1641,6 +1732,26 @@
     "https://gambit.security/ai-assisted-breach-of-mexicos-government-infrastructure"
    ]
   },
+  "microsoft-artex-enterprise-credential-containment": {
+   "first": "CONFIRMED",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": false,
+   "reason": "Microsoft reports from on-premises Defender telemetry that an attacker used the ARTEX AI framework against a large enterprise and details the automated containment timeline. However, the post shows only defensive response metrics rather than underlying evidence of AI use such as ARTEX commands, prompts, or model telemetry.",
+   "primary_sources": [
+    "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399"
+   ]
+  },
+  "microsoft-cyberstrikeai-isp-intrusion-2026": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "Microsoft investigated the intrusion itself and linked C2 infrastructure to a CyberStrikeAI console alongside rapid, iterative endpoint activity, providing credible primary-source inference of AI assistance. However, Microsoft only assesses that AI may have assisted portions of the operation and explicitly notes its evidence does not show whether a human or a model selected each action, stopping short of direct evidence such as recovered prompts or model-call telemetry.",
+   "primary_sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+   ]
+  },
   "midnight-neptune-dprk-crypto-ai-2026": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -1673,6 +1784,17 @@
    "final": "STRONG",
    "agree": true,
    "primary_sources": []
+  },
+  "nemesiis-artex-privileged-cloud-access": {
+   "first": "CONFIRMED",
+   "second": "CONFIRMED",
+   "final": "CONFIRMED",
+   "agree": true,
+   "reason": "Microsoft directly investigated the intrusions, states that attackers used the AI agentic offensive framework ARTEX to exploit CVE-2026-142748, and shows concrete host telemetry from a compromised IIS server executing an ARTEX command probe with its framework name and intent ID (cmd /c echo artex-7421) followed by automated post-exploitation commands.",
+   "primary_sources": [
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+   ]
   },
   "ngate-nfc-variant-possibly-ai-built-2026": {
    "first": "STRONG",
@@ -2304,6 +2426,14 @@
     "https://www.coalitioninc.com/blog/security-labs/cyber-criminals-left-ai-hacking-tools-open-internet"
    ]
   },
+  "suspected-artex-us-federal-agency-intrusions": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The source is a secondary news article relaying unconfirmed claims from unnamed US officials to other outlets that the Artex AI framework was likely used in the federal breaches.",
+   "primary_sources": []
+  },
   "sweetspecter-chatgpt-2024": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -2641,6 +2771,16 @@
    "final": "STRONG",
    "agree": true,
    "primary_sources": []
+  },
+  "wallstreet-ransomware-ai-assisted-scripts": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "Symantec investigated the intrusion directly and inferred with high confidence that the pre-ransomware scripts were written with AI assistance based on artifacts such as over 100 long, banner-labeled scripts with no typos across hundreds of commands. However, it does not show direct proof such as recovered prompts, provider telemetry, or model-calling malware.",
+   "primary_sources": [
+    "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed"
+   ]
   },
   "wiles-impersonation-ai-voice-2025": {
    "first": "SUSPECTED",
