@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17",
+ "updated": "2026-12-20",
  "sources": [
   {
    "publisher": "ACM IMC 2025: Do Spammers Dream of Electric Sheep (Columbia, Barracuda)",
@@ -39,7 +39,7 @@
    "kind": "court-record",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "Australia ASD ACSC",
@@ -869,7 +869,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 6
+   "incidents_citing": 7
   },
   {
    "publisher": "The Standard (Hong Kong) and Hong Kong Government press releases",
@@ -1063,11 +1063,18 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 0
+   "incidents_citing": 1
   },
   {
    "publisher": "Beazley Security Labs",
    "url": "https://labs.beazley.security/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "Binance",
+   "url": "https://www.binance.com/",
    "kind": "vendor-ti",
    "role": "cited",
    "incidents_citing": 1
@@ -1397,7 +1404,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 5
+   "incidents_citing": 6
   },
   {
    "publisher": "Genians Security Center",

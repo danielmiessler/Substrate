@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "counts": {
-  "reviewed": 403,
-  "admitted": 203,
+  "reviewed": 404,
+  "admitted": 204,
   "merged": 117,
   "excluded": 83,
   "without_decision": 0
@@ -2448,6 +2448,104 @@
      "disposition": {
       "kind": "admitted",
       "id": "wallstreet-ransomware-ai-assisted-scripts"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1130Z-doj-emergency-alert-system-artex-breach-2026.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "The Register",
+     "url": "https://assets.theregister.com/2026/12/17/20269/",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Gambit Security",
+     "url": "https://gambit.security/news/forbes-ai-powered-attack-wave",
+     "kind": "vendor-ti",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:doj-emergency-alert-system-artex-breach-2026",
+     "title": "Gambit says attackers running ARTEX breached a legacy US Justice Department emergency notification system",
+     "source_title": "Justice Department caught up in AI-powered NemesIIS hacking spree",
+     "date": "2026-12-17",
+     "publisher": "The Register",
+     "source_url": "https://assets.theregister.com/2026/12/17/20269/",
+     "actor": "Unidentified attackers",
+     "targets": "US Department of Justice legacy emergency notification system",
+     "ai_use": "Gambit Security found the attackers' own logs on an exposed server running ARTEX, an offensive security framework that harnesses multiple AI models, and says they used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to Gambit, the logs showed files copied on 10 December 2026, including from databases believed to contain government employees' phone numbers and text communications. The DOJ confirmed the incident on a legacy system being decommissioned, but not data theft or AI use.",
+     "quote": "According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets.",
+     "decision": {
+      "admit": {
+       "c": "daily:doj-emergency-alert-system-artex-breach-2026",
+       "id": "doj-emergency-alert-system-artex-breach-2026",
+       "t": "Gambit says attackers running ARTEX breached a legacy US Justice Department emergency notification system",
+       "d": "2026-12-10",
+       "dis": "2026-12-16",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "US Department of Justice legacy emergency notification system",
+       "r": [
+        "agentic-intrusion",
+        "recon"
+       ],
+       "m": [
+        "ARTEX"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "According to Gambit, files were copied on 10 December 2026, including from databases believed to contain government employees' phone numbers and text communications; the DOJ took the legacy system offline and has not confirmed whether data was stolen.",
+       "g": "STRONG",
+       "gr": "Gambit Security, the firm that found the attackers' logs on an exposed ARTEX server, says they used AI against the DOJ; its finding reaches us through Forbes and The Register, and the DOJ has confirmed the incident but not the AI use.",
+       "s": "Gambit Security found the attackers' own logs on an exposed server running ARTEX, an offensive security framework that harnesses multiple AI models, and says they used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to Gambit, the logs showed files copied on 10 December 2026, including from databases believed to contain government employees' phone numbers and text communications. The DOJ confirmed the incident on a legacy system being decommissioned, but not data theft or AI use.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "government"
+       ],
+       "q": "According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets.",
+       "extra": [
+        {
+         "title": "Forbes: Gambit Research Uncovers an AI-Powered Attack on a Federal Alert System",
+         "publisher": "Gambit Security",
+         "url": "https://gambit.security/news/forbes-ai-powered-attack-wave",
+         "date": "2026-12-16"
+        }
+       ],
+       "hx": {
+        "used": true,
+        "names": [
+         "ARTEX"
+        ],
+        "kind": "custom"
+       }
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "STRONG",
+      "final": "STRONG",
+      "agree": true,
+      "reason": "Gambit Security credibly reported finding exposed ARTEX server logs indicating AI-assisted targeting of the DOJ system, but neither cited page shows primary forensic evidence and the DOJ's verbatim statement confirms only the intrusion itself.",
+      "primary_sources": [
+       "https://assets.theregister.com/2026/12/17/20269/"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "doj-emergency-alert-system-artex-breach-2026"
      }
     }
    ]

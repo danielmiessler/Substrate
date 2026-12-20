@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "fields": {
   "first": "the extractor's grade",
   "second": "the second grader's grade, derived from the fetched evidence without seeing the first",
@@ -10,10 +10,10 @@
   "primary_via": "a named party's on-record statement quoted by an outlet, where used"
  },
  "counts": {
-  "incidents": 317,
-  "regraded": 317,
-  "agreed": 230,
-  "disagreed": 87
+  "incidents": 318,
+  "regraded": 318,
+  "agreed": 232,
+  "disagreed": 86
  },
  "regrade": {
   "123-reg-ai-driven-intrusion-2026": {
@@ -340,7 +340,10 @@
    "second": "STRONG",
    "final": "STRONG",
    "agree": true,
-   "primary_sources": []
+   "primary_sources": [
+    "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+    "https://trust.barracuda.com/security/barracuda-xdr-integration-credentials"
+   ]
   },
   "basin-castle-genai-2026": {
    "first": "CONFIRMED",
@@ -353,11 +356,13 @@
   },
   "binance-hot-wallet-compromised-ai-tool-2026": {
    "first": "STRONG",
-   "second": "SUSPECTED",
-   "final": "SUSPECTED",
-   "agree": false,
-   "primary_sources": [],
-   "reason": "Only the AI Incident Database is cited, relaying Binance's report that 'attackers used a compromised internal AI tool'. 'The precise AI-tool exploit mechanism was not disclosed.' Second-hand."
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "primary_sources": [
+    "https://www.binance.com/en/blog/community/3229153443759566763",
+    "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north"
+   ]
   },
   "bizarre-bazaar-llm-endpoint-resale-2026": {
    "first": "CONFIRMED",
@@ -880,6 +885,16 @@
    "agree": false,
    "primary_sources": [],
    "reason": "Regraded under ruling 7 (aggregator relaying a direct observation is STRONG): DNB staff saw the live Teams meeting with deepfaked video and voice of the CFO and CEO, and DNB called it \"their first encounter with a live deepfake meeting\". The account is relayed by the AI Incident Database."
+  },
+  "doj-emergency-alert-system-artex-breach-2026": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "Gambit Security credibly reported finding exposed ARTEX server logs indicating AI-assisted targeting of the DOJ system, but neither cited page shows primary forensic evidence and the DOJ's verbatim statement confirms only the intrusion itself.",
+   "primary_sources": [
+    "https://assets.theregister.com/2026/12/17/20269/"
+   ]
   },
   "dprk-facestealer-deepfake-crypto-theft-2026": {
    "first": "CONFIRMED",

@@ -1,5 +1,16 @@
 # AI Hacking Incidents — Updates
 
+<!-- export:AI-Hacking-Incidents:2026-12-20 -->
+## 2026-12-20 — Refresh: 318 incidents
+
+- 318 incidents: 153 Confirmed, 120 Strong, 45 Suspected, from 240 swept sources. A count of published reports, not of attacks.
+- 404 sweep candidates reviewed (204 admitted, 117 merged, 83 excluded with a reason), all in candidates.json.
+- Supporting quote found in the fetched text of its own sources for 318 of 318 incidents; 318 of 318 incidents carry a second, independent grade (232 agreed).
+- Held-out test: the sweep found 58 of 70 (83%); the rest were fetched separately and are listed.
+- Research notes: research/ai-hacking-incidents-2026-11.
+Why: the site's data changed; this directory is re-exported from it.
+<!-- /export:AI-Hacking-Incidents:2026-12-20 -->
+
 <!-- export:AI-Hacking-Incidents:2026-12-18 -->
 ## 2026-12-18 — Refresh: 317 incidents
 

@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "incidents": [
+  {
+   "id": "doj-emergency-alert-system-artex-breach-2026",
+   "title": "Gambit says attackers running ARTEX breached a legacy US Justice Department emergency notification system",
+   "date": "2026-12-10",
+   "disclosed": "2026-12-16",
+   "actor": "Unidentified attackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "US Department of Justice legacy emergency notification system",
+   "ai_role": [
+    "agentic-intrusion",
+    "recon"
+   ],
+   "models": [
+    "ARTEX"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "semi-autonomous",
+   "outcome": "According to Gambit, files were copied on 10 December 2026, including from databases believed to contain government employees' phone numbers and text communications; the DOJ took the legacy system offline and has not confirmed whether data was stolen.",
+   "confidence": "STRONG",
+   "confidence_reason": "Gambit Security, the firm that found the attackers' logs on an exposed ARTEX server, says they used AI against the DOJ; its finding reaches us through Forbes and The Register, and the DOJ has confirmed the incident but not the AI use.",
+   "summary": "Gambit Security found the attackers' own logs on an exposed server running ARTEX, an offensive security framework that harnesses multiple AI models, and says they used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to Gambit, the logs showed files copied on 10 December 2026, including from databases believed to contain government employees' phone numbers and text communications. The DOJ confirmed the incident on a legacy system being decommissioned, but not data theft or AI use.",
+   "quote": "According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets.",
+   "sources": [
+    {
+     "title": "Justice Department caught up in AI-powered NemesIIS hacking spree",
+     "publisher": "The Register",
+     "url": "https://assets.theregister.com/2026/12/17/20269/",
+     "date": "2026-12-17",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    },
+    {
+     "title": "Forbes: Gambit Research Uncovers an AI-Powered Attack on a Federal Alert System",
+     "publisher": "Gambit Security",
+     "url": "https://gambit.security/news/forbes-ai-powered-attack-wave",
+     "date": "2026-12-16",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "ARTEX",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "ARTEX"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "government"
+    ]
+   }
+  },
   {
    "id": "abacus-research-ai-agent-breach",
    "title": "Abacus Research reports AI-agent intrusion disrupting electronic business services",
@@ -29,7 +97,7 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1902/",
      "date": "2026-12-09",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -90,7 +158,7 @@
      "publisher": "Detect Deepfakes",
      "url": "https://www.detectdeepfakes.com/examples/parents-of-a-daughter-in-boone-county-1xriss",
      "date": "2026-12-09",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
@@ -150,7 +218,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
      "date": "2026-12-08",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -211,7 +279,7 @@
      "publisher": "Clutch Security",
      "url": "https://www.clutch.security/blog/llmjacking-from-the-bottom-up",
      "date": "2026-12-10",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -277,7 +345,7 @@
      "publisher": "Risk & Insurance",
      "url": "https://riskandinsurance.com/fraud-and-deepfakes-not-copyright-suits-drive-most-a-i-losses-reaching-businesses/",
      "date": "2026-12-17",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -337,7 +405,7 @@
      "publisher": "AI Watch",
      "url": "https://ai-watch.live/event/coalition-deepfake-ceo-teams-call-190k-transfer",
      "date": "2026-12-08",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -347,7 +415,7 @@
      "publisher": "Risk & Insurance",
      "url": "https://riskandinsurance.com/fraud-and-deepfakes-not-copyright-suits-drive-most-a-i-losses-reaching-businesses/",
      "date": "2026-12-17",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -404,7 +472,7 @@
      "publisher": "Group-IB",
      "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
      "date": "2026-12-10",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -461,7 +529,7 @@
      "publisher": "CyberScoop",
      "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
      "date": "2026-12-15",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -471,7 +539,7 @@
      "publisher": "The Register",
      "url": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
      "date": "2026-12-17",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false
     }
@@ -528,7 +596,7 @@
      "publisher": "JPCERT/CC",
      "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_resource_hijacking.html",
      "date": "2026-12-10",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -538,7 +606,7 @@
      "publisher": "OpenAttacks",
      "url": "https://openattacks.ai/attacks/jpcert-cc-ai-resource-hijacking-2026-12/",
      "date": "2026-12-10",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false
     },
@@ -547,7 +615,7 @@
      "publisher": "JPCERT/CC",
      "url": "https://blogs.jpcert.or.jp/en/2026/12/midterm_report_aof_attacks_en.html",
      "date": "2026-12-14",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -604,7 +672,7 @@
      "publisher": "Microsoft",
      "url": "https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399",
      "date": "2026-12-17",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -664,7 +732,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
      "date": "2026-12-01",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -724,7 +792,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
      "date": "2026-12-11",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -734,7 +802,7 @@
      "publisher": "Microsoft",
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
      "date": "2026-12-11",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true
     }
@@ -794,7 +862,7 @@
      "publisher": "The Canadian Press via CityNews Montreal",
      "url": "https://montreal.citynews.ca/2026/12/02/class-action-lawsuit-against-google/",
      "date": "2026-12-02",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -851,7 +919,7 @@
      "publisher": "TechTimes",
      "url": "https://www.techtimes.com/articles/332297/20261207/china-linked-hackers-suspected-breaching-cia-fbi-usda-artex-ai-farm-deadline-extended.htm",
      "date": "2026-12-07",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -926,7 +994,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Bitdefender has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Bitdefender has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -983,7 +1051,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1039,7 +1107,7 @@
      "publisher": "JFrog",
      "url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
      "date": "2026-11-24",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1105,7 +1173,7 @@
      "publisher": "PlayCISO",
      "url": "https://playciso.com/blog/babidighost-jailbroken-ai-agent-european-banks",
      "date": "2026-11-20",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -1137,7 +1205,7 @@
   },
   {
    "id": "barracuda-cloud-artex-breach-2026",
-   "title": "Barracuda cloud breached with an unrevoked AI-provider key, then ARTEX deployed to spread access",
+   "title": "Barracuda cloud breached with an unrevoked AI-vendor key, in an intrusion Barracuda matched to ARTEX",
    "date": "2026-11",
    "actor": "Unidentified attacker",
    "actor_type": "unknown",
@@ -1151,24 +1219,41 @@
    ],
    "model_basis": "stated-by-researcher",
    "autonomy": "semi-autonomous",
-   "outcome": "Access to Barracuda's cloud was expanded after initial entry.",
+   "outcome": "Over about 44 hours the attacker touched about 10 cloud accounts, reading secret stores and hunting credentials and cryptocurrency wallets.",
    "confidence": "STRONG",
-   "confidence_reason": "Risky Business reports the ARTEX deployment; Barracuda's own disclosure was not read.",
-   "summary": "An attacker got into Barracuda's cloud with an unrevoked key issued to a third-party AI provider, then deployed the ARTEX AI penetration-testing framework to expand access. Dated by disclosure.",
-   "quote": "The attacker used the key to access its cloud environment and then deployed the ARTEX AI penetration testing framework to escalate its access across its internal network and other cloud environments.",
+   "confidence_reason": "Barracuda, the victim, matched the intrusion to ARTEX from probe names, indicators, sequence and built-in routines; a fingerprint inference, not model telemetry.",
+   "summary": "An attacker used a cloud access key Barracuda had issued to a third-party AI vendor and never revoked, and over about 44 hours on 1-2 November 2026 touched about 10 cloud accounts. Barracuda says the probe names, indicators, sequence and built-in routines all match ARTEX, which tells it how the attacker operated, not who it was.",
+   "quote": "The probe names, the other indicators we collected, the order in which the attacker worked through our systems, and its built-in routines for hunting credentials and wallets all match ARTEX.",
    "sources": [
     {
-     "title": "Barracuda cloud breached with an unrevoked AI-provider key, then ARTEX deployed to spread access",
+     "title": "Barracuda cloud breached with an unrevoked AI-vendor key, in an intrusion Barracuda matched to ARTEX",
      "publisher": "Risky Business",
      "url": "https://news.risky.biz/risky-bulletin-hackers-accessed-barracudas-cloud/",
      "date": "2026-11",
-     "verified_on": "2026-11-20",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
-     "primary": false,
+     "primary": false
+    },
+    {
+     "title": "Forty-four hours: Anatomy of a machine-speed intrusion",
+     "publisher": "Barracuda",
+     "url": "https://blog.barracuda.com/2026/11/11/anatomy-of-a-machine-speed-intrusion",
+     "date": "2026-11-11",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
      "quote_found": true
+    },
+    {
+     "title": "Barracuda XDR Integration Credentials",
+     "publisher": "Barracuda",
+     "url": "https://trust.barracuda.com/security/barracuda-xdr-integration-credentials",
+     "date": "2026-11-10",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true
     }
    ],
-   "single_source_reason": "Only Risky Business has reported this operation among the sources found in the 2026-11-17 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1334,7 +1419,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1400,7 +1485,7 @@
      "publisher": "Cyware",
      "url": "https://www.cyware.com/resources/threat-briefings/daily-threat-briefing/cyware-daily-threat-intelligence-november-21-2026",
      "date": "2026-11-21",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -1460,7 +1545,7 @@
      "publisher": "SecurityWeek",
      "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
      "date": "2026-11-21",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261125113756/https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
      "primary": false,
@@ -1528,7 +1613,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -1650,7 +1735,7 @@
      "publisher": "CISO Voice",
      "url": "https://cisovoice.com/breaches-vulnerabilities/fbi-ukraine-police-disrupt-ai-voice-extortion-group/",
      "date": "2026-11-19",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -1716,7 +1801,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only CERT-In has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only CERT-In has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1805,7 +1890,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1865,7 +1950,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1926,7 +2011,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -1994,7 +2079,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -2051,7 +2136,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -2105,7 +2190,7 @@
      "publisher": "The Indian Express",
      "url": "https://indianexpress.com/article/technology/cybercriminals-deepfakes-investment-scams-cyber-fraud-10972682/",
      "date": "2026-11-23",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2164,7 +2249,7 @@
      "publisher": "Financial Times Media Intelligence",
      "url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
      "date": "2026-11-21",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2223,7 +2308,7 @@
      "publisher": "Financial Times Media Intelligence",
      "url": "https://security.ftmq.com/story/kolkata-cyber-frauds-steal-over-18-lakh-rupees-using-artificial-3c7b6b",
      "date": "2026-11-21",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2285,7 +2370,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -2350,7 +2435,7 @@
     }
    ],
    "quote": "While the operator provided high-level instructions in Chinese, the AI handled the technical execution, including the creation of replacement tools.",
-   "single_source_reason": "Only SC Media has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only SC Media has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -2407,7 +2492,7 @@
      "publisher": "CIO Monitor",
      "url": "https://ciomonitor.com/articles/ransomware-affiliates-spent-23-000-on-ai-apis-labs-stayed-silent",
      "date": "2026-11-23",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 403,
      "archive_url": "https://web.archive.org/web/20261208200949/https://ciomonitor.com/articles/ransomware-affiliates-spent-23-000-on-ai-apis-labs-stayed-silent",
      "primary": false,
@@ -2418,7 +2503,7 @@
      "publisher": "MorningStar Security",
      "url": "https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions",
      "date": "2026-11-23",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "archive_url": "https://web.archive.org/web/20261208201040/https://morningstarsecurity.com/item/7596011/exposed-infrastructure-reveals-how-ransomware-affiliates-used-ai-agents-to-execute-intrusions",
      "primary": false
@@ -2635,7 +2720,7 @@
     }
    ],
    "quote": "After finding a compliant model, the operator managed to compromise a gambling platform's admin backend for about two weeks, using both software exploits and stolen credentials.",
-   "single_source_reason": "Only Coalition has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Coalition has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -2791,7 +2876,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -2843,7 +2928,7 @@
      "publisher": "CrowdStrike",
      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/",
      "date": "2026-12-07",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -2909,7 +2994,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Amazon has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Amazon has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -2958,8 +3043,8 @@
    "model_basis": "stated-by-victim",
    "autonomy": "assist",
    "outcome": "Hot-wallet funds were stolen after the attackers reached wallet-signing infrastructure.",
-   "confidence": "SUSPECTED",
-   "confidence_reason": "Only the AI Incident Database is cited, relaying Binance's report that 'attackers used a compromised internal AI tool'. 'The precise AI-tool exploit mechanism was not disclosed.' Second-hand.",
+   "confidence": "STRONG",
+   "confidence_reason": "Binance, the victim, states in its own incident report that the attacker used an internal AI tool as a springboard to take over two more engineers' computers; it shows no telemetry or prompts, and the DOJ ties the theft to North Korea.",
    "summary": "After a fake job interview gave them a foothold, attackers used a compromised internal AI tool at Binance to gain control of more developer workstations before reaching wallet-signing infrastructure.",
    "quote": "Cryptocurrency exchange Binance reported that attackers used a compromised internal AI tool to gain control of additional developer workstations before using stolen credentials to reach wallet-signing infrastructure.",
    "sources": [
@@ -2968,14 +3053,31 @@
      "publisher": "AI Incident Database",
      "url": "https://incidentdatabase.ai/cite/1817/",
      "date": "2026-10",
-     "verified_on": "2026-11-20",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": false,
-     "quote_found": true,
-     "aggregator_only": true
+     "quote_found": true
+    },
+    {
+     "title": "29 October 2026 Binance Security Incident: Initial Findings and Response Update",
+     "publisher": "Binance",
+     "url": "https://www.binance.com/en/blog/community/3229153443759566763",
+     "date": "2026-11-03",
+     "verified_on": "2026-12-20",
+     "fetch_status": 202,
+     "archive_url": "https://web.archive.org/web/20261216170107/https://www.binance.com/en/blog/community/3229153443759566763",
+     "primary": true
+    },
+    {
+     "title": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Related to North Korean Cyber Actors in Binance Hack",
+     "publisher": "US Department of Justice",
+     "url": "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north",
+     "date": "2026-12",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -3036,7 +3138,7 @@
     }
    ],
    "quote": "The actor used AI-generated reconnaissance to conduct a methodical attack against an Indian university's online education platform.",
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3095,7 +3197,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only ReliaQuest has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only ReliaQuest has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3154,7 +3256,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3222,7 +3324,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Straiker has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Straiker has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3300,7 +3402,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only BleepingComputer has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only BleepingComputer has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3359,7 +3461,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -3417,7 +3519,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Elastic Security Labs has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Elastic Security Labs has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3483,7 +3585,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -3541,7 +3643,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3603,7 +3705,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -3660,7 +3762,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only NL Times has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only NL Times has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3721,7 +3823,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3854,7 +3956,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -3911,7 +4013,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -3971,7 +4073,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4030,7 +4132,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -4087,7 +4189,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only JPCERT/CC has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only JPCERT/CC has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4144,7 +4246,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Group-IB has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Group-IB has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4201,7 +4303,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Register has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Register has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4266,7 +4368,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only ESET has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only ESET has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -4324,7 +4426,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4390,7 +4492,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4452,7 +4554,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4520,7 +4622,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Recorded Future has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Recorded Future has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -4577,7 +4679,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Railway has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Railway has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -4635,7 +4737,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -4688,7 +4790,7 @@
      "publisher": "CloudSEK",
      "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
      "date": "2026-11-29",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -4764,7 +4866,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -4900,7 +5002,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep, which AI Incident Database restates.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep, which AI Incident Database restates.",
    "enrichment": {
     "models": [
      {
@@ -4964,7 +5066,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -5021,7 +5123,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5088,7 +5190,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Cisco Talos has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Cisco Talos has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -5153,7 +5255,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -5210,7 +5312,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5266,7 +5368,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only WIRED has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only WIRED has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5322,7 +5424,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5379,7 +5481,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Zscaler has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Zscaler has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5531,7 +5633,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5597,7 +5699,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5668,7 +5770,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5743,7 +5845,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5822,7 +5924,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep, which AI Risk Wire restates.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep, which AI Risk Wire restates.",
    "enrichment": {
     "models": [
      {
@@ -5889,7 +5991,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -5957,7 +6059,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6030,7 +6132,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6106,7 +6208,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6185,7 +6287,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6262,7 +6364,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6328,7 +6430,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6466,7 +6568,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only SecurityWeek has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only SecurityWeek has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6523,7 +6625,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Symantec has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Symantec has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6704,7 +6806,7 @@
      "publisher": "Zscaler",
      "url": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
      "date": "2026-12-09",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -6787,7 +6889,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -6848,7 +6950,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -6916,7 +7018,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -6975,7 +7077,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7034,7 +7136,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only RTHK has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only RTHK has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7087,7 +7189,7 @@
      "publisher": "Beazley Security Labs",
      "url": "https://labs.beazley.security/articles/lara-what-an-ai-attack-harness-wrote-down",
      "date": "2026-11-19",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7153,7 +7255,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Risky Business has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Risky Business has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7298,7 +7400,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7358,7 +7460,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Hunt.io has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Hunt.io has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7427,7 +7529,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Focus Taiwan has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Focus Taiwan has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7490,7 +7592,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7549,7 +7651,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Datadog Security Labs has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Datadog Security Labs has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7600,7 +7702,7 @@
      "publisher": "Symantec",
      "url": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
      "date": "2026-12-15",
-     "verified_on": "2026-12-18",
+     "verified_on": "2026-12-20",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7663,7 +7765,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only CloudSEK has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only CloudSEK has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7720,7 +7822,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7778,7 +7880,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -7837,7 +7939,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Rapid7 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Rapid7 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7904,7 +8006,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -7964,7 +8066,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Elastic Security Labs has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Elastic Security Labs has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8089,7 +8191,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through CSIS's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through CSIS's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -8148,7 +8250,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8279,7 +8381,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8344,7 +8446,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only SOCRadar has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only SOCRadar has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8414,7 +8516,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8472,7 +8574,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8532,7 +8634,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8780,7 +8882,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8844,7 +8946,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -8905,7 +9007,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -8967,7 +9069,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Symantec has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Symantec has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9244,7 +9346,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9308,7 +9410,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Huntress has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Huntress has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9366,7 +9468,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9425,7 +9527,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Expel has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Expel has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9484,7 +9586,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Hong Kong Government has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Hong Kong Government has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9635,7 +9737,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -9693,7 +9795,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Krebs on Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Krebs on Security has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9751,7 +9853,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only BleepingComputer has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only BleepingComputer has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9807,7 +9909,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Proofpoint has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Proofpoint has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9866,7 +9968,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9926,7 +10028,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Zenity has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Zenity has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -9990,7 +10092,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10057,7 +10159,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10143,7 +10245,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10477,7 +10579,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only WithSecure has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only WithSecure has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10548,7 +10650,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Dexerto has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Dexerto has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10619,7 +10721,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10678,7 +10780,7 @@
     }
    ],
    "quote": "The least sophisticated of the four in this report is an Indonesian-speaking actor that uses 819 skills (overwhelmingly sourced from public GitHub repositories, primarily claude-red1) without additional orchestration to enable Claude Code to conduct intrusion campaigns.",
-   "single_source_reason": "Only CrowdStrike has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only CrowdStrike has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10740,7 +10842,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only FBI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10797,7 +10899,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10854,7 +10956,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Hacker News has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Hacker News has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -10915,7 +11017,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -10976,7 +11078,7 @@
     }
    ],
    "quote": "This threat actor uses a single /pentest-setup slash command to task Claude Code with a seven-step workflow.",
-   "single_source_reason": "Only CrowdStrike has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only CrowdStrike has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11039,7 +11141,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Singapore Police Force has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Singapore Police Force has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11105,7 +11207,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep, which AI Adoption restates.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep, which AI Adoption restates.",
    "enrichment": {
     "models": [
      {
@@ -11171,7 +11273,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-11-17 sweep, which AI Incident Database restates.",
+   "single_source_reason": "Only Gambit Security has reported this operation among the sources found in the 2026-12-20 sweep, which AI Incident Database restates.",
    "enrichment": {
     "models": [
      {
@@ -11237,7 +11339,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sekoia has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sekoia has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11299,7 +11401,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11373,7 +11475,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11440,7 +11542,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only ReversingLabs has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only ReversingLabs has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11498,7 +11600,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11554,7 +11656,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11610,7 +11712,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Cisco Talos has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Cisco Talos has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11676,7 +11778,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Zscaler has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Zscaler has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -11807,7 +11909,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Trend Micro has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -11874,7 +11976,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -11935,7 +12037,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -11992,7 +12094,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only ReliaQuest has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only ReliaQuest has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12049,7 +12151,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Zscaler has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Zscaler has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12117,7 +12219,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -12252,7 +12354,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Threat Watch's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -12385,7 +12487,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12453,7 +12555,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12514,7 +12616,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12575,7 +12677,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -12703,7 +12805,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only IBM X-Force has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only IBM X-Force has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12845,7 +12947,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12905,7 +13007,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -12963,7 +13065,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13021,7 +13123,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Blackpoint has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Blackpoint has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13078,7 +13180,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13143,7 +13245,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Pillar Security has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Pillar Security has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -13200,7 +13302,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Cyble has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Cyble has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13419,7 +13521,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep, which AI Adoption restates.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep, which AI Adoption restates.",
    "enrichment": {
     "models": [
      {
@@ -13599,7 +13701,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13663,7 +13765,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13734,7 +13836,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -13800,7 +13902,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13871,7 +13973,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13932,7 +14034,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -13992,7 +14094,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Record has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Record has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14052,7 +14154,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14114,7 +14216,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14173,7 +14275,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -14318,7 +14420,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14382,7 +14484,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14542,7 +14644,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -14603,7 +14705,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Forbes has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Forbes has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14662,7 +14764,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Kaspersky has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14731,7 +14833,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Palo Alto Networks Unit 42 has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -14790,7 +14892,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Hacker News has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Hacker News has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15018,7 +15120,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15077,7 +15179,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Koi Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Koi Security has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15326,7 +15428,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15464,7 +15566,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15524,7 +15626,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15586,7 +15688,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15650,7 +15752,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15710,7 +15812,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Security Affairs has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Security Affairs has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -15776,7 +15878,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Proofpoint has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only Proofpoint has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -15832,7 +15934,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16138,7 +16240,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only EclecticIQ has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only EclecticIQ has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16198,7 +16300,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Aqua Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Aqua Security has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16255,7 +16357,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Okta has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Okta has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16329,7 +16431,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16656,7 +16758,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -16713,7 +16815,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16773,7 +16875,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -16939,7 +17041,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep, which AI Adoption and AI Threat Watch restate.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep, which AI Adoption and AI Threat Watch restate.",
    "enrichment": {
     "models": [
      {
@@ -17005,7 +17107,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -17075,7 +17177,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -17146,7 +17248,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -17207,7 +17309,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -17267,7 +17369,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Yahoo News has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Yahoo News has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -17404,7 +17506,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -17609,7 +17711,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -17665,7 +17767,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only IBM X-Force has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only IBM X-Force has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -17726,7 +17828,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -17788,7 +17890,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -17850,7 +17952,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -17910,7 +18012,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -17977,7 +18079,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -18041,7 +18143,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Euronews has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Euronews has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -18109,7 +18211,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep, which AI Threat Watch restates.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep, which AI Threat Watch restates.",
    "enrichment": {
     "models": [
      {
@@ -18170,7 +18272,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Yomiuri Shimbun has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Yomiuri Shimbun has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -18237,7 +18339,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-11-17 sweep, which AI Incident Database restates.",
+   "single_source_reason": "Only Microsoft has reported this operation among the sources found in the 2026-12-20 sweep, which AI Incident Database restates.",
    "enrichment": {
     "models": [
      {
@@ -18300,7 +18402,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -18362,7 +18464,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Google Threat Intelligence Group has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -18429,7 +18531,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Guardian has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Guardian has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -18489,7 +18591,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -18553,7 +18655,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Standard has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Standard has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -18614,7 +18716,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -18685,7 +18787,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-11-17 sweep, which AI Adoption restates.",
+   "single_source_reason": "Only Anthropic has reported this operation among the sources found in the 2026-12-20 sweep, which AI Adoption restates.",
    "enrichment": {
     "models": [
      {
@@ -18745,7 +18847,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -18945,7 +19047,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -19012,7 +19114,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only ESET has reported this operation among the sources found in the 2026-11-17 sweep, which AI Incident Database restates.",
+   "single_source_reason": "Only ESET has reported this operation among the sources found in the 2026-12-20 sweep, which AI Incident Database restates.",
    "enrichment": {
     "models": [
      {
@@ -19071,7 +19173,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19132,7 +19234,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only South China Morning Post has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only South China Morning Post has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19191,7 +19293,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Permiso has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Permiso has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19248,7 +19350,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19309,7 +19411,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only OpenAI has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19373,7 +19475,7 @@
      "primary_via_party": "Wiz CEO Assaf Rappaport"
     }
    ],
-   "single_source_reason": "Only TechCrunch has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only TechCrunch has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19435,7 +19537,7 @@
      "primary_via_party": "Sen. Ben Cardin"
     }
    ],
-   "single_source_reason": "Only NBC News has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only NBC News has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19493,7 +19595,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Okta has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Okta has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19624,7 +19726,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Netcraft has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Netcraft has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19682,7 +19784,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only ReliaQuest has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only ReliaQuest has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19743,7 +19845,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Jalopnik has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Jalopnik has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19812,7 +19914,7 @@
      "primary": false
     }
    ],
-   "single_source_reason": "Only HP Wolf Security has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only HP Wolf Security has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -19879,7 +19981,7 @@
      "primary": true
     }
    ],
-   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-11-17 sweep, which AI Incident Database restates.",
+   "single_source_reason": "Only Sysdig has reported this operation among the sources found in the 2026-12-20 sweep, which AI Incident Database restates.",
    "enrichment": {
     "models": [
      {
@@ -19945,7 +20047,7 @@
      "aggregator_only": true
     }
    ],
-   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-11-17 sweep found no other publisher.",
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
    "enrichment": {
     "models": [
      {
@@ -20007,7 +20109,7 @@
      "primary_via_party": "WPP CEO Mark Read"
     }
    ],
-   "single_source_reason": "Only The Guardian has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Guardian has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -20138,7 +20240,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Proofpoint has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Proofpoint has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -20663,7 +20765,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Retool has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Retool has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -20724,7 +20826,7 @@
      "primary_via_party": "Hong Kong Police Force"
     }
    ],
-   "single_source_reason": "Only South China Morning Post has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only South China Morning Post has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -20784,7 +20886,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only Hindustan Times has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only Hindustan Times has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -20842,7 +20944,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only The Star has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only The Star has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {
@@ -20902,7 +21004,7 @@
      "quote_found": true
     }
    ],
-   "single_source_reason": "Only CNN has reported this operation among the sources found in the 2026-11-17 sweep.",
+   "single_source_reason": "Only CNN has reported this operation among the sources found in the 2026-12-20 sweep.",
    "enrichment": {
     "models": [
      {

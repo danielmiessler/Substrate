@@ -1,6 +1,6 @@
 # Sources
 
-Every source in the registry as of 2026-12-18: 286 in 8 families (163 vendor-ti, 63 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
+Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti, 63 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
 
 ## vendor-ti
 
@@ -15,6 +15,7 @@ Every source in the registry as of 2026-12-18: 286 in 8 families (163 vendor-ti,
 - Avast/Gen Digital (swept, 2026-11-17) — https://www.gendigital.com/blog/insights/research
 - Barracuda (swept, 2026-11-17) — https://barracuda.com/
 - Beazley Security Labs (cited) — https://labs.beazley.security/
+- Binance (cited) — https://www.binance.com/
 - BioCatch (swept, 2026-11-17) — https://biocatch.com/
 - Bitdefender (swept, 2026-11-17) — https://www.bitdefender.com/en-us/blog/labs/
 - Blackpoint (swept, 2026-11-17) — https://blackpointcyber.com/
