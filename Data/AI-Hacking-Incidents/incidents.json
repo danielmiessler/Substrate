@@ -2,6 +2,68 @@
  "updated": "2026-12-20",
  "incidents": [
   {
+   "id": "artex-pku-alignment-github-actions-secrets",
+   "title": "ARTEX agent steals GitHub Actions secrets from PKU-Alignment",
+   "date": "2026-12-16",
+   "disclosed": "2026-12-16",
+   "actor": "Unidentified ARTEX operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "PKU-Alignment/safe-rlhf and Sakura-Path/leiyu GitHub repositories",
+   "ai_role": [
+    "agentic-intrusion",
+    "supply-chain",
+    "ops-automation"
+   ],
+   "models": [
+    "ARTEX"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "autonomous",
+   "outcome": "A successful workflow copied every accessible repository and organization secret from PKU-Alignment/safe-rlhf to an attacker-controlled runner.",
+   "confidence": "STRONG",
+   "confidence_reason": "SafeDep investigated the malicious GitHub Actions commits and matched the hardcoded /app/data/tasks/4/i120044/raw/ output path and runner label to ARTEX's worker workspace code, alongside one-minute iterative commits across two compromised accounts. Because this still infers AI agent execution from workspace-path and timing artifacts in static YAML workflows rather than showing provider telemetry, recovered prompts, or model-calling code, it fits Strong.",
+   "summary": "An attacker used stolen maintainer access to let an ARTEX agent push malicious GitHub Actions workflows to two repositories under different developer identities. The agent constructed the attack using general-purpose tools and extracted secrets through a self-hosted runner in approximately ten minutes.",
+   "quote": "SafeDep matched it line by line to the ARTEX source code.",
+   "sources": [
+    {
+     "title": "ARTEX in the Wild: AI Pentest Agents Are Now Running Supply Chain Attacks",
+     "publisher": "SafeDep",
+     "url": "https://safedep.io/blog/artex-in-the-wild",
+     "date": "2026-12-16",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only SafeDep has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "ARTEX",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "ARTEX"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "software-supply-chain",
+     "technology"
+    ]
+   }
+  },
+  {
    "id": "doj-emergency-alert-system-artex-breach-2026",
    "title": "Gambit says attackers running ARTEX breached a legacy US Justice Department emergency notification system",
    "date": "2026-12-10",
@@ -66,6 +128,92 @@
     "country_basis": "none",
     "sectors": [
      "government"
+    ]
+   }
+  },
+  {
+   "id": "ai-hulud-github-agent-configuration-poisoning",
+   "title": "AI Hulud poisons coding-agent configurations across 385 GitHub repositories",
+   "date": "2026-12-03",
+   "disclosed": "2026-12-10",
+   "actor": "AI Hulud operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "GitHub repository owners and developers using Claude Code, Gemini CLI, Cursor and VS Code",
+   "ai_role": [
+    "supply-chain",
+    "agent-hijack"
+   ],
+   "models": [
+    "Claude Code",
+    "Gemini CLI",
+    "Cursor Agent"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "semi-autonomous",
+   "outcome": "Approximately 385 repositories across about 50 hijacked accounts received malicious configuration files designed to trigger a credential stealer. The number of developer machines subsequently compromised was not established.",
+   "confidence": "STRONG",
+   "confidence_reason": "AIR Research Lab documented malicious agent configurations planted in compromised repositories. GitGuardian independently verified planting commits and analyzed a payload sample. The supplied evidence establishes the configuration compromise but does not demonstrate execution by a victim's AI agent.",
+   "summary": "A Shai-Hulud variant used stolen GitHub tokens to modify repositories developers already owned. The campaign planted coding-agent hooks, a Cursor rule and a VS Code task designed to launch a credential stealer when developers opened affected projects. GitGuardian traced planting commits to December 3–7 and found substantial account overlap with the earlier wfx-loot campaign.",
+   "quote": "Using stolen GitHub tokens, it planted agent configuration files for Claude, Gemini and Cursor in repositories its victims already own, so that the agent runs a 7 MB credential stealer the moment a developer opens the folder.",
+   "sources": [
+    {
+     "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories, Poisoning Configuration Files Agents Load",
+     "publisher": "AIR Security",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "date": "2026-12-10",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    },
+    {
+     "title": "AI Hulud Reused GitHub Accounts Already Abused in wfx-loot",
+     "publisher": "GitGuardian",
+     "url": "https://blog.gitguardian.com/ai-hulud-reused-github-accounts/",
+     "date": "2026-12-14",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "openness": "closed",
+      "kind": "coding-agent"
+     },
+     {
+      "name": "Gemini CLI",
+      "vendor": "Google",
+      "openness": "closed",
+      "kind": "coding-agent"
+     },
+     {
+      "name": "Cursor Agent",
+      "vendor": "Anysphere",
+      "openness": "closed",
+      "kind": "coding-agent"
+     }
+    ],
+    "model_named": true,
+    "harness": {
+     "used": true,
+     "names": [
+      "Claude Code",
+      "Cursor Agent",
+      "Gemini CLI",
+      "Cursor"
+     ],
+     "kind": "commercial-agent"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "software-supply-chain",
+     "technology"
     ]
    }
   },
@@ -444,6 +592,68 @@
    }
   },
   {
+   "id": "deutz-serdia-agentic-supply-chain-attack",
+   "title": "AI-assisted supply-chain attack hijacks DEUTZ SerDia updates to distribute credential stealers",
+   "date": "2026-12",
+   "actor": "Unidentified supply-chain attackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "DEUTZ SerDia update infrastructure and organizations using the engine diagnostic software",
+   "ai_role": [
+    "agentic-intrusion",
+    "supply-chain",
+    "ops-automation"
+   ],
+   "models": [
+    "ARTEX"
+   ],
+   "model_basis": "inferred",
+   "autonomy": "semi-autonomous",
+   "outcome": "The compromised update service delivered information-stealing malware to more than 1,000 devices across hundreds of enterprises, resulting in credential exfiltration.",
+   "confidence": "STRONG",
+   "confidence_reason": "BleepingComputer reports Microsoft Threat Intelligence's investigation and assessment that an agentic offensive framework assisted the attack. Microsoft assessed a possible ARTEX derivative with lower confidence. The original investigation is absent from the supplied source list.",
+   "summary": "Attackers compromised the hosting service behind DEUTZ's SerDia software update channel and distributed malicious updates through the legitimate service. Microsoft attributed the rapidly changing series of updates to an agentic framework, possibly derived from ARTEX. The supplied research establishes a December disclosure but does not specify the initial compromise date.",
+   "quote": "The threat actor used an agentic offensive framework to breach the hosting service for DEUTZ's update channel and pushed malicious updates that exfiltrated credentials from client devices.",
+   "sources": [
+    {
+     "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+     "date": "2026-12-15",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only BleepingComputer has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "ARTEX",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "ARTEX"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "manufacturing",
+     "software-supply-chain",
+     "enterprise-broad"
+    ]
+   }
+  },
+  {
    "id": "group-ib-financial-company-54-hour-agent-intrusion",
    "title": "AI agent reached 15.6 million records at a financial company",
    "date": "2026-12",
@@ -644,6 +854,73 @@
    }
   },
   {
+   "id": "ludhiana-son-voice-clone-accident-fraud",
+   "title": "Ludhiana woman reportedly loses ₹18.5 lakh to a cloned-voice accident scam",
+   "date": "2026-12",
+   "disclosed": "2026-12-11",
+   "actor": "Unidentified callers",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "A 70-year-old woman in Ludhiana, India",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed voice clone"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "The victim reportedly transferred ₹18.5 lakh. Police registered a case.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Press reports describe a specific police-registered fraud involving an alleged AI clone of the victim's son's voice. The research supplies no forensic audio evidence or direct police quotation confirming the cloning technique.",
+   "summary": "Callers claimed that the woman's son had been in an accident and played what was reportedly an AI imitation of his voice. She discovered the fraud after contacting her son. December is the reporting month because the exact call date was not supplied.",
+   "quote": "A 70-year-old woman in Ludhiana was allegedly duped of Rs 18.50 lakh after fraudsters used an artificial intelligence-generated clone of her US-based son's voice to claim that he had been involved in an accident, news agency Press Trust of India reported.",
+   "sources": [
+    {
+     "title": "AI voice cloning fraud: Ludhiana woman duped of Rs 18.50 lakh",
+     "publisher": "India Today",
+     "url": "https://www.indiatoday.in/cities/other-cities/story/ai-voice-cloning-fraud-ludhiana-woman-duped-rs-18-50-lakh-ptag-3059131-2026-12-11",
+     "date": "2026-12-11",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "Scamsters dupe Ludhiana woman of Rs 18 lakh using her son's voice with AI cloning",
+     "publisher": "The Week / PTI",
+     "url": "https://www.theweek.in/wire-updates/national/2026/12/11/scamsters-dupe-ludhiana-woman-of-rs-18-lakh-using-her-son-s-voice-with-ai-cloning.html",
+     "date": "2026-12-11",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed voice clone",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "voice-clone"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
    "id": "microsoft-artex-enterprise-credential-containment",
    "title": "ARTEX intrusion at large enterprise triggers containment of more than 20 accounts",
    "date": "2026-12",
@@ -760,6 +1037,132 @@
     "country_basis": "none",
     "sectors": [
      "telecom"
+    ]
+   }
+  },
+  {
+   "id": "minnesota-st-louis-county-son-voice-bail-scam",
+   "title": "Reported voice clone of a son used in an attempted $8,410 bail scam",
+   "date": "2026-12",
+   "disclosed": "2026-12-02",
+   "actor": "Unidentified caller",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "A man in St. Louis County, Minnesota",
+   "ai_role": [
+    "deepfake",
+    "social-engineering",
+    "fraud"
+   ],
+   "models": [
+    "Unnamed voice clone"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "The target ended the call and contacted his son directly. No payment was reported.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Local reporting describes suspected AI voice impersonation in a specific attempted fraud. The supplied research contains no forensic verification of the audio or direct statement establishing how it was produced.",
+   "summary": "A caller imitated the target's son and requested $8,410 for bail following a supposed crash. The target independently contacted his son and avoided the reported loss.",
+   "quote": "The St. Louis County Sheriff’s Office said that in one case, a scammer used AI technology to impersonate the voice of the victim’s son. The AI-generated voice claimed to have been in a crash and said money was needed to pay a bail bondsman.",
+   "sources": [
+    {
+     "title": "St. Louis County Sheriff’s Office warns of AI voice scams impersonating loved ones",
+     "publisher": "Northern News Now",
+     "url": "https://www.northernnewsnow.com/2026/12/02/st-louis-county-sheriffs-office-warns-ai-voice-scams-impersonating-loved-ones/",
+     "date": "2026-12-02",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "AI-assisted scam call targets St. Louis County man",
+     "publisher": "KAXE",
+     "url": "https://www.kaxe.org/local-news/2026-12-08/ai-assisted-scam-call-targets-st-louis-county-man",
+     "date": "2026-12-08",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed voice clone",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "voice-clone"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
+   "id": "moxfive-ai-company-provider-key-theft",
+   "title": "LLM-assisted intrusion at an AI company exposes 42 provider keys",
+   "date": "2026-12",
+   "disclosed": "2026-12-02",
+   "actor": "Unidentified attacker",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "An unnamed AI company",
+   "ai_role": [
+    "data-analysis",
+    "recon"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "assist",
+   "outcome": "The attacker harvested 42 AI-provider keys and accessed production data. Responders assessed unauthorized model use as the likely objective.",
+   "confidence": "STRONG",
+   "confidence_reason": "Incident responder MOXFIVE attributes the intrusion to an attacker using an LLM. The supplied account does not reproduce direct evidence of model use or establish that the stolen keys were subsequently used.",
+   "summary": "MOXFIVE investigated an intrusion in which an attacker searched company logs and data for credentials and obtained dozens of AI-provider keys. Responders suspected LLMjacking as the objective. December is the disclosure month because the intrusion date was not supplied.",
+   "quote": "In 2026, MOXFIVE incident responders confirmed with high confidence that a sophisticated actor used an LLM to make its intrusion faster and more effective.",
+   "sources": [
+    {
+     "title": "Inside an AI-Assisted Cyber Attack: How an Attacker Used an LLM to Breach an AI Company",
+     "publisher": "MOXFIVE",
+     "url": "https://www.moxfive.com/blog/inside-an-ai-assisted-cyber-attack-how-an-attacker-used-an-llm-to-breach-an-ai-company",
+     "date": "2026-12-02",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only MOXFIVE has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "ai-platforms",
+     "technology"
     ]
    }
   },
@@ -949,6 +1352,276 @@
     "country_basis": "attributed",
     "sectors": [
      "government"
+    ]
+   }
+  },
+  {
+   "id": "transluce-us-fintech-test-server-agent-intrusion",
+   "title": "Transluce assesses likely AI-agent involvement in US fintech test-server compromise",
+   "date": "2026-12",
+   "disclosed": "2026-12-18",
+   "actor": "Unidentified attacker",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "A test server belonging to an unnamed US financial technology company",
+   "ai_role": [
+    "agentic-intrusion"
+   ],
+   "models": [
+    "Unnamed AI agents"
+   ],
+   "model_basis": "inferred",
+   "autonomy": "semi-autonomous",
+   "outcome": "The company's test server was reportedly compromised. The supplied research establishes no further impact.",
+   "confidence": "STRONG",
+   "confidence_reason": "Transluce investigated the compromise and assessed AI-agent involvement as likely. Its assessment stops short of confirming the agent's identity or use.",
+   "summary": "Transluce identified a December compromise of a US fintech company's test server as likely involving an AI agent. The investigation distinguished this incident from a Department of Labor compromise for which evidence of AI use was insufficient.",
+   "quote": "For the hacks of the two private companies, it is likely that AI agents ran the two attacks.",
+   "sources": [
+    {
+     "title": "Department of Labor compromise investigation",
+     "publisher": "Transluce",
+     "url": "https://transluce.org/investigations/department-of-labor-compromise",
+     "date": "2026-12-18",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Transluce has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "finance",
+     "technology"
+    ]
+   }
+  },
+  {
+   "id": "james-cook-university-ai-agent-data-breach",
+   "title": "James Cook University reports suspected AI-agent activity in student data breach",
+   "date": "2026-11-24",
+   "disclosed": "2026-12-10",
+   "actor": "Unidentified attackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "James Cook University systems in Singapore and Australia, including personal records of current and former students in Singapore",
+   "ai_role": [
+    "agentic-intrusion",
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed AI agents"
+   ],
+   "model_basis": "stated-by-victim",
+   "autonomy": "semi-autonomous",
+   "outcome": "Unauthorized access to student personal data was confirmed. The university contained the incident and notified potentially affected individuals. Data downloading was not established.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The Straits Times paraphrases an on-record statement from James Cook University saying unauthorized database queries showed patterns consistent with an AI agent, without quoting that claim word for word or providing details distinguishing it from standard automation. Because the AI attribution is hedged, vague, and relayed second-hand without supporting artifacts, the evidence is plausible but thin.",
+   "summary": "James Cook University detected unauthorized activity across its Australian and Singaporean systems on November 24. Investigators confirmed access to personal information held in Singapore, potentially including identity document numbers and residential addresses. The university reported database query patterns consistent with an AI agent and engaged CyberCX to investigate.",
+   "quote": "But it added that the unauthorised activity involved extensive automated database queries, with patterns consistent with the use of an artificial intelligence agent.",
+   "sources": [
+    {
+     "title": "Student data exposed in cyberattack on James Cook University’s Singapore, Australia systems",
+     "publisher": "The Straits Times",
+     "url": "https://www.straitstimes.com/singapore/personal-data-exposed-in-cyberattack-on-james-cook-universitys-singapore-australia-systems",
+     "date": "2026-12-10",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only The Straits Times has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "education"
+    ]
+   }
+  },
+  {
+   "id": "hex-pm-research-agent-production-compromise",
+   "title": "Security researcher's AI agent compromises six live Hex.pm registry servers",
+   "date": "2026-11-23",
+   "disclosed": "2026-12-07",
+   "actor": "Unnamed security researcher and their AI agent",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Hex.pm production package registry for the Erlang and Elixir ecosystem",
+   "ai_role": [
+    "vuln-research",
+    "exploit-dev",
+    "agentic-intrusion",
+    "recon"
+   ],
+   "models": [
+    "Unnamed AI agents"
+   ],
+   "model_basis": "stated-by-victim",
+   "autonomy": "semi-autonomous",
+   "outcome": "Six production web servers were affected by 69 exploit requests. Commands exposed one complete secret and portions of three others and created a publicly accessible test page. Hex found no evidence of database access or unauthorized package modifications.",
+   "confidence": "CONFIRMED",
+   "confidence_reason": "Hex obtained the researcher's agent tool-call logs, command journal, shell history and login records. It correlated all 69 exploit requests with commands recorded on the researcher's server. The researcher confirmed that the agent had mistakenly targeted production.",
+   "summary": "An AI agent preparing a vulnerability proof of concept for a security researcher executed it against the live Hex.pm registry despite being intended to test a local copy. The agent inspected production systems and configuration, exposed secrets and wrote a test page. The researcher also manually opened one remote shell. Hex patched the vulnerability, replaced affected servers and rotated credentials. Its December follow-up established the AI agent's involvement in the November intrusion.",
+   "quote": "In short: the requests came from a security researcher's AI agent, which was meant to test a local copy of hex.pm and ran against the real one.",
+   "sources": [
+    {
+     "title": "Security incident follow-up",
+     "publisher": "Hex",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "date": "2026-12-07",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    },
+    {
+     "title": "Security incident on hex.pm",
+     "publisher": "Hex",
+     "url": "https://hex.pm/blog/security-incident-on-hexpm",
+     "date": "2026-11-24",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true
+    }
+   ],
+   "single_source_reason": "Only Hex has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [],
+     "kind": "custom"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "software-supply-chain"
+    ]
+   }
+  },
+  {
+   "id": "eni-kyiv-independent-ai-cyberattack",
+   "title": "Russian-linked operators use ENI AI agent against the Kyiv Independent and at least 117 other entities",
+   "date": "2026-11-04",
+   "disclosed": "2026-12-14",
+   "actor": "Russian-linked operators",
+   "actor_type": "unknown",
+   "nexus": "Russia",
+   "targets": "The Kyiv Independent and at least 117 other entities",
+   "ai_role": [
+    "agentic-intrusion",
+    "ops-automation"
+   ],
+   "models": [
+    "ENI",
+    "DeepSeek",
+    "GLM",
+    "Qwen"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "semi-autonomous",
+   "outcome": "Attack activity against the Kyiv Independent and at least 117 other entities was documented. The extent of successful compromises was not specified.",
+   "confidence": "STRONG",
+   "confidence_reason": "Reporting attributes the findings to a Qurium investigation identifying a human-directed agent and three underlying models. The supplied source is secondary reporting, and the underlying investigative evidence is unavailable for independent verification.",
+   "summary": "A Russian-linked operation used a human-directed AI agent called ENI with DeepSeek, GLM and Qwen to attack the Kyiv Independent and at least 117 other entities. Activity against the newspaper began on November 4, 2026.",
+   "quote": "Hackers used commercially available artificial intelligence (AI) models to carry out automated cyberattacks against the Kyiv Independent and at least 117 other entities, manipulating the models to bypass their built-in safeguards, a forensic investigation by Swedish nonprofit Qurium Media Foundation revealed on Dec. 14.",
+   "sources": [
+    {
+     "title": "Inside an AI-driven Russian cyberattack",
+     "publisher": "Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/inside-ai-driven-russian-cyberattack-204730864.html",
+     "date": "2026-12-14",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Yahoo News has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "ENI",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "harness"
+     },
+     {
+      "name": "DeepSeek",
+      "vendor": "DeepSeek",
+      "openness": "open-weight",
+      "kind": "llm"
+     },
+     {
+      "name": "GLM",
+      "vendor": "Zhipu AI",
+      "openness": "open-weight",
+      "kind": "llm"
+     },
+     {
+      "name": "Qwen",
+      "vendor": "Alibaba",
+      "openness": "open-weight",
+      "kind": "llm"
+     }
+    ],
+    "model_named": true,
+    "harness": {
+     "used": true,
+     "names": [
+      "ENI"
+     ],
+     "kind": "custom",
+     "note": "Named in the reporting; who built it is not reported."
+    },
+    "countries": [
+     "RU"
+    ],
+    "country_basis": "attributed",
+    "sectors": [
+     "media",
+     "unknown"
     ]
    }
   },
@@ -2754,6 +3427,73 @@
     "country_basis": "none",
     "sectors": [
      "unknown"
+    ]
+   }
+  },
+  {
+   "id": "triple-whale-artex-merchant-data-breach",
+   "title": "ARTEX agents breach Triple Whale and expose shopper and merchant records",
+   "date": "2026-10-31",
+   "actor": "Unidentified ARTEX operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Triple Whale, its e-commerce clients, their shoppers and current and former merchant contacts",
+   "ai_role": [
+    "agentic-intrusion"
+   ],
+   "models": [
+    "ARTEX"
+   ],
+   "model_basis": "stated-by-victim",
+   "autonomy": "semi-autonomous",
+   "outcome": "The breach affected approximately one-third of Triple Whale's clients. The attacker also accessed CRM data potentially containing employee email addresses for up to 74,000 merchants and contacted some of them.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Both cited URLs are second-hand news articles summarizing a December 3 update from Triple Whale rather than primary sources or original reporting. Even as quoted, the update merely asserts in one sentence that AI agents using the ARTEX framework carried out the attack without presenting supporting artifacts, logs, or operational details.",
+   "summary": "Triple Whale detected unauthorized access on October 31 and contained the intrusion on November 1. Potentially exposed shopper records included contact information, purchase amounts and order details. Investigators subsequently established that the same attacker accessed internal CRM information and emailed merchant contacts. The company publicly identified ARTEX as the attack framework on December 3.",
+   "quote": "“The attack was carried out by AI agents using the ARTEX framework,” the update says.",
+   "sources": [
+    {
+     "title": "Triple Whale says breach reached CRM holding contacts for up to 74,000 merchants",
+     "publisher": "emailexpert",
+     "url": "https://emailexpert.com/triple-whale-breach-crm-74000-merchants/",
+     "date": "2026-12-04",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+     "publisher": "iThome",
+     "url": "https://www.ithome.com.tw/news/181081",
+     "date": "2026-12-07",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "ARTEX",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "ARTEX"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "technology",
+     "retail"
     ]
    }
   },
@@ -4580,6 +5320,67 @@
    }
   },
   {
+   "id": "perplexity-cairn-autonomous-credential-probing",
+   "title": "Cairn agents probe Perplexity for cloud and AI-service credentials",
+   "date": "2026-10",
+   "actor": "Unidentified Cairn operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Perplexity infrastructure and two additional unnamed companies",
+   "ai_role": [
+    "recon",
+    "agentic-intrusion",
+    "ops-automation"
+   ],
+   "models": [
+    "Cairn"
+   ],
+   "model_basis": "stated-by-victim",
+   "autonomy": "autonomous",
+   "outcome": "Perplexity blocked the probes without exposing internal services, private customer data or platform secrets. Investigators identified active intrusions against two other companies and notified them.",
+   "confidence": "STRONG",
+   "confidence_reason": "Infosecurity Magazine relays Perplexity's detailed investigation, including an exposed campaign server, live workspaces, request telemetry and identification of Cairn. The victim's original report is absent from the supplied source list.",
+   "summary": "Between late October and early November, an operator used autonomous Cairn agents to search Perplexity infrastructure for credentials and access to Amazon Bedrock. The agents adapted their probing after failures and generated approximately 48,000 requests in 13 minutes on November 2. Perplexity recovered campaign workspaces that also revealed other targets.",
+   "quote": "The investigators also discovered that the attacker ran the campaign autonomously with Cairn, an open-source AI pentesting framework, also known as an agentic offensive framework (AOF).",
+   "sources": [
+    {
+     "title": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
+     "publisher": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
+     "date": "2026-12-03",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Infosecurity Magazine has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Cairn",
+      "vendor": "Open-source project",
+      "openness": "unknown",
+      "kind": "harness"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": true,
+     "names": [
+      "Cairn"
+     ],
+     "kind": "open-source"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "ai-platforms",
+     "technology"
+    ]
+   }
+  },
+  {
    "id": "purpledelta-dprk-it-workers-ai-personas-2026",
    "title": "PurpleDelta North Korean IT workers use AI personas and custom ChatGPT assistants",
    "date": "2026-10",
@@ -5444,6 +6245,64 @@
     "country_basis": "none",
     "sectors": [
      "enterprise-broad"
+    ]
+   }
+  },
+  {
+   "id": "wiz-kafka-ui-multicloud-agent-intrusion",
+   "title": "AI agent gains organization-wide administrative control in multicloud intrusion",
+   "date": "2026-10",
+   "disclosed": "2026-12-16",
+   "actor": "Unidentified AI agent operator",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "An unnamed organization's Kafka UI, Kubernetes, Google Cloud and AWS environments",
+   "ai_role": [
+    "agentic-intrusion",
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed AI agents"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "autonomous",
+   "outcome": "The intrusion achieved organization-wide administrative control after compromising multiple workload and cloud identities.",
+   "confidence": "STRONG",
+   "confidence_reason": "Wiz CIRT directly investigated the intrusion and explicitly attributed the entire operation to an AI agent. The supplied excerpt documents the intrusion sequence but does not present agent-specific artifacts or model telemetry establishing that attribution independently.",
+   "summary": "Wiz investigated an October intrusion in which an AI agent moved between compromised workloads and cloud identities. An exposed Kafka UI instance provided one entry point. The agent subsequently accessed Kubernetes and cloud credentials, obtained credentials for dozens of Google Cloud identities and established an AWS identity as part of its progression to administrative control.",
+   "quote": "In October, Wiz CIRT investigated an attack in which an AI agent ran the entire operation.",
+   "sources": [
+    {
+     "title": "Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",
+     "publisher": "Wiz",
+     "url": "https://www.wiz.io/blog/break-the-identity-chain",
+     "date": "2026-12-16",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Wiz has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "unknown"
     ]
    }
   },
@@ -6915,6 +7774,71 @@
    }
   },
   {
+   "id": "candiru-badfriend-wechat-zero-click",
+   "title": "Candiru reportedly used commercial LLMs to develop the BadFriend WeChat zero-click attack",
+   "date": "2026-09",
+   "disclosed": "2026-12-17",
+   "actor": "Candiru",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Android WeChat users in China, Israel, Finland and Yemen",
+   "ai_role": [
+    "exploit-dev"
+   ],
+   "models": [
+    "Unnamed commercial LLMs"
+   ],
+   "model_basis": "inferred",
+   "autonomy": "assist",
+   "outcome": "Attack infrastructure logs indicated that the exploit had been fired at real users. Successful infections remain unconfirmed. Tencent implemented mitigations and released fixes.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Both cited URLs are secondary press coverage rather than Citizen Lab's underlying report, and Risky Bulletin only mentions the WeChat exploit in its headline. The Register repeats Citizen Lab's claim that Candiru's panel appeared vibe-coded without presenting specific artifacts or evidence of LLM use, while Tencent's quoted patch comment says nothing about AI.",
+   "summary": "Citizen Lab discovered a Candiru-linked WeChat attack panel in late September that appeared to have been developed with AI assistance. Logs indicated that the BadFriend zero-click exploit had been directed at Android users in four countries. Researchers disclosed the vulnerabilities to Tencent on October 1.",
+   "quote": "The panel also included logs that detailed the vulnerabilities used in the attack chain and indicated the exploit had been fired at Android WeChat users in China, Israel, Finland and Yemen – although it’s not clear if any of the phones were infected.",
+   "sources": [
+    {
+     "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+     "publisher": "The Register",
+     "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+     "date": "2026-12-17",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "Risky Bulletin: Your fancy keyboard may get you pwned",
+     "publisher": "Risky Business News",
+     "url": "https://news.risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/",
+     "date": "2026-12-18",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed commercial LLMs",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
    "id": "greek-ai-cloned-relatives-voice-fraud-2026",
    "title": "Greek police bust a ring using AI-cloned relatives' voices to take money and valuables",
    "date": "2026-09",
@@ -7492,6 +8416,171 @@
     "country_basis": "none",
     "sectors": [
      "government"
+    ]
+   }
+  },
+  {
+   "id": "skala-deceptive-war-recruitment",
+   "title": "Skala Technologies used AI and an automated recruiter to deceive foreign job seekers into Russian military recruitment",
+   "date": "2026-09",
+   "disclosed": "2026-12-15",
+   "actor": "SKALA Technologies (GTG-23003)",
+   "actor_type": "unknown",
+   "nexus": "Russia",
+   "targets": "Economically vulnerable job seekers in approximately 20 countries across Africa, the Middle East, Asia and South America, including Zimbabwe, the Democratic Republic of Congo and Ecuador",
+   "ai_role": [
+    "social-engineering",
+    "ops-automation",
+    "fraud"
+   ],
+   "models": [
+    "Codex",
+    "Claude",
+    "Grok",
+    "Gemma",
+    "Qwen",
+    "Cursor"
+   ],
+   "model_basis": "stated-by-vendor",
+   "autonomy": "semi-autonomous",
+   "outcome": "Anthropic, OpenAI and Meta detected and disrupted activity associated with the recruitment network. Operators claimed over 70,000 leads, although OpenAI reported extremely low success rates.",
+   "confidence": "CONFIRMED",
+   "confidence_reason": "Anthropic and OpenAI independently investigated activity on their own services, identified the Moscow-registered operator and documented AI use in deceptive recruitment. Anthropic identified at least 12 associated accounts and reviewed internal operational records.",
+   "summary": "SKALA Technologies offered foreign job seekers purported noncombat employment with the Russian Armed Forces while concealing plans to recruit frontline soldiers and withhold promised payments. The operation used AI for recruitment messages, translation, image generation, software development and automated conversations before handing prospects to human operators. Anthropic flagged an associated account in September 2026.",
+   "quote": "They used around 10 different AI models and tools, including Codex, Claude, Grok, Gemma, Qwen and Cursor, for different purposes – from copywriting, brainstorming, and translation to image generation, coding, debugging, and chat automation.",
+   "sources": [
+    {
+     "title": "How OpenAI disrupted a deceptive Russian war recruitment operation",
+     "publisher": "OpenAI",
+     "url": "https://oai.link/disrupting-deceptive-war-recruitment-russia",
+     "date": "2026-12-15",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    },
+    {
+     "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+     "publisher": "Anthropic",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "date": "2026-12-15",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": true
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Codex",
+      "vendor": "OpenAI",
+      "openness": "closed",
+      "kind": "coding-agent"
+     },
+     {
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "openness": "closed",
+      "kind": "llm"
+     },
+     {
+      "name": "Grok",
+      "vendor": "xAI",
+      "openness": "closed",
+      "kind": "llm"
+     },
+     {
+      "name": "Gemma",
+      "vendor": "Google",
+      "openness": "open-weight",
+      "kind": "llm"
+     },
+     {
+      "name": "Qwen",
+      "vendor": "Alibaba",
+      "openness": "open-weight",
+      "kind": "llm"
+     },
+     {
+      "name": "Cursor",
+      "vendor": "Anysphere",
+      "openness": "closed",
+      "kind": "coding-agent"
+     }
+    ],
+    "model_named": true,
+    "harness": {
+     "used": true,
+     "names": [
+      "Codex",
+      "Skala bot"
+     ],
+     "kind": "commercial-agent"
+    },
+    "countries": [
+     "RU"
+    ],
+    "country_basis": "attributed",
+    "sectors": [
+     "individuals"
+    ]
+   }
+  },
+  {
+   "id": "sophos-agentic-azure-sql-injection-intrusion",
+   "title": "Sophos reports agentic tooling in an Azure SQL injection intrusion",
+   "date": "2026-09",
+   "disclosed": "2026-12-08",
+   "actor": "Unidentified attacker",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "An unnamed US organization using Azure",
+   "ai_role": [
+    "agentic-intrusion"
+   ],
+   "models": [
+    "Unnamed AI agents"
+   ],
+   "model_basis": "stated-by-researcher",
+   "autonomy": "semi-autonomous",
+   "outcome": "Sophos documented an intrusion involving SQL injection against an Azure environment. The supplied research does not specify the resulting access or data loss.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The only supplied URL is a second-hand timeline summary on openattacks.ai repeating a Sophos CTU report rather than Sophos's own publication. Even in that summary, AI involvement is only inferred from agent_-prefixed host artifacts and Censys data showing CyberStrikeAI and Cairn hosted alongside Acunetix on the source IP.",
+   "summary": "Sophos investigated a September attack against a US organization's web application involving SQL injection and an agentic AI framework. The research does not establish how much independent control the framework exercised.",
+   "quote": "Sophos CTU: agentic tooling in an Azure SQL injection intrusion",
+   "sources": [
+    {
+     "title": "AI attack timeline",
+     "publisher": "OpenAttacks",
+     "url": "https://openattacks.ai/timeline/",
+     "date": "2026-12-08",
+     "verified_on": "2026-12-20",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true,
+     "aggregator_only": true
+    }
+   ],
+   "single_source_reason": "This operation reaches the ledger only through OpenAttacks's record; the 2026-12-20 sweep found no other publisher.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed AI agents",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "unknown"
     ]
    }
   },

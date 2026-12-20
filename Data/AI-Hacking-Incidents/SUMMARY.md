@@ -6,13 +6,13 @@
 
 | Metric | Value | Confidence | Last Updated |
 |--------|-------|------------|--------------|
-| **Publicly reported AI-assisted attacks on file** | **318** | 60% (a floor: only what was published and found) | 2026-12-20 |
-| **Confirmed by a primary source** | **153** (48%) | 85% (written rubric, second grader) | 2026-12-20 |
-| **Strong or Suspected** | **120** Strong, **45** Suspected | 75% (judgment against the same rubric) | 2026-12-20 |
-| **Sources swept** | **240** (287 in the registry: 26 unreachable, 21 cited only) | 95% | 2026-11-17 |
-| **Sweep candidates reviewed** | **404** (204 admitted, 117 merged, 83 excluded) | 90% | 2026-11-17 |
+| **Publicly reported AI-assisted attacks on file** | **334** | 60% (a floor: only what was published and found) | 2026-12-20 |
+| **Confirmed by a primary source** | **155** (46%) | 85% (written rubric, second grader) | 2026-12-20 |
+| **Strong or Suspected** | **128** Strong, **51** Suspected | 75% (judgment against the same rubric) | 2026-12-20 |
+| **Sources swept** | **240** (300 in the registry: 26 unreachable, 34 cited only) | 95% | 2026-11-17 |
+| **Sweep candidates reviewed** | **420** (220 admitted, 117 merged, 83 excluded) | 90% | 2026-11-17 |
 
-**One-liner:** 318 published AI-assisted attacks on file, 153 confirmed by primary sources.
+**One-liner:** 334 published AI-assisted attacks on file, 155 confirmed by primary sources.
 
 **Caveat:** This counts published reports, not attacks; an attack nobody wrote up is invisible here.
 
@@ -28,7 +28,7 @@ Each row is one operation against real targets in which attackers used AI, or in
 
 **Approach:** Sweep a registry of sources, disposition every candidate (admitted, merged, or excluded with a reason), check each supporting quote against the fetched text of its own sources, and grade each incident twice, the second time by a grader who did not extract it.
 
-**Sources:** 240 swept; 287 in the registry, in 8 families: 164 vendor-ti, 63 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record. See [sources.csv](./sources.csv).
+**Sources:** 240 swept; 300 in the registry, in 8 families: 170 vendor-ti, 70 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record. See [sources.csv](./sources.csv).
 
 **Definition Used:** An incident is one operation, with real targets, where the source says AI did part of the attacker's work. Attribution is the source's, never ours. Full rules: [research/ai-hacking-incidents-2026-11/METHODOLOGY.md](../../research/ai-hacking-incidents-2026-11/METHODOLOGY.md).
 
@@ -38,25 +38,25 @@ Each row is one operation against real targets in which attackers used AI, or in
 
 | Grade | Incidents | Share | Meaning |
 |-------|-----------|-------|---------|
-| Confirmed | 153 | 48% | The provider, victim, a government or the investigating firm states AI use, with evidence |
-| Strong | 120 | 38% | A credible firm or agency attributes AI use from artifacts, or a victim gives a first-hand account with specifics |
-| Suspected | 45 | 14% | Reported and plausible, evidence thin, secondary or second-hand |
+| Confirmed | 155 | 46% | The provider, victim, a government or the investigating firm states AI use, with evidence |
+| Strong | 128 | 38% | A credible firm or agency attributes AI use from artifacts, or a victim gives a first-hand account with specifics |
+| Suspected | 51 | 15% | Reported and plausible, evidence thin, secondary or second-hand |
 
 | Year | Incidents |
 |------|-----------|
 | 2023 | 5 |
 | 2024 | 27 |
 | 2025 | 80 |
-| 2026 | 206 |
+| 2026 | 222 |
 
 | Autonomy as the source describes it | Incidents |
 |-------------------------------------|-----------|
-| assist | 209 |
-| semi-autonomous | 81 |
-| autonomous | 28 |
+| assist | 213 |
+| semi-autonomous | 90 |
+| autonomous | 31 |
 
-- 237 of 318 incidents cite at least one primary source (75%).
-- 256 carry a written reason for resting on a single publisher.
+- 245 of 334 incidents cite at least one primary source (73%).
+- 266 carry a written reason for resting on a single publisher.
 - Counts by year follow publication and discovery as much as events; the earlier years are thin because less was published about them, not because less happened.
 
 ---
@@ -67,11 +67,11 @@ Each row is one operation against real targets in which attackers used AI, or in
 
 | Source family | Strengths | Weaknesses | Weight Given | Registered | Incident citations |
 |---------------|-----------|------------|--------------|------------|--------------------|
-| **vendor-ti** | Telemetry and forensic detail; investigates the intrusion itself | Has a commercial reason to publish; sees only its own customers | High | 164 | 170 |
-| **press** | Reaches fraud, arrests and victims that vendors never see | Repeats claims; counts as primary only when it quotes a named party on the record | Medium | 63 | 99 |
-| **incident-database** | Finds cases the other families miss; links to originals | Restates other reports; not counted as independent corroboration | Low | 19 | 69 |
+| **vendor-ti** | Telemetry and forensic detail; investigates the intrusion itself | Has a commercial reason to publish; sees only its own customers | High | 170 | 177 |
+| **press** | Reaches fraud, arrests and victims that vendors never see | Repeats claims; counts as primary only when it quotes a named party on the record | Medium | 70 | 111 |
+| **incident-database** | Finds cases the other families miss; links to originals | Restates other reports; not counted as independent corroboration | Low | 19 | 70 |
 | **government** | Advisories and indictments are on-record and attributable | Slow, and often silent on how AI was used | High | 16 | 12 |
-| **model-provider** | Sees its own platform; names the model and the account | Reports only what it chooses to publish, and only on its own platform | High | 12 | 82 |
+| **model-provider** | Sees its own platform; names the model and the account | Reports only what it chooses to publish, and only on its own platform | High | 12 | 84 |
 | **regional-cert** | Local-language reporting from the affected region | Terse, and hard to cross-check | Medium | 8 | 6 |
 | **academic** | Systematic, with method sections | Often measures capability, not a real operation | Medium | 3 | 0 |
 | **court-record** | Sworn or adjudicated; names the facts that were proven | Rare, and late | High | 2 | 2 |
@@ -80,7 +80,7 @@ Incident citations count an incident once per registered source it cites, so an 
 
 ### Key Source Conflicts
 
-1. **Two graders disagreed** on 86 of 318 regraded incidents (27%); each disagreement has a written reason in [regrade.json](./regrade.json), and the ledger carries the final grade.
+1. **Two graders disagreed** on 93 of 334 regraded incidents (28%); each disagreement has a written reason in [regrade.json](./regrade.json), and the ledger carries the final grade.
 2. **One report, many operations.** A single vendor report often covers several actors. Each named actor the report describes on its own is one incident; the rest of the report is not counted.
 3. **Same actor, different vendors.** 11 pairs that look alike (same named actor within a month, or the same quote) are kept as separate incidents, each with the reason in [candidates.json](./candidates.json) under `curation.distinct`.
 
@@ -94,7 +94,7 @@ Incident citations count an incident once per registered source it cites, so an 
 | **Researcher** | AI agents under a written method, reviewed by a person before each update |
 | **Method** | Registry sweep, a decision on every candidate, quote check against fetched text, independent second grading |
 | **Confidence Level** | 60% on the count (a floor); 85% on the grades |
-| **Known Gaps** | Unpublished attacks; English-language reporting is read best; activity on platforms the large vendors cannot see; 81 incidents with no primary source |
+| **Known Gaps** | Unpublished attacks; English-language reporting is read best; activity on platforms the large vendors cannot see; 89 incidents with no primary source |
 
 ---
 
@@ -104,7 +104,7 @@ Incident citations count an incident once per registered source it cites, so an 
 |----------|--------|--------------------------|----------------|
 | **33 ledger rows** | [Vulnerability-And-Breach-Data/ai-incidents.json](../Vulnerability-And-Breach-Data/ai-incidents.json) | One row per actor or tool per primary document, defender demonstrations included | A different unit and a narrower sweep; it feeds vulnerabilitydata.io and is not replaced by this dataset |
 | **14 harnesses with attacker use** | [Offensive-AI-Harnesses](../Offensive-AI-Harnesses/SUMMARY.md) | Open-source agent harnesses named in attack reports | Counts tools, not incidents; one incident can name several harnesses and most incidents name none |
-| **318 incidents** | This dataset | Operations with a source, graded by strength of evidence of AI use | Counts published operations only, with attackers using AI as the test |
+| **334 incidents** | This dataset | Operations with a source, graded by strength of evidence of AI use | Counts published operations only, with attackers using AI as the test |
 
 ### Why Our Approach
 
@@ -120,7 +120,7 @@ Incident citations count an incident once per registered source it cites, so an 
 
 | Date | Change | Reason |
 |------|--------|--------|
-| 2026-12-20 | Refresh: 318 incidents | the site's data changed; this directory is re-exported from it. |
+| 2026-12-20 | Refresh: 334 incidents | the site's data changed; this directory is re-exported from it. |
 | 2026-12-18 | Refresh: 317 incidents | the site's data changed; this directory is re-exported from it. |
 | 2026-12-08 | Refresh: 302 incidents | the site's data changed; this directory is re-exported from it. |
 | 2026-11-17 | Dataset created: 286 incidents | first publication of the ledger and the working records behind it, so the site's data and its grading can be inspected and corrected. |

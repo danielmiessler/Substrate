@@ -10,7 +10,7 @@ This file tracks all datasets added to the Substrate Data directory.
 <!-- export:AI-Hacking-Incidents:2026-12-20 -->
 ## 2026-12-20 - AI Hacking Incidents
 
-**Dataset**: AI-Hacking-Incidents (refresh, 318 incidents, 240 swept sources)
+**Dataset**: AI-Hacking-Incidents (refresh, 334 incidents, 240 swept sources)
 **Status**: Active
 **Coverage**: publicly reported cyberattacks since January 2023 in which attackers used AI, or credible evidence says they probably did, graded Confirmed, Strong or Suspected by the strength of the evidence of AI use
 **Source**: hackingincidents.ai, built from published reports by model providers, governments, courts and security vendors, the press and incident databases

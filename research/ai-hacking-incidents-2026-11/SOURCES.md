@@ -1,6 +1,6 @@
 # Sources
 
-Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti, 63 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
+Every source in the registry as of 2026-12-20: 300 in 8 families (170 vendor-ti, 70 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
 
 ## vendor-ti
 
@@ -9,6 +9,7 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Acronis (swept, 2026-11-17) — https://www.acronis.com/en/tru/
 - AhnLab (swept, 2026-11-17) — https://asec.ahnlab.com/en/
 - Aikido (swept, 2026-11-17) — https://www.aikido.dev/blog
+- AIR Security (cited) — https://www.air.security/
 - Akamai (unreachable) — https://www.akamai.com/blog
 - Aqua Security (swept, 2026-11-17) — https://aquasec.com/
 - Arctic Wolf (swept, 2026-11-17) — https://arcticwolf.com/resources/blog/
@@ -59,9 +60,11 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Gambit Security (swept, 2026-11-17) — https://gambit.security/
 - Genians Security Center (swept, 2026-11-17) — https://www.genians.co.kr/
 - Gigamon (swept, 2026-11-17) — https://gigamon.com/
+- GitGuardian (cited) — https://blog.gitguardian.com/
 - GreyNoise (swept, 2026-11-17) — https://greynoise.io/
 - Group-IB (swept, 2026-11-17) — https://www.group-ib.com/blog/
 - Halcyon (swept, 2026-11-17) — https://halcyon.ai/
+- Hex (cited) — https://hex.pm/
 - HiddenLayer (swept, 2026-11-17) — https://hiddenlayer.com/research/
 - Hoxhunt (swept, 2026-11-17) — https://hoxhunt.com/
 - HP Wolf Security (swept, 2026-11-17) — https://hp.com/
@@ -95,6 +98,7 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Mimecast (swept, 2026-11-17) — https://mimecast.com/
 - Mitiga (swept, 2026-11-17) — https://mitiga.io/
 - Morphisec (swept, 2026-11-17) — https://morphisec.com/
+- MOXFIVE (cited) — https://www.moxfive.com/
 - NCC Group (swept, 2026-11-17) — https://www.nccgroup.com/research/
 - Netcraft (swept, 2026-11-17) — https://netcraft.com/
 - Netskope (swept, 2026-11-17) — https://www.netskope.com/blog
@@ -136,6 +140,7 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Retool (swept, 2026-11-17) — https://retool.com/
 - ReversingLabs (swept, 2026-11-17) — https://reversinglabs.com/
 - S2W (unreachable) — https://s2w.inc/
+- SafeDep (cited) — https://safedep.io/
 - Secureworks (swept, 2026-11-17) — https://www.secureworks.com/blog
 - Securonix (swept, 2026-11-17) — https://www.securonix.com/blog/
 - Sekoia (swept, 2026-11-17) — https://blog.sekoia.io/
@@ -155,6 +160,7 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Tenable (swept, 2026-11-17) — https://tenable.com/
 - ThreatFabric (swept, 2026-11-17) — https://threatfabric.com/
 - ThreatLocker (swept, 2026-11-17) — https://threatlocker.com/
+- Transluce (cited) — https://transluce.org/
 - Trellix (unreachable) — https://www.trellix.com/blogs/research/
 - Trend Micro (swept, 2026-11-17) — https://www.trendmicro.com/en_us/research.html
 - Truesec (swept, 2026-11-17) — https://www.truesec.com/hub/blog
@@ -184,6 +190,7 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Cybersecurity Dive (swept, 2026-11-17) — https://www.cybersecuritydive.com/
 - Dark Reading (unreachable) — https://www.darkreading.com/
 - Dexerto (swept, 2026-11-17) — https://www.dexerto.com/
+- emailexpert (cited) — https://emailexpert.com/
 - Engadget (swept, 2026-11-17) — https://www.engadget.com/
 - Euronews (unreachable) — https://www.euronews.com/
 - Financial Times (unreachable) — https://www.ft.com/
@@ -194,9 +201,12 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - Gulf News (swept, 2026-11-17) — https://gulfnews.com/
 - Hackread (swept, 2026-11-17) — https://hackread.com/
 - Hindustan Times (swept, 2026-11-17) — https://www.hindustantimes.com/india-news/deepfake-scammers-trick-indian-man-into-transferring-money-police-investigating-multi-million-rupee-scam-101689622291654.html
+- India Today (cited) — https://www.indiatoday.in/
 - Infosecurity Magazine (swept, 2026-11-17) — https://www.infosecurity-magazine.com/
 - Inside Cybersecurity (cited) — https://insidecybersec.com/
+- iThome (cited) — https://www.ithome.com.tw/
 - Jalopnik (swept, 2026-11-17) — https://www.jalopnik.com/
+- KAXE (cited) — https://www.kaxe.org/
 - Korea Herald (swept, 2026-11-17) — https://www.koreaherald.com/
 - Korea JoongAng Daily (swept, 2026-11-17) — https://www.koreajoongangdaily.com/
 - Krebs on Security (swept, 2026-11-17) — https://krebsonsecurity.com/
@@ -206,6 +216,7 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - NBC News (swept, 2026-11-17) — https://www.nbcnews.com/
 - Nikkei Asia (swept, 2026-11-17) — https://asia.nikkei.com/
 - NL Times (swept, 2026-11-17) — https://nltimes.nl/
+- Northern News Now (cited) — https://www.northernnewsnow.com/
 - NPR (swept, 2026-11-17) — https://www.npr.org/
 - PlayCISO (cited) — https://playciso.com/
 - Resilient Cyber (cited) — https://www.resilientcyber.io/p/from-industrialized-discovery-to-operations
@@ -230,6 +241,8 @@ Every source in the registry as of 2026-12-20: 287 in 8 families (164 vendor-ti,
 - The Register (swept, 2026-11-17) — https://www.theregister.com/
 - The Standard (Hong Kong) and Hong Kong Government press releases (swept, 2026-11-17) — https://www.thestandard.com.hk/
 - The Star (swept, 2026-11-17) — https://www.thestar.com.my/tech/tech-news/2023/05/22/deepfake-scam-in-china-fans-worries-over-ai-driven-fraud
+- The Straits Times (cited) — https://www.straitstimes.com/
+- The Week / PTI (cited) — https://www.theweek.in/
 - Victim post-mortems and primary vendor pages read as quote sources (swept, 2026-11-17) — https://blog.railway.com/
 - WIRED (swept, 2026-11-17) — https://www.wired.com/
 - Yahoo News (swept, 2026-11-17) — https://www.yahoo.com/

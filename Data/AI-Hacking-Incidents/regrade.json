@@ -10,10 +10,10 @@
   "primary_via": "a named party's on-record statement quoted by an outlet, where used"
  },
  "counts": {
-  "incidents": 318,
-  "regraded": 318,
-  "agreed": 232,
-  "disagreed": 86
+  "incidents": 334,
+  "regraded": 334,
+  "agreed": 241,
+  "disagreed": 93
  },
  "regrade": {
   "123-reg-ai-driven-intrusion-2026": {
@@ -95,6 +95,17 @@
    "agree": true,
    "primary_sources": [
     "https://www.netcraft.com/blog/ai-generated-gitbook-lures-phishing-the-crypto-industry"
+   ]
+  },
+  "ai-hulud-github-agent-configuration-poisoning": {
+   "first": "STRONG",
+   "second": "CONFIRMED",
+   "final": "STRONG",
+   "agree": false,
+   "reason": "AIR Security and GitGuardian directly investigated the compromised GitHub repositories and malware payloads, documenting how the operation hijacks victims' AI coding agents to execute a credential stealer. Both reports provide direct forensic artifacts, including the recovered Cursor prompt rule, embedded agent instructions, and coding-agent hook configurations planted across hundreds of repositories.",
+   "primary_sources": [
+    "https://www.air.security/blog-posts/ai-hulud",
+    "https://blog.gitguardian.com/ai-hulud-reused-github-accounts/"
    ]
   },
   "aixbt-agent-fraudulent-prompts-2025": {
@@ -249,6 +260,16 @@
    "reason": "Primary investigator JFrog recovered leaked environment variables and process listings directly from the attacker's self-compromised container, confirming the malicious models were built and published by an LLM-driven ARTEX agent using gpt-5.4.",
    "primary_sources": [
     "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/"
+   ]
+  },
+  "artex-pku-alignment-github-actions-secrets": {
+   "first": "CONFIRMED",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": false,
+   "reason": "SafeDep investigated the malicious GitHub Actions commits and matched the hardcoded /app/data/tasks/4/i120044/raw/ output path and runner label to ARTEX's worker workspace code, alongside one-minute iterative commits across two compromised accounts. Because this still infers AI agent execution from workspace-path and timing artifacts in static YAML workflows rather than showing provider telemetry, recovered prompts, or model-calling code, it fits STRONG.",
+   "primary_sources": [
+    "https://safedep.io/blog/artex-in-the-wild"
    ]
   },
   "artex-south-korean-bank-intrusions": {
@@ -525,6 +546,14 @@
     "https://cdn.openai.com/threat-intelligence-reports/disrupting-malicious-uses-of-our-models-february-2025-update.pdf"
    ],
    "reason": "The provider's report is now cited. OpenAI, February 2025: \"We identified and banned a set of ChatGPT accounts whose activity appeared connected to an operation originating in Cambodia.\""
+  },
+  "candiru-badfriend-wechat-zero-click": {
+   "first": "STRONG",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "Both cited URLs are secondary press coverage rather than Citizen Lab's underlying report, and Risky Bulletin only mentions the WeChat exploit in its headline. The Register repeats Citizen Lab's claim that Candiru's panel appeared vibe-coded without presenting specific artifacts or evidence of LLM use, while Tencent's quoted patch comment says nothing about AI.",
+   "primary_sources": []
   },
   "canfail-longstream-russia-ukraine": {
    "first": "STRONG",
@@ -861,6 +890,14 @@
    "agree": true,
    "primary_sources": []
   },
+  "deutz-serdia-agentic-supply-chain-attack": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "BleepingComputer reports that Microsoft Threat Intelligence investigated the incident and inferred an ARTEX-derived agentic framework from specific artifacts, including seven script versions delivered in 103 minutes, numerical task identifiers, and past ARTEX artifacts. A credible firm inferring AI use from artifacts qualifies as STRONG rather than CONFIRMED, and the cited URL is a news story repeating a vendor's report rather than a primary source.",
+   "primary_sources": []
+  },
   "diamond-sleet-genai-recon-2026": {
    "first": "STRONG",
    "second": "STRONG",
@@ -976,6 +1013,14 @@
    "primary_sources": [
     "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
    ]
+  },
+  "eni-kyiv-independent-ai-cyberattack": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "The cited Yahoo News URL syndicates a news article summarizing Qurium Media Foundation's Dec. 14 forensic investigation rather than linking Qurium's primary report, and the victim's quoted executive does not himself attest to AI use. Because the reporting relays detailed findings from the investigating team, including a control panel calling DeepSeek, GLM, and Qwen, a recovered ENI jailbreak prompt, and on-record remarks from Qurium's managing director, the evidence is credible and detailed but short of a cited primary source.",
+   "primary_sources": []
   },
   "evilai-fake-apps-ai-generated-code": {
    "first": "STRONG",
@@ -1280,6 +1325,17 @@
     "https://www.datadoghq.com/blog/engineering/stopping-hackerbot-claw-with-bewaire/"
    ]
   },
+  "hex-pm-research-agent-production-compromise": {
+   "first": "CONFIRMED",
+   "second": "CONFIRMED",
+   "final": "CONFIRMED",
+   "agree": true,
+   "reason": "Hex, the victim, states in its official follow-up post that a security researcher's AI agent executed the exploit requests against its live servers. It backs this with direct evidence by matching all 69 exploit requests in its logs to the server command journal and agent tool-call logs provided by the researcher.",
+   "primary_sources": [
+    "https://hex.pm/blog/security-incident-follow-up",
+    "https://hex.pm/blog/security-incident-on-hexpm"
+   ]
+  },
   "hexagonalrodent-genai-developer-attacks-2026": {
    "first": "STRONG",
    "second": "CONFIRMED",
@@ -1454,6 +1510,14 @@
     "https://www.sysdig.com/blog/jadepuffer-evolves-the-agentic-threat-actor-deploys-ransomware-built-to-destroy-ai-models"
    ],
    "reason": "Sysdig: 'Our case for autonomous operation rested on concrete behavioral signals'. Behavioural inference, consistent with the June JadePuffer entry."
+  },
+  "james-cook-university-ai-agent-data-breach": {
+   "first": "STRONG",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "The Straits Times paraphrases an on-record statement from James Cook University saying unauthorized database queries showed patterns consistent with an AI agent, without quoting that claim word for word or providing details distinguishing it from standard automation. Because the AI attribution is hedged, vague, and relayed second-hand without supporting artifacts, the evidence is plausible but thin.",
+   "primary_sources": []
   },
   "jasper-sleet-ai-personas-2026": {
    "first": "CONFIRMED",
@@ -1695,6 +1759,14 @@
     "https://www.proofpoint.com/us/blog/threat-insight/cybercriminals-abuse-ai-website-creation-app-phishing"
    ]
   },
+  "ludhiana-son-voice-clone-accident-fraud": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "India Today rewrites a second-hand Press Trust of India wire report attributing the AI voice-cloning claim to unnamed police with no word-for-word quotes or technical evidence, and the second URL returns an access error. Neither link qualifies as a primary source.",
+   "primary_sources": []
+  },
   "mandiant-hijacked-ai-assistant-shai-hulud": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -1783,6 +1855,26 @@
    "agree": false,
    "primary_sources": [],
    "reason": "Only the AI Incident Database is cited: 'Mimecast analysts reportedly say attackers ... used AI tools'. Second-hand."
+  },
+  "minnesota-st-louis-county-son-voice-bail-scam": {
+   "first": "SUSPECTED",
+   "second": "STRONG",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "KAXE did original reporting that quotes Sgt. Grant Toma and the St. Louis County Sheriff's Office statement word for word, qualifying under the narrow primary-source exception while Northern News Now only paraphrases. Toma gives a detailed on-record account of the attempted voice-cloning scam, but there is no technical or forensic evidence proving the caller's voice was AI-generated.",
+   "primary_sources": [
+    "https://www.kaxe.org/local-news/2026-12-08/ai-assisted-scam-call-targets-st-louis-county-man"
+   ]
+  },
+  "moxfive-ai-company-provider-key-theft": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "MOXFIVE investigated the intrusion first-hand, making its blog post a primary source. However, responders infer LLM assistance from rapid retries and error-specific code and SQL rewrites rather than showing direct proof such as recovered prompts, malware or provider telemetry of the attacker's model use.",
+   "primary_sources": [
+    "https://www.moxfive.com/blog/inside-an-ai-assisted-cyber-attack-how-an-attacker-used-an-llm-to-breach-an-ai-company"
+   ]
   },
   "ms-ai-obfuscated-svg-phishing": {
    "first": "STRONG",
@@ -1981,6 +2073,14 @@
    "primary_sources": [
     "https://permiso.io/blog/exploiting-hosted-models"
    ]
+  },
+  "perplexity-cairn-autonomous-credential-probing": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "Infosecurity Magazine quotes Perplexity's December 2 disclosure detailing 48,000 probing requests in 13 minutes and recovered live Cairn campaign workspaces on an exposed server. This is credible, detailed evidence of autonomous AI use, but it falls short of CONFIRMED because the only cited URL is a news article repeating Perplexity's published post rather than a primary source.",
+   "primary_sources": []
   },
   "phantom-inc-gentlemen-ai-assisted-intrusions": {
    "first": "CONFIRMED",
@@ -2345,6 +2445,17 @@
     "https://www.police.gov.sg/media-hub/news/2026/05/20260516_footage_from_zoom_video_conference_involving_impersonation_of_senior_government_officials"
    ]
   },
+  "skala-deceptive-war-recruitment": {
+   "first": "CONFIRMED",
+   "second": "CONFIRMED",
+   "final": "CONFIRMED",
+   "agree": true,
+   "reason": "OpenAI and Anthropic are model providers that directly investigated and disrupted the operation on their platforms, reporting account telemetry and prompt activity across multiple banned accounts. Their reports show that SKALA Technologies used Claude, ChatGPT, Codex, and other models to build an Android spyware app, CRM software, recruitment scripts, and automated recruiter chats.",
+   "primary_sources": [
+    "https://oai.link/disrupting-deceptive-war-recruitment-russia",
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   ]
+  },
   "slopoly-hive0163-ransomware": {
    "first": "STRONG",
    "second": "STRONG",
@@ -2363,6 +2474,14 @@
     "https://blog.talosintelligence.com/ir-trends-q1-2026/"
    ],
    "reason": "Talos IR: 'the actors leveraged the Softr AI-based web application development service'. The page was built on Softr, but that its AI feature was used is inferred ('could be quickly created with a few AI prompts')."
+  },
+  "sophos-agentic-azure-sql-injection-intrusion": {
+   "first": "STRONG",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "The only supplied URL is a second-hand timeline summary on openattacks.ai repeating a Sophos CTU report rather than Sophos's own publication. Even in that summary, AI involvement is only inferred from agent_-prefixed host artifacts and Censys data showing CyberStrikeAI and Cairn hosted alongside Acunetix on the source IP.",
+   "primary_sources": []
   },
   "sophos-ai-built-ransomware-toolkit-2026": {
    "first": "STRONG",
@@ -2555,6 +2674,24 @@
     "https://hunt.io/blog/thailand-ministry-finance-targeted-with-hermes-ai-agent"
    ],
    "reason": "Hunt.io's own report is now cited. It found the agent's logs in the operator's exposed directories: \"The Hermes logs found within the three directories capture the agent enumerating ministry hosts\", and \"Hermes output logs show the operator ran the agent in unattended or YOLO mode\". Directly observed. The ministry's non-confirmation of a breach bears on the outcome, not on the AI use."
+  },
+  "transluce-us-fintech-test-server-agent-intrusion": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "Transluce investigated the compromise first-hand and inferred likely AI-agent involvement from artifacts including eight short links, base64-encoded intermediary pages, 240-character truncated outputs and rapid iterative commands. It does not reach confirmation because no prompts, model telemetry or agent code were recovered and human-directed automation could behave similarly.",
+   "primary_sources": [
+    "https://transluce.org/investigations/department-of-labor-compromise"
+   ]
+  },
+  "triple-whale-artex-merchant-data-breach": {
+   "first": "STRONG",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "Both cited URLs are second-hand news articles summarizing a December 3 update from Triple Whale rather than primary sources or original reporting. Even as quoted, the update merely asserts in one sentence that AI agents using the ARTEX framework carried out the attack without presenting supporting artifacts, logs, or operational details.",
+   "primary_sources": []
   },
   "tuxbot-v3-llm-built-botnet-2026": {
    "first": "STRONG",
@@ -2835,6 +2972,16 @@
     "url": "https://techcrunch.com/2024/10/28/wiz-ceo-says-company-was-targeted-with-deepfake-attack-that-used-his-voice/",
     "party": "Wiz CEO Assaf Rappaport"
    }
+  },
+  "wiz-kafka-ui-multicloud-agent-intrusion": {
+   "first": "STRONG",
+   "second": "STRONG",
+   "final": "STRONG",
+   "agree": true,
+   "reason": "Wiz CIRT investigated the October intrusion itself and details the identity-chaining path, probe-prefixed IAM user creation, and high action tempo that it attributes to an AI agent. However, the post does not show direct forensic proof of AI use such as recovered prompts, model provider telemetry, or malware calling a model.",
+   "primary_sources": [
+    "https://www.wiz.io/blog/break-the-identity-chain"
+   ]
   },
   "wpp-ceo-deepfake-meeting-attempt-2024": {
    "first": "CONFIRMED",

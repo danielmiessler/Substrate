@@ -293,7 +293,7 @@
    "url": "https://openattacks.ai/",
    "kind": "incident-database",
    "role": "cited",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "Resemble AI Global Deepfake and Agentic AI Incident Database",
@@ -341,7 +341,7 @@
    "kind": "model-provider",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 20
+   "incidents_citing": 21
   },
   {
    "publisher": "DeepSeek",
@@ -406,7 +406,7 @@
    "kind": "model-provider",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 18
+   "incidents_citing": 19
   },
   {
    "publisher": "xAI",
@@ -447,7 +447,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 6
+   "incidents_citing": 7
   },
   {
    "publisher": "Bloomberg",
@@ -519,6 +519,13 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "emailexpert",
+   "url": "https://emailexpert.com/",
+   "kind": "press",
+   "role": "cited",
    "incidents_citing": 1
   },
   {
@@ -604,12 +611,19 @@
    "incidents_citing": 1
   },
   {
+   "publisher": "India Today",
+   "url": "https://www.indiatoday.in/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "Infosecurity Magazine",
    "url": "https://www.infosecurity-magazine.com/",
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "Inside Cybersecurity",
@@ -619,11 +633,25 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "iThome",
+   "url": "https://www.ithome.com.tw/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "Jalopnik",
    "url": "https://www.jalopnik.com/",
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "KAXE",
+   "url": "https://www.kaxe.org/",
+   "kind": "press",
+   "role": "cited",
    "incidents_citing": 1
   },
   {
@@ -698,6 +726,13 @@
    "incidents_citing": 1
   },
   {
+   "publisher": "Northern News Now",
+   "url": "https://www.northernnewsnow.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "NPR",
    "url": "https://www.npr.org/",
    "kind": "press",
@@ -749,7 +784,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "SC Media",
@@ -869,7 +904,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 7
+   "incidents_citing": 8
   },
   {
    "publisher": "The Standard (Hong Kong) and Hong Kong Government press releases",
@@ -885,6 +920,20 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "The Straits Times",
+   "url": "https://www.straitstimes.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "The Week / PTI",
+   "url": "https://www.theweek.in/",
+   "kind": "press",
+   "role": "cited",
    "incidents_citing": 1
   },
   {
@@ -909,7 +958,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "Yomiuri Shimbun",
@@ -1023,6 +1072,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "AIR Security",
+   "url": "https://www.air.security/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "Akamai",
@@ -1423,6 +1479,13 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "GitGuardian",
+   "url": "https://blog.gitguardian.com/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "GreyNoise",
    "url": "https://greynoise.io/",
    "kind": "vendor-ti",
@@ -1445,6 +1508,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "Hex",
+   "url": "https://hex.pm/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "HiddenLayer",
@@ -1710,6 +1780,13 @@
    "role": "swept",
    "swept": "2026-11-17",
    "incidents_citing": 0
+  },
+  {
+   "publisher": "MOXFIVE",
+   "url": "https://www.moxfive.com/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
   },
   {
    "publisher": "NCC Group",
@@ -2046,6 +2123,13 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "SafeDep",
+   "url": "https://safedep.io/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "Secureworks",
    "url": "https://www.secureworks.com/blog",
    "kind": "vendor-ti",
@@ -2198,6 +2282,13 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "Transluce",
+   "url": "https://transluce.org/",
+   "kind": "vendor-ti",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "Trellix",
    "url": "https://www.trellix.com/blogs/research/",
    "kind": "vendor-ti",
@@ -2276,7 +2367,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 3
+   "incidents_citing": 4
   },
   {
    "publisher": "Zenity",
