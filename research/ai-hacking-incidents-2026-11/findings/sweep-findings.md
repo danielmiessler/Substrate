@@ -4,23 +4,23 @@ What the sweep found, as of 2026-12-20. Every count is a count of published repo
 
 ## The ledger
 
-- 334 incidents: 155 Confirmed (46%), 128 Strong (38%), 51 Suspected (15%).
-- 245 cite at least one primary source; 266 carry a written reason for resting on one publisher; 33 rest on incident-database records alone.
-- 88 name an agent harness or framework; 128 name a model, 206 do not.
+- 340 incidents: 155 Confirmed (46%), 128 Strong (38%), 57 Suspected (17%).
+- 246 cite at least one primary source; 270 carry a written reason for resting on one publisher; 34 rest on incident-database records alone.
+- 88 name an agent harness or framework; 128 name a model, 212 do not.
 
 | Year of incident | Incidents |
 |---|---|
 | 2023 | 5 |
 | 2024 | 27 |
 | 2025 | 80 |
-| 2026 | 222 |
+| 2026 | 228 |
 
 Years are dated by when the activity or disclosure happened, and reporting lags: recent months are thin because reports have not been written yet, and 2023 is thin because less was published and found.
 
 | Actor type as the source describes it | Incidents |
 |---|---|
-| criminal | 153 |
-| unknown | 106 |
+| criminal | 154 |
+| unknown | 111 |
 | nation-state | 73 |
 | hacktivist | 2 |
 
@@ -28,16 +28,16 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 |---|---|
 | agentic-intrusion | 104 |
 | malware-dev | 91 |
-| social-engineering | 86 |
-| ops-automation | 71 |
+| social-engineering | 87 |
+| ops-automation | 75 |
 | fraud | 67 |
 | recon | 65 |
 | deepfake | 62 |
-| phishing-content | 51 |
-| exploit-dev | 42 |
+| phishing-content | 52 |
+| exploit-dev | 43 |
 | evasion | 32 |
 | data-analysis | 25 |
-| vuln-research | 22 |
+| vuln-research | 23 |
 | llmjacking | 18 |
 | supply-chain | 18 |
 | agent-hijack | 14 |
@@ -58,11 +58,11 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 | Moonshot AI | 2 |
 | Open-source project | 2 |
 
-128 incidents name a model and 206 do not. Vendor counts follow what a source chose to name, and a vendor appears most where it reports on its own platform.
+128 incidents name a model and 212 do not. Vendor counts follow what a source chose to name, and a vendor appears most where it reports on its own platform.
 
 | Harness kind | Incidents |
 |---|---|
-| none | 246 |
+| none | 252 |
 | open-source | 48 |
 | custom | 22 |
 | commercial-agent | 18 |
@@ -82,15 +82,15 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 
 | Sector hit (an incident can hit several) | Incidents |
 |---|---|
-| enterprise-broad | 72 |
-| technology | 62 |
-| government | 59 |
+| enterprise-broad | 73 |
+| technology | 65 |
+| government | 60 |
 | individuals | 58 |
+| finance | 32 |
 | crypto | 31 |
-| finance | 31 |
 | unknown | 30 |
 | ai-platforms | 22 |
-| software-supply-chain | 21 |
+| software-supply-chain | 22 |
 | defense | 19 |
 
 | Country attributed by a source | Incidents |
@@ -106,7 +106,7 @@ Years are dated by when the activity or disclosure happened, and reporting lags:
 | Algeria | 1 |
 | Brazil | 1 |
 
-Countries are shown for the 106 incidents where a source attributes one; the other 228 name none, or give language or infrastructure clues only. This is the source's attribution, repeated, not ours.
+Countries are shown for the 106 incidents where a source attributes one; the other 234 name none, or give language or infrastructure clues only. This is the source's attribution, repeated, not ours.
 
 ## Who publishes the evidence
 
@@ -114,18 +114,18 @@ Countries are shown for the 106 incidents where a source attributes one; the oth
 |---|---|
 | Google Threat Intelligence Group | 41 |
 | AI Threat Watch | 34 |
+| AI Incident Database | 24 |
 | Microsoft | 24 |
-| AI Incident Database | 23 |
 | Anthropic | 21 |
 | OpenAI | 19 |
 | Palo Alto Networks Unit 42 | 10 |
+| BleepingComputer | 8 |
 | CrowdStrike | 8 |
 | Sysdig | 8 |
 | The Register | 8 |
 | Trend Micro | 8 |
-| BleepingComputer | 7 |
 
-80 of 334 incidents (24%) cite at least one of Google, Mandiant, Anthropic or OpenAI, and those publishers supply 84 of 477 citations (18%). This is the visibility bias in numbers: the list shows what a handful of large vendors and model providers can and choose to report on their own platforms.
+80 of 340 incidents (24%) cite at least one of Google, Mandiant, Anthropic or OpenAI, and those publishers supply 84 of 485 citations (17%). This is the visibility bias in numbers: the list shows what a handful of large vendors and model providers can and choose to report on their own platforms.
 
 ## The sweep
 
@@ -177,12 +177,18 @@ Countries are shown for the 106 incidents where a source attributes one; the oth
 | daily | 2026-12-20 | 1 | 1 | 1 | 0 | 0 |
 | daily | 2026-12-20 | 2 | 1 | 1 | 0 | 0 |
 | daily | 2026-12-20 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-20 | 2 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-20 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-20 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-20 | 2 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-20 | 1 | 1 | 1 | 0 | 0 |
+| daily | 2026-12-20 | 1 | 1 | 1 | 0 | 0 |
 | databases-press | 2026-11-17 | 82 | 150 | 81 | 42 | 27 |
 | heldout-gap | 2026-11-17 | 11 | 12 | 11 | 0 | 1 |
 | provider-gov | 2026-11-17 | 37 | 68 | 46 | 6 | 16 |
 | vendor-ti | 2026-11-17 | 165 | 141 | 34 | 69 | 38 |
 
-420 candidates reviewed in all: 220 admitted, 117 merged into an incident already on file, 83 excluded with a reason. The registry holds 300 sources: 170 vendor-ti, 70 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record.
+426 candidates reviewed in all: 226 admitted, 117 merged into an incident already on file, 83 excluded with a reason. The registry holds 303 sources: 170 vendor-ti, 73 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record.
 
 ## Held-out result
 
@@ -205,7 +211,7 @@ The independent list held 70 incidents. The sweep alone found 58 (83%). The 12 i
 
 ## Second grading
 
-334 of 334 incidents have a second grade; the graders agreed on 241 (72%).
+340 of 340 incidents have a second grade; the graders agreed on 245 (72%).
 
 ## What left the ledger or changed grade
 

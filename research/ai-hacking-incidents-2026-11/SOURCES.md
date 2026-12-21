@@ -1,6 +1,6 @@
 # Sources
 
-Every source in the registry as of 2026-12-20: 300 in 8 families (170 vendor-ti, 70 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
+Every source in the registry as of 2026-12-20: 303 in 8 families (170 vendor-ti, 73 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
 
 ## vendor-ti
 
@@ -180,9 +180,12 @@ Every source in the registry as of 2026-12-20: 300 in 8 families (170 vendor-ti,
 - 404 Media (swept, 2026-11-17) — https://www.404media.co/
 - ANSA (Italy) (swept, 2026-11-17) — https://www.ansa.it/
 - Ars Technica (swept, 2026-11-17) — https://arstechnica.com/security/
+- Associated Press via NY1 (cited) — https://ny1.com/
 - BleepingComputer (swept, 2026-11-17) — https://www.bleepingcomputer.com/
 - Bloomberg (unreachable) — https://www.bloomberg.com/
 - CBS News (swept, 2026-11-17) — https://www.cbsnews.com/
+- Central News Agency (cited) — https://www.cna.com.tw/
+- Chunghwa Telecom (cited) — https://www.cht.com.tw/
 - CIO Monitor (cited) — https://ciomonitor.com/
 - CISO Voice (cited) — https://cisovoice.com/
 - CNN (swept, 2026-11-17) — https://edition.cnn.com/
@@ -251,7 +254,7 @@ Every source in the registry as of 2026-12-20: 300 in 8 families (170 vendor-ti,
 ## incident-database
 
 - AI Adoption: AI-Powered Cyber Attacks record (swept, 2026-11-17) — https://aiadoption.org/record/ai-powered-cyber-attacks/
-- AI Incident Database (Responsible AI Collaborative) (swept, 2026-11-17) — https://incidentdatabase.ai/
+- AI Incident Database (swept, 2026-11-17) — https://incidentdatabase.ai/
 - AI Risk Wire: AI cyberattacks register (swept, 2026-11-17) — https://airiskwire.com/incidents/ai-cyberattacks
 - AI Threat Watch case files (aithreat.io) (swept, 2026-11-17) — https://aithreat.io/cases/
 - AI Threat Watch wire (ai-threat.watch) attackers-using-AI feed (swept, 2026-11-17) — https://ai-threat.watch/ai-enabled/

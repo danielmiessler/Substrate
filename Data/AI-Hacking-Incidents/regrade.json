@@ -10,10 +10,10 @@
   "primary_via": "a named party's on-record statement quoted by an outlet, where used"
  },
  "counts": {
-  "incidents": 334,
-  "regraded": 334,
-  "agreed": 241,
-  "disagreed": 93
+  "incidents": 340,
+  "regraded": 340,
+  "agreed": 245,
+  "disagreed": 95
  },
  "regrade": {
   "123-reg-ai-driven-intrusion-2026": {
@@ -648,6 +648,16 @@
     "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf"
    ]
   },
+  "chunghwa-telecom-ai-automated-attack": {
+   "first": "STRONG",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "Chunghwa Telecom's official breach notice is a primary source stating that external attackers used 'AI automated tools' against a non-critical system. However, neither the company notice nor the CNA report provides any forensic artifacts, technical details, or evidence explaining how AI was used or identified.",
+   "primary_sources": [
+    "https://www.cht.com.tw/home/enterprise/news/latest-news/2026/1130-1730"
+   ]
+  },
   "claude-chinese-speaking-government-intrusions": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -933,6 +943,14 @@
     "https://assets.theregister.com/2026/12/17/20269/"
    ]
   },
+  "doordash-ai-assisted-data-breach-2026": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The cited Infosecurity Magazine article is secondary reporting on a written DoorDash update rather than a primary source. Moreover, DoorDash is only reported as finding signs of 'automated tools' while making general remarks about how AI is changing attacks and defenses, without detailing or substantiating attacker AI use.",
+   "primary_sources": []
+  },
   "dprk-facestealer-deepfake-crypto-theft-2026": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -1147,6 +1165,14 @@
    "primary_sources": [],
    "reason": "Only an aggregator is cited, relaying BlockBeats relaying GitBook ('described by the company as using AI agents'). 'Exactly how the AI agents were used were not disclosed.' Second-hand; GitBook's own disclosure is not cited."
   },
+  "github-issues-personalized-fake-fixes-malware-2026": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "BleepingComputer relays an unnamed researcher's unconfirmed suggestion that malicious GitHub comments may be AI-generated because they arrived quickly and personalized details across languages. Because the attribution is speculative and comes from an anonymous source without direct artifacts of model use, the evidence is thin.",
+   "primary_sources": []
+  },
   "global-group-ai-ransom-negotiator-2025": {
    "first": "CONFIRMED",
    "second": "CONFIRMED",
@@ -1165,6 +1191,14 @@
     "https://unit42.paloaltonetworks.com/ai-use-in-malware/"
    ],
    "reason": "Unit 42 code analysis: the dropper sends host data 'to OpenAI's GPT-4 model using an HTTP API' and runs Sliver only on the model's verdict. Malware calling an LLM, the /method/ CONFIRMED evidence. Scope note under ruling 3: 'No campaign or victims identified'."
+  },
+  "greece-digital-government-ai-assisted-attack-2026": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "Neither news article is a primary source; The Record does not mention AI in the incident, and the syndicated AP story labels the attack 'AI-assisted' without attribution or supporting evidence. Quoted Greek officials declined to share operational details and spoke only in general terms about recent AI advances.",
+   "primary_sources": []
   },
   "greek-ai-cloned-relatives-voice-fraud-2026": {
    "first": "STRONG",
@@ -1467,6 +1501,14 @@
    "primary_sources": [
     "https://www.crowdstrike.com/en-us/blog/crowdstrike-uncovers-new-agentic-ai-campaigns/"
    ]
+  },
+  "infomaniak-ai-assisted-database-backup-theft-2026": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The cited page is a third-party incident database summarizing secondary news articles that report Infomaniak blamed AI tools for finding and exploiting a flaw. The account is second-hand and vague, offering no artifacts, tool names, or explanation of how AI involvement was established.",
+   "primary_sources": []
   },
   "iot-camera-credential-scraping-2025": {
    "first": "CONFIRMED",
@@ -2219,6 +2261,14 @@
    "primary_sources": [
     "https://cloud.google.com/blog/topics/threat-intelligence/from-prompting-to-autonomy-the-evolution-of-adversarial-ai"
    ]
+  },
+  "react2keys-react2steal-credential-theft-2026": {
+   "first": "STRONG",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "The only source is a Risky Bulletin newsletter summarizing reports from CloudSEK and OpenSourceMalware, making it second-hand reporting rather than a primary source. While it notes that CloudSEK claimed to identify six AI tools used to automate the campaign, the text provides none of the underlying artifacts, tool names, or evidence supporting that conclusion.",
+   "primary_sources": []
   },
   "recon-agentic-credential-harvest-2026": {
    "first": "STRONG",

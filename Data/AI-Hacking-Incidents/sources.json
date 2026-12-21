@@ -178,12 +178,12 @@
    "incidents_citing": 4
   },
   {
-   "publisher": "AI Incident Database (Responsible AI Collaborative)",
+   "publisher": "AI Incident Database",
    "url": "https://incidentdatabase.ai/",
    "kind": "incident-database",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 23
+   "incidents_citing": 24
   },
   {
    "publisher": "AI Risk Wire: AI cyberattacks register",
@@ -442,12 +442,19 @@
    "incidents_citing": 0
   },
   {
+   "publisher": "Associated Press via NY1",
+   "url": "https://ny1.com/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/",
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 7
+   "incidents_citing": 8
   },
   {
    "publisher": "Bloomberg",
@@ -464,6 +471,20 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "Central News Agency",
+   "url": "https://www.cna.com.tw/",
+   "kind": "press",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "Chunghwa Telecom",
+   "url": "https://www.cht.com.tw/",
+   "kind": "press",
+   "role": "cited",
    "incidents_citing": 1
   },
   {
@@ -623,7 +644,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 3
+   "incidents_citing": 4
   },
   {
    "publisher": "Inside Cybersecurity",
@@ -784,7 +805,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 3
+   "incidents_citing": 4
   },
   {
    "publisher": "SC Media",
@@ -896,7 +917,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 4
+   "incidents_citing": 5
   },
   {
    "publisher": "The Register",

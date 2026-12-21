@@ -2,7 +2,7 @@
 
 **Question:** which cyberattacks have been publicly reported as using AI by the attacker, and how strong is the evidence for each report?
 
-**Answer (2026-12-20):** 334 incidents are on file: 155 Confirmed, 128 Strong and 51 Suspected, from 240 swept sources (300 in the registry: 240 swept, 26 unreachable, 34 cited only) and 420 reviewed candidates. This is a count of published reports, not of attacks, and it is a floor. The sweep found 58 of 70 incidents on an independent held-out list (83%); the other 12 were found separately, so the sweep alone would have missed about 17% of what that list named. Attribution belongs to the sources. What large vendors and model providers can see on their own platforms is over-represented.
+**Answer (2026-12-20):** 340 incidents are on file: 155 Confirmed, 128 Strong and 57 Suspected, from 240 swept sources (303 in the registry: 240 swept, 26 unreachable, 37 cited only) and 426 reviewed candidates. This is a count of published reports, not of attacks, and it is a floor. The sweep found 58 of 70 incidents on an independent held-out list (83%); the other 12 were found separately, so the sweep alone would have missed about 17% of what that list named. Attribution belongs to the sources. What large vendors and model providers can see on their own platforms is over-represented.
 
 Published as [hackingincidents.ai](https://hackingincidents.ai). Dataset: [Data/AI-Hacking-Incidents](../../Data/AI-Hacking-Incidents/README.md).
 

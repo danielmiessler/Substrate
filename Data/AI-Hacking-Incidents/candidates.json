@@ -1,8 +1,8 @@
 {
  "updated": "2026-12-20",
  "counts": {
-  "reviewed": 420,
-  "admitted": 220,
+  "reviewed": 426,
+  "admitted": 226,
   "merged": 117,
   "excluded": 83,
   "without_decision": 0
@@ -3947,6 +3947,476 @@
      "disposition": {
       "kind": "admitted",
       "id": "wiz-kafka-ui-multicloud-agent-intrusion"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1412Z-chunghwa-telecom-ai-automated-attack.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "Chunghwa Telecom",
+     "url": "https://www.cht.com.tw/home/enterprise/news/latest-news/2026/1130-1730",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Central News Agency",
+     "url": "https://www.cna.com.tw/news/afe/202611300250.aspx",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:chunghwa-telecom-ai-automated-attack",
+     "title": "Chunghwa Telecom reports AI-automated attack potentially exposing 46,000 prize-draw records",
+     "source_title": "中華電信針對部分個資遭受未授權存取事件說明",
+     "date": "2026-11-30",
+     "publisher": "Chunghwa Telecom",
+     "source_url": "https://www.cht.com.tw/home/enterprise/news/latest-news/2026/1130-1730",
+     "actor": "Unknown external hackers",
+     "targets": "Chunghwa Telecom system holding historical prize-draw and giveaway records",
+     "ai_use": "Chunghwa Telecom detected external attackers using AI automation tools against a system outside its critical telecommunications infrastructure. An independent forensic investigation identified possible unauthorized access to historical promotional records. The company notified regulators and potentially affected customers.",
+     "quote": "中華電信主動監測發現，非屬電信關鍵基礎設施之系統遭外部駭客利用AI 自動化工具攻擊。",
+     "decision": {
+      "admit": {
+       "c": "daily:chunghwa-telecom-ai-automated-attack",
+       "id": "chunghwa-telecom-ai-automated-attack",
+       "t": "Chunghwa Telecom reports AI-automated attack potentially exposing 46,000 prize-draw records",
+       "d": "2026-11",
+       "dis": "2026-11-30",
+       "act": "Unknown external hackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Chunghwa Telecom system holding historical prize-draw and giveaway records",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Third-party forensic investigators identified suspected unauthorized access to approximately 46,000 records potentially containing names, national identification numbers and telephone numbers. Core telecommunications services were unaffected, and no misuse of the data was established.",
+       "g": "SUSPECTED",
+       "gr": "Chunghwa Telecom's official breach notice is a primary source stating that external attackers used 'AI automated tools' against a non-critical system. However, neither the company notice nor the CNA report provides any forensic artifacts, technical details, or evidence explaining how AI was used or identified.",
+       "s": "Chunghwa Telecom detected external attackers using AI automation tools against a system outside its critical telecommunications infrastructure. An independent forensic investigation identified possible unauthorized access to historical promotional records. The company notified regulators and potentially affected customers.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "telecom"
+       ],
+       "q": "中華電信主動監測發現，非屬電信關鍵基礎設施之系統遭外部駭客利用AI 自動化工具攻擊。",
+       "extra": [
+        {
+         "title": "中華電信遇駭客AI攻擊　4.6萬筆抽獎個資疑遭存取",
+         "publisher": "Central News Agency",
+         "url": "https://www.cna.com.tw/news/afe/202611300250.aspx",
+         "date": "2026-11-30"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "Chunghwa Telecom's official breach notice is a primary source stating that external attackers used 'AI automated tools' against a non-critical system. However, neither the company notice nor the CNA report provides any forensic artifacts, technical details, or evidence explaining how AI was used or identified.",
+      "primary_sources": [
+       "https://www.cht.com.tw/home/enterprise/news/latest-news/2026/1130-1730"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "chunghwa-telecom-ai-automated-attack"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1412Z-doordash-ai-assisted-data-breach-2026.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:doordash-ai-assisted-data-breach-2026",
+     "title": "DoorDash reports suspected AI-assisted intrusion exposing customer contact information",
+     "source_title": "DoorDash Hit by AI Attack, Customer Data Breached",
+     "date": "2026-12-04",
+     "publisher": "Infosecurity Magazine",
+     "source_url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+     "actor": "Unidentified attackers",
+     "targets": "DoorDash systems containing customer and delivery worker information",
+     "ai_use": "DoorDash disclosed a November intrusion that exposed names, email addresses, telephone numbers and delivery information. The company reported signs of automated access and discussed AI in its response. The attackers' identity, motive and specific tools remain unknown.",
+     "quote": "DoorDash said it found signs that attackers used automated tools to gain access to its systems.",
+     "decision": {
+      "admit": {
+       "c": "daily:doordash-ai-assisted-data-breach-2026",
+       "id": "doordash-ai-assisted-data-breach-2026",
+       "t": "DoorDash reports suspected AI-assisted intrusion exposing customer contact information",
+       "d": "2026-11",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "DoorDash systems containing customer and delivery worker information",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Attackers accessed customer contact information and delivery locations. Limited delivery and referral bonus information for some Dashers may also have been accessed. DoorDash contained the incident and patched affected systems.",
+       "g": "SUSPECTED",
+       "gr": "Infosecurity Magazine describes the intrusion as AI-enabled and reports that DoorDash identified signs of automated initial access. The supplied reporting provides no technical evidence establishing that the automation involved AI.",
+       "s": "DoorDash disclosed a November intrusion that exposed names, email addresses, telephone numbers and delivery information. The company reported signs of automated access and discussed AI in its response. The attackers' identity, motive and specific tools remain unknown.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "technology",
+        "retail"
+       ],
+       "q": "DoorDash said it found signs that attackers used automated tools to gain access to its systems."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The cited Infosecurity Magazine article is secondary reporting on a written DoorDash update rather than a primary source. Moreover, DoorDash is only reported as finding signs of 'automated tools' while making general remarks about how AI is changing attacks and defenses, without detailing or substantiating attacker AI use.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "doordash-ai-assisted-data-breach-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1412Z-github-issues-personalized-fake-fixes-malware-2026.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:github-issues-personalized-fake-fixes-malware-2026",
+     "title": "Suspected AI-generated GitHub issue replies lure developers into installing malware",
+     "source_title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "date": "2026-12-19",
+     "publisher": "BleepingComputer",
+     "source_url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "actor": "Unidentified malicious GitHub account operators",
+     "targets": "Developers reporting bugs across 45 GitHub repositories, including Codex, Claude Code, Bambu Studio and v2rayN",
+     "ai_use": "Attackers replied to genuine GitHub bug reports with personalized explanations and fake fixes that instructed developers to run a malware-installing PowerShell command. Some replies appeared within minutes and accurately incorporated details from reports written in another language. Codex and Claude Code were targeted repositories, with no evidence identifying either as the tool used to generate the replies.",
+     "quote": "The researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed.",
+     "decision": {
+      "admit": {
+       "c": "daily:github-issues-personalized-fake-fixes-malware-2026",
+       "id": "github-issues-personalized-fake-fixes-malware-2026",
+       "t": "Suspected AI-generated GitHub issue replies lure developers into installing malware",
+       "d": "2026-12",
+       "dis": "2026-12-19",
+       "act": "Unidentified malicious GitHub account operators",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Developers reporting bugs across 45 GitHub repositories, including Codex, Claude Code, Bambu Studio and v2rayN",
+       "r": [
+        "phishing-content",
+        "social-engineering"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Researchers identified 50 malicious comments from 36 accounts. At least one developer appears to have executed the purported fix.",
+       "g": "SUSPECTED",
+       "gr": "An unnamed researcher inferred possible AI generation from rapid, highly personalized replies that incorporated technical details and crossed language boundaries. BleepingComputer reviewed examples, but AI authorship remains unconfirmed.",
+       "s": "Attackers replied to genuine GitHub bug reports with personalized explanations and fake fixes that instructed developers to run a malware-installing PowerShell command. Some replies appeared within minutes and accurately incorporated details from reports written in another language. Codex and Claude Code were targeted repositories, with no evidence identifying either as the tool used to generate the replies.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "technology",
+        "software-supply-chain"
+       ],
+       "q": "The researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "BleepingComputer relays an unnamed researcher's unconfirmed suggestion that malicious GitHub comments may be AI-generated because they arrived quickly and personalized details across languages. Because the attribution is speculative and comes from an anonymous source without direct artifacts of model use, the evidence is thin.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "github-issues-personalized-fake-fixes-malware-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1412Z-greece-digital-government-ai-assisted-attack-2026.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "The Record from Recorded Future News",
+     "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "Associated Press via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/greece-tightens-cybersecurity-after-major-ai-assisted-attack-on-government-services",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:greece-digital-government-ai-assisted-attack-2026",
+     "title": "Greece investigates suspected AI-assisted attack on central digital-government infrastructure",
+     "source_title": "Greece takes tax portal offline amid investigation into cyberattack",
+     "date": "2026-12-07",
+     "publisher": "The Record from Recorded Future News",
+     "source_url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "actor": "Unidentified attackers",
+     "targets": "Greek government IT infrastructure supporting online tax services and hundreds of other government applications",
+     "ai_use": "Greek authorities detected an attack against infrastructure supporting central government services on December 4. Officials investigated the continuing activity and advised citizens to change their Taxisnet passwords. The reported AI connection rests on the pattern of intrusion attempts. Attribution remains unresolved.",
+     "quote": "Greek authorities are investigating a cyberattack targeting state IT infrastructure that supports the country’s online tax services and hundreds of other government applications.",
+     "decision": {
+      "admit": {
+       "c": "daily:greece-digital-government-ai-assisted-attack-2026",
+       "id": "greece-digital-government-ai-assisted-attack-2026",
+       "t": "Greece investigates suspected AI-assisted attack on central digital-government infrastructure",
+       "d": "2026-12-04",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Greek government IT infrastructure supporting online tax services and hundreds of other government applications",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Authorities investigated the attack and introduced additional security measures. The myAADE tax portal was temporarily offline for nearly three hours, although officials attributed the suspension to infrastructure upgrades. No personal data leak had been established as of December 7.",
+       "g": "SUSPECTED",
+       "gr": "The research attributes suspicion of AI use to a minister's assessment of intrusion patterns, and Associated Press coverage describes the attack as AI-assisted. The supplied excerpts contain no detailed technical evidence or direct official quotation establishing AI use.",
+       "s": "Greek authorities detected an attack against infrastructure supporting central government services on December 4. Officials investigated the continuing activity and advised citizens to change their Taxisnet passwords. The reported AI connection rests on the pattern of intrusion attempts. Attribution remains unresolved.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "government"
+       ],
+       "q": "Greek authorities are investigating a cyberattack targeting state IT infrastructure that supports the country’s online tax services and hundreds of other government applications.",
+       "extra": [
+        {
+         "title": "Greece tightens cybersecurity after major AI-assisted attack on government services",
+         "publisher": "Associated Press via NY1",
+         "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/greece-tightens-cybersecurity-after-major-ai-assisted-attack-on-government-services",
+         "date": "2026-12-10"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "Neither news article is a primary source; The Record does not mention AI in the incident, and the syndicated AP story labels the attack 'AI-assisted' without attribution or supporting evidence. Quoted Greek officials declined to share operational details and spoke only in general terms about recent AI advances.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "greece-digital-government-ai-assisted-attack-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1412Z-infomaniak-ai-assisted-database-backup-theft-2026.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "AI Incident Database",
+     "url": "https://ai-incidents.projectcerebellum.com/attackers-reportedly-used-ai-tools-to-steal-customer-website-database-backups-from-swiss-web-host-infomaniak",
+     "kind": "incident-database",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:infomaniak-ai-assisted-database-backup-theft-2026",
+     "title": "Attackers reportedly used AI to steal customer database backups from Infomaniak",
+     "source_title": "Attackers Reportedly Used AI Tools to Steal Customer Website Database Backups From Swiss Web Host Infomaniak",
+     "date": "2026-12-04",
+     "publisher": "AI Incident Database",
+     "source_url": "https://ai-incidents.projectcerebellum.com/attackers-reportedly-used-ai-tools-to-steal-customer-website-database-backups-from-swiss-web-host-infomaniak",
+     "actor": "Unknown attackers",
+     "targets": "Swiss web hosting provider Infomaniak and customers whose website database backups were stolen",
+     "ai_use": "Attackers allegedly used AI tools to identify and exploit a vulnerability at Infomaniak and steal backups of customer website databases. The available account does not identify the tools or establish the extent of their involvement. December is the reporting month, as the intrusion date was not supplied.",
+     "quote": "The company said attackers used AI tools to find and exploit a vulnerability and also compromised the encryption key.",
+     "decision": {
+      "admit": {
+       "c": "daily:infomaniak-ai-assisted-database-backup-theft-2026",
+       "id": "infomaniak-ai-assisted-database-backup-theft-2026",
+       "t": "Attackers reportedly used AI to steal customer database backups from Infomaniak",
+       "d": "2026-12",
+       "dis": "2026-12-04",
+       "act": "Unknown attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Swiss web hosting provider Infomaniak and customers whose website database backups were stolen",
+       "r": [
+        "vuln-research",
+        "exploit-dev"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Attackers reportedly stole customer website database backups.",
+       "g": "SUSPECTED",
+       "gr": "The incident database summarizes company statements and reporting that attribute vulnerability discovery and exploitation to AI tools. The supplied research provides no direct forensic evidence or original victim statement.",
+       "s": "Attackers allegedly used AI tools to identify and exploit a vulnerability at Infomaniak and steal backups of customer website databases. The available account does not identify the tools or establish the extent of their involvement. December is the reporting month, as the intrusion date was not supplied.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "technology"
+       ],
+       "q": "The company said attackers used AI tools to find and exploit a vulnerability and also compromised the encryption key."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The cited page is a third-party incident database summarizing secondary news articles that report Infomaniak blamed AI tools for finding and exploiting a flaw. The account is second-hand and vague, offering no artifacts, tool names, or explanation of how AI involvement was established.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "infomaniak-ai-assisted-database-backup-theft-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-20T1412Z-react2keys-react2steal-credential-theft-2026.json",
+   "family": "daily",
+   "swept": "2026-12-20",
+   "sources": [
+    {
+     "publisher": "Risky Business News",
+     "url": "https://news.risky.biz/risky-bulletin-ai-powered-campaign-steals-50k-secrets-from-400-orgs/",
+     "kind": "press",
+     "swept": "2026-12-20",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:react2keys-react2steal-credential-theft-2026",
+     "title": "React2Keys campaign uses AI tools to automate attacks that steal over 50,000 secrets from more than 400 organizations",
+     "source_title": "Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs",
+     "date": "2026-12-02",
+     "publisher": "Risky Business News",
+     "source_url": "https://news.risky.biz/risky-bulletin-ai-powered-campaign-steals-50k-secrets-from-400-orgs/",
+     "actor": "Unidentified React2Keys operator",
+     "targets": "Organizations operating Node.js servers worldwide, including SoftBank, Harvard University and Mercell",
+     "ai_use": "CloudSEK tracked a global credential-theft campaign called React2Keys that compromised Node.js servers and collected secrets from affected networks. Researchers assessed that multiple AI tools automated parts of the operation. Risky Business linked the activity to an earlier campaign reported as React2Steal.",
+     "quote": "Both reports concluded that the attacker was using a wide array of AI tools and services to automate the attacks.",
+     "decision": {
+      "admit": {
+       "c": "daily:react2keys-react2steal-credential-theft-2026",
+       "id": "react2keys-react2steal-credential-theft-2026",
+       "t": "React2Keys campaign uses AI tools to automate attacks that steal over 50,000 secrets from more than 400 organizations",
+       "d": "2026-11",
+       "dis": "2026-12-02",
+       "act": "Unidentified React2Keys operator",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Organizations operating Node.js servers worldwide, including SoftBank, Harvard University and Mercell",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "semi-autonomous",
+       "o": "Attackers stole more than 50,000 secrets, tokens and keys from over 400 organizations. Investigators recovered an exfiltration log containing more than 1.9 million lines covering ten days.",
+       "g": "SUSPECTED",
+       "gr": "The only source is a Risky Bulletin newsletter summarizing reports from CloudSEK and OpenSourceMalware, making it second-hand reporting rather than a primary source. While it notes that CloudSEK claimed to identify six AI tools used to automate the campaign, the text provides none of the underlying artifacts, tool names, or evidence supporting that conclusion.",
+       "s": "CloudSEK tracked a global credential-theft campaign called React2Keys that compromised Node.js servers and collected secrets from affected networks. Researchers assessed that multiple AI tools automated parts of the operation. Risky Business linked the activity to an earlier campaign reported as React2Steal.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "enterprise-broad",
+        "finance",
+        "education"
+       ],
+       "q": "Both reports concluded that the attacker was using a wide array of AI tools and services to automate the attacks."
+      }
+     },
+     "regrade": {
+      "first": "STRONG",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "The only source is a Risky Bulletin newsletter summarizing reports from CloudSEK and OpenSourceMalware, making it second-hand reporting rather than a primary source. While it notes that CloudSEK claimed to identify six AI tools used to automate the campaign, the text provides none of the underlying artifacts, tool names, or evidence supporting that conclusion.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "react2keys-react2steal-credential-theft-2026"
      }
     }
    ]

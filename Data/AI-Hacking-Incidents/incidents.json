@@ -31,7 +31,7 @@
      "publisher": "SafeDep",
      "url": "https://safedep.io/blog/artex-in-the-wild",
      "date": "2026-12-16",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -132,6 +132,70 @@
    }
   },
   {
+   "id": "greece-digital-government-ai-assisted-attack-2026",
+   "title": "Greece investigates suspected AI-assisted attack on central digital-government infrastructure",
+   "date": "2026-12-04",
+   "actor": "Unidentified attackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Greek government IT infrastructure supporting online tax services and hundreds of other government applications",
+   "ai_role": [
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Authorities investigated the attack and introduced additional security measures. The myAADE tax portal was temporarily offline for nearly three hours, although officials attributed the suspension to infrastructure upgrades. No personal data leak had been established as of December 7.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The research attributes suspicion of AI use to a minister's assessment of intrusion patterns, and Associated Press coverage describes the attack as AI-assisted. The supplied excerpts contain no detailed technical evidence or direct official quotation establishing AI use.",
+   "summary": "Greek authorities detected an attack against infrastructure supporting central government services on December 4. Officials investigated the continuing activity and advised citizens to change their Taxisnet passwords. The reported AI connection rests on the pattern of intrusion attempts. Attribution remains unresolved.",
+   "quote": "Greek authorities are investigating a cyberattack targeting state IT infrastructure that supports the country’s online tax services and hundreds of other government applications.",
+   "sources": [
+    {
+     "title": "Greece takes tax portal offline amid investigation into cyberattack",
+     "publisher": "The Record",
+     "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+     "date": "2026-12-07",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    },
+    {
+     "title": "Greece tightens cybersecurity after major AI-assisted attack on government services",
+     "publisher": "Associated Press via NY1",
+     "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/greece-tightens-cybersecurity-after-major-ai-assisted-attack-on-government-services",
+     "date": "2026-12-10",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "government"
+    ]
+   }
+  },
+  {
    "id": "ai-hulud-github-agent-configuration-poisoning",
    "title": "AI Hulud poisons coding-agent configurations across 385 GitHub repositories",
    "date": "2026-12-03",
@@ -162,7 +226,7 @@
      "publisher": "AIR Security",
      "url": "https://www.air.security/blog-posts/ai-hulud",
      "date": "2026-12-10",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -172,7 +236,7 @@
      "publisher": "GitGuardian",
      "url": "https://blog.gitguardian.com/ai-hulud-reused-github-accounts/",
      "date": "2026-12-14",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true
     }
@@ -620,7 +684,7 @@
      "publisher": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
      "date": "2026-12-15",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -650,6 +714,65 @@
      "manufacturing",
      "software-supply-chain",
      "enterprise-broad"
+    ]
+   }
+  },
+  {
+   "id": "github-issues-personalized-fake-fixes-malware-2026",
+   "title": "Suspected AI-generated GitHub issue replies lure developers into installing malware",
+   "date": "2026-12",
+   "disclosed": "2026-12-19",
+   "actor": "Unidentified malicious GitHub account operators",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Developers reporting bugs across 45 GitHub repositories, including Codex, Claude Code, Bambu Studio and v2rayN",
+   "ai_role": [
+    "phishing-content",
+    "social-engineering"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Researchers identified 50 malicious comments from 36 accounts. At least one developer appears to have executed the purported fix.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "An unnamed researcher inferred possible AI generation from rapid, highly personalized replies that incorporated technical details and crossed language boundaries. BleepingComputer reviewed examples, but AI authorship remains unconfirmed.",
+   "summary": "Attackers replied to genuine GitHub bug reports with personalized explanations and fake fixes that instructed developers to run a malware-installing PowerShell command. Some replies appeared within minutes and accurately incorporated details from reports written in another language. Codex and Claude Code were targeted repositories, with no evidence identifying either as the tool used to generate the replies.",
+   "quote": "The researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed.",
+   "sources": [
+    {
+     "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+     "publisher": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+     "date": "2026-12-19",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only BleepingComputer has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "technology",
+     "software-supply-chain"
     ]
    }
   },
@@ -779,6 +902,65 @@
    }
   },
   {
+   "id": "infomaniak-ai-assisted-database-backup-theft-2026",
+   "title": "Attackers reportedly used AI to steal customer database backups from Infomaniak",
+   "date": "2026-12",
+   "disclosed": "2026-12-04",
+   "actor": "Unknown attackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Swiss web hosting provider Infomaniak and customers whose website database backups were stolen",
+   "ai_role": [
+    "vuln-research",
+    "exploit-dev"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Attackers reportedly stole customer website database backups.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The incident database summarizes company statements and reporting that attribute vulnerability discovery and exploitation to AI tools. The supplied research provides no direct forensic evidence or original victim statement.",
+   "summary": "Attackers allegedly used AI tools to identify and exploit a vulnerability at Infomaniak and steal backups of customer website databases. The available account does not identify the tools or establish the extent of their involvement. December is the reporting month, as the intrusion date was not supplied.",
+   "quote": "The company said attackers used AI tools to find and exploit a vulnerability and also compromised the encryption key.",
+   "sources": [
+    {
+     "title": "Attackers Reportedly Used AI Tools to Steal Customer Website Database Backups From Swiss Web Host Infomaniak",
+     "publisher": "AI Incident Database",
+     "url": "https://ai-incidents.projectcerebellum.com/attackers-reportedly-used-ai-tools-to-steal-customer-website-database-backups-from-swiss-web-host-infomaniak",
+     "date": "2026-12-04",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true,
+     "aggregator_only": true
+    }
+   ],
+   "single_source_reason": "This operation reaches the ledger only through AI Incident Database's record; the 2026-12-20 sweep found no other publisher.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "technology"
+    ]
+   }
+  },
+  {
    "id": "jpcert-stolen-aws-credentials-bedrock",
    "title": "JPCERT/CC reports unauthorized Bedrock use through stolen AWS credentials",
    "date": "2026-12",
@@ -883,7 +1065,7 @@
      "publisher": "India Today",
      "url": "https://www.indiatoday.in/cities/other-cities/story/ai-voice-cloning-fraud-ludhiana-woman-duped-rs-18-50-lakh-ptag-3059131-2026-12-11",
      "date": "2026-12-11",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -893,7 +1075,7 @@
      "publisher": "The Week / PTI",
      "url": "https://www.theweek.in/wire-updates/national/2026/12/11/scamsters-dupe-ludhiana-woman-of-rs-18-lakh-using-her-son-s-voice-with-ai-cloning.html",
      "date": "2026-12-11",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false
     }
@@ -1070,7 +1252,7 @@
      "publisher": "Northern News Now",
      "url": "https://www.northernnewsnow.com/2026/12/02/st-louis-county-sheriffs-office-warns-ai-voice-scams-impersonating-loved-ones/",
      "date": "2026-12-02",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -1080,7 +1262,7 @@
      "publisher": "KAXE",
      "url": "https://www.kaxe.org/local-news/2026-12-08/ai-assisted-scam-call-targets-st-louis-county-man",
      "date": "2026-12-08",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true
     }
@@ -1136,7 +1318,7 @@
      "publisher": "MOXFIVE",
      "url": "https://www.moxfive.com/blog/inside-an-ai-assisted-cyber-attack-how-an-attacker-used-an-llm-to-breach-an-ai-company",
      "date": "2026-12-02",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1383,7 +1565,7 @@
      "publisher": "Transluce",
      "url": "https://transluce.org/investigations/department-of-labor-compromise",
      "date": "2026-12-18",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1442,7 +1624,7 @@
      "publisher": "The Straits Times",
      "url": "https://www.straitstimes.com/singapore/personal-data-exposed-in-cyberattack-on-james-cook-universitys-singapore-australia-systems",
      "date": "2026-12-10",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -1502,7 +1684,7 @@
      "publisher": "Hex",
      "url": "https://hex.pm/blog/security-incident-follow-up",
      "date": "2026-12-07",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -1512,7 +1694,7 @@
      "publisher": "Hex",
      "url": "https://hex.pm/blog/security-incident-on-hexpm",
      "date": "2026-11-24",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true
     }
@@ -1572,7 +1754,7 @@
      "publisher": "Yahoo News",
      "url": "https://www.yahoo.com/news/world/articles/inside-ai-driven-russian-cyberattack-204730864.html",
      "date": "2026-12-14",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -2311,6 +2493,71 @@
    }
   },
   {
+   "id": "chunghwa-telecom-ai-automated-attack",
+   "title": "Chunghwa Telecom reports AI-automated attack potentially exposing 46,000 prize-draw records",
+   "date": "2026-11",
+   "disclosed": "2026-11-30",
+   "actor": "Unknown external hackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "Chunghwa Telecom system holding historical prize-draw and giveaway records",
+   "ai_role": [
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Third-party forensic investigators identified suspected unauthorized access to approximately 46,000 records potentially containing names, national identification numbers and telephone numbers. Core telecommunications services were unaffected, and no misuse of the data was established.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Chunghwa Telecom's official breach notice is a primary source stating that external attackers used 'AI automated tools' against a non-critical system. However, neither the company notice nor the CNA report provides any forensic artifacts, technical details, or evidence explaining how AI was used or identified.",
+   "summary": "Chunghwa Telecom detected external attackers using AI automation tools against a system outside its critical telecommunications infrastructure. An independent forensic investigation identified possible unauthorized access to historical promotional records. The company notified regulators and potentially affected customers.",
+   "quote": "中華電信主動監測發現，非屬電信關鍵基礎設施之系統遭外部駭客利用AI 自動化工具攻擊。",
+   "sources": [
+    {
+     "title": "中華電信針對部分個資遭受未授權存取事件說明",
+     "publisher": "Chunghwa Telecom",
+     "url": "https://www.cht.com.tw/home/enterprise/news/latest-news/2026/1130-1730",
+     "date": "2026-11-30",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": true,
+     "quote_found": true
+    },
+    {
+     "title": "中華電信遇駭客AI攻擊　4.6萬筆抽獎個資疑遭存取",
+     "publisher": "Central News Agency",
+     "url": "https://www.cna.com.tw/news/afe/202611300250.aspx",
+     "date": "2026-11-30",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false
+    }
+   ],
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "telecom"
+    ]
+   }
+  },
+  {
    "id": "coinbase-elon-musk-deepfake-giveaway-2026-11",
    "title": "Coinbase blocks $4.7 million in transfers tied to an Elon Musk deepfake giveaway",
    "date": "2026-11",
@@ -2585,6 +2832,63 @@
     "country_basis": "none",
     "sectors": [
      "education"
+    ]
+   }
+  },
+  {
+   "id": "doordash-ai-assisted-data-breach-2026",
+   "title": "DoorDash reports suspected AI-assisted intrusion exposing customer contact information",
+   "date": "2026-11",
+   "actor": "Unidentified attackers",
+   "actor_type": "unknown",
+   "nexus": null,
+   "targets": "DoorDash systems containing customer and delivery worker information",
+   "ai_role": [
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "assist",
+   "outcome": "Attackers accessed customer contact information and delivery locations. Limited delivery and referral bonus information for some Dashers may also have been accessed. DoorDash contained the incident and patched affected systems.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "Infosecurity Magazine describes the intrusion as AI-enabled and reports that DoorDash identified signs of automated initial access. The supplied reporting provides no technical evidence establishing that the automation involved AI.",
+   "summary": "DoorDash disclosed a November intrusion that exposed names, email addresses, telephone numbers and delivery information. The company reported signs of automated access and discussed AI in its response. The attackers' identity, motive and specific tools remain unknown.",
+   "quote": "DoorDash said it found signs that attackers used automated tools to gain access to its systems.",
+   "sources": [
+    {
+     "title": "DoorDash Hit by AI Attack, Customer Data Breached",
+     "publisher": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/",
+     "date": "2026-12-04",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Infosecurity Magazine has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "technology",
+     "retail"
     ]
    }
   },
@@ -3208,6 +3512,65 @@
    }
   },
   {
+   "id": "react2keys-react2steal-credential-theft-2026",
+   "title": "React2Keys campaign uses AI tools to automate attacks that steal over 50,000 secrets from more than 400 organizations",
+   "date": "2026-11",
+   "disclosed": "2026-12-02",
+   "actor": "Unidentified React2Keys operator",
+   "actor_type": "criminal",
+   "nexus": null,
+   "targets": "Organizations operating Node.js servers worldwide, including SoftBank, Harvard University and Mercell",
+   "ai_role": [
+    "ops-automation"
+   ],
+   "models": [
+    "Unnamed LLM"
+   ],
+   "model_basis": "unknown",
+   "autonomy": "semi-autonomous",
+   "outcome": "Attackers stole more than 50,000 secrets, tokens and keys from over 400 organizations. Investigators recovered an exfiltration log containing more than 1.9 million lines covering ten days.",
+   "confidence": "SUSPECTED",
+   "confidence_reason": "The only source is a Risky Bulletin newsletter summarizing reports from CloudSEK and OpenSourceMalware, making it second-hand reporting rather than a primary source. While it notes that CloudSEK claimed to identify six AI tools used to automate the campaign, the text provides none of the underlying artifacts, tool names, or evidence supporting that conclusion.",
+   "summary": "CloudSEK tracked a global credential-theft campaign called React2Keys that compromised Node.js servers and collected secrets from affected networks. Researchers assessed that multiple AI tools automated parts of the operation. Risky Business linked the activity to an earlier campaign reported as React2Steal.",
+   "quote": "Both reports concluded that the attacker was using a wide array of AI tools and services to automate the attacks.",
+   "sources": [
+    {
+     "title": "Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs",
+     "publisher": "Risky Business",
+     "url": "https://news.risky.biz/risky-bulletin-ai-powered-campaign-steals-50k-secrets-from-400-orgs/",
+     "date": "2026-12-02",
+     "verified_on": "2026-12-21",
+     "fetch_status": 200,
+     "primary": false,
+     "quote_found": true
+    }
+   ],
+   "single_source_reason": "Only Risky Business has reported this operation among the sources found in the 2026-12-20 sweep.",
+   "enrichment": {
+    "models": [
+     {
+      "name": "Unnamed LLM",
+      "vendor": "Unknown",
+      "openness": "unknown",
+      "kind": "llm"
+     }
+    ],
+    "model_named": false,
+    "harness": {
+     "used": false,
+     "names": [],
+     "kind": "none"
+    },
+    "countries": [],
+    "country_basis": "none",
+    "sectors": [
+     "enterprise-broad",
+     "finance",
+     "education"
+    ]
+   }
+  },
+  {
    "id": "sdny-ai-executive-impersonation-129m-2026",
    "title": "DOJ SDNY indicts three over AI voice and image impersonation of executives and lawyers that cost companies $129M",
    "date": "2026-11",
@@ -3457,7 +3820,7 @@
      "publisher": "emailexpert",
      "url": "https://emailexpert.com/triple-whale-breach-crm-74000-merchants/",
      "date": "2026-12-04",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -3467,7 +3830,7 @@
      "publisher": "iThome",
      "url": "https://www.ithome.com.tw/news/181081",
      "date": "2026-12-07",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false
     }
@@ -5348,7 +5711,7 @@
      "publisher": "Infosecurity Magazine",
      "url": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/",
      "date": "2026-12-03",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -6277,7 +6640,7 @@
      "publisher": "Wiz",
      "url": "https://www.wiz.io/blog/break-the-identity-chain",
      "date": "2026-12-16",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -7801,7 +8164,7 @@
      "publisher": "The Register",
      "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
      "date": "2026-12-17",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true
@@ -7811,7 +8174,7 @@
      "publisher": "Risky Business News",
      "url": "https://news.risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/",
      "date": "2026-12-18",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false
     }
@@ -8454,7 +8817,7 @@
      "publisher": "OpenAI",
      "url": "https://oai.link/disrupting-deceptive-war-recruitment-russia",
      "date": "2026-12-15",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true,
      "quote_found": true
@@ -8464,7 +8827,7 @@
      "publisher": "Anthropic",
      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
      "date": "2026-12-15",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": true
     }
@@ -8554,7 +8917,7 @@
      "publisher": "OpenAttacks",
      "url": "https://openattacks.ai/timeline/",
      "date": "2026-12-08",
-     "verified_on": "2026-12-20",
+     "verified_on": "2026-12-21",
      "fetch_status": 200,
      "primary": false,
      "quote_found": true,
