@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "fields": {
   "first": "the extractor's grade",
   "second": "the second grader's grade, derived from the fetched evidence without seeing the first",
@@ -10,10 +10,10 @@
   "primary_via": "a named party's on-record statement quoted by an outlet, where used"
  },
  "counts": {
-  "incidents": 340,
-  "regraded": 340,
-  "agreed": 245,
-  "disagreed": 95
+  "incidents": 346,
+  "regraded": 346,
+  "agreed": 248,
+  "disagreed": 98
  },
  "regrade": {
   "123-reg-ai-driven-intrusion-2026": {
@@ -547,6 +547,14 @@
    ],
    "reason": "The provider's report is now cited. OpenAI, February 2025: \"We identified and banned a set of ChatGPT accounts whose activity appeared connected to an operation originating in Cambodia.\""
   },
+  "canada-federal-networks-suspected-ai-intrusions-2026": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "Secondary reporting relays tentative official claims of apparent AI-enabled activity without technical evidence or direct primary text.",
+   "primary_sources": []
+  },
   "candiru-badfriend-wechat-zero-click": {
    "first": "STRONG",
    "second": "SUSPECTED",
@@ -779,6 +787,14 @@
    "final": "SUSPECTED",
    "agree": false,
    "reason": "The only readable source is a second-hand Malwarebytes blog post summarizing Coinbase's report of blocking $4.7 million in transfers to a fake Elon Musk livestream giveaway, without primary forensic evidence or Coinbase's own publication.",
+   "primary_sources": []
+  },
+  "college-board-ai-assisted-intrusion": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "A news article repeats a brief victim update claiming AI tool usage without technical details or primary documentation.",
    "primary_sources": []
   },
   "conti-linked-ai-voice-ransomware": {
@@ -1065,6 +1081,14 @@
    "primary_sources": [
     "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
    ]
+  },
+  "fake-mit-ai-api-stealc": {
+   "first": "CONFIRMED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "The cited vendor research shows the rogue server used static scripts without an AI model behind it.",
+   "primary_sources": []
   },
   "fbi-ai-voice-senior-us-officials-2025": {
    "first": "CONFIRMED",
@@ -1828,6 +1852,16 @@
    ],
    "reason": "Sysdig investigated; its basis is the recorded command stream measured against 'the four signatures of agent-driven execution'. Behavioural inference."
   },
+  "maryland-beacon-ai-cyberattack-2026": {
+   "first": "SUSPECTED",
+   "second": "STRONG",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "An official state press release attributes the disruption to AI-driven attacks but provides no technical artifacts.",
+   "primary_sources": [
+    "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+   ]
+  },
   "meeten-ai-generated-brand-realst-2024": {
    "first": "STRONG",
    "second": "SUSPECTED",
@@ -1860,6 +1894,14 @@
    "primary_sources": [
     "https://gambit.security/ai-assisted-breach-of-mexicos-government-infrastructure"
    ]
+  },
+  "michigan-homebuyers-loan-officer-voice-fraud": {
+   "first": "SUSPECTED",
+   "second": "SUSPECTED",
+   "final": "SUSPECTED",
+   "agree": true,
+   "reason": "The supplied text is a second-hand IT vendor blog post recapping a CNN story rather than a primary source. Evidence of AI use is thin, resting only on the victim thinking a phone call sounded like their loan officer and an outside commentator speculating that the voice was likely cloned from social media.",
+   "primary_sources": []
   },
   "microsoft-artex-enterprise-credential-containment": {
    "first": "CONFIRMED",
@@ -2600,6 +2642,14 @@
    "primary_sources": [
     "https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/"
    ]
+  },
+  "strix-cairn-payment-processor-card-theft": {
+   "first": "SUSPECTED",
+   "second": "STRONG",
+   "final": "SUSPECTED",
+   "agree": false,
+   "reason": "A secondary catalog relays detailed vendor artifact findings, while the vendor URL has no text and neither source is primary.",
+   "primary_sources": []
   },
   "strix-gambling-platform-compromise": {
    "first": "CONFIRMED",

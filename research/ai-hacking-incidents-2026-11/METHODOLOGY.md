@@ -1,6 +1,6 @@
 # Methodology
 
-This is how the list was made and checked, and what it cannot do. Numbers below are computed from the data at the time of the export (2026-12-20).
+This is how the list was made and checked, and what it cannot do. Numbers below are computed from the data at the time of the export (2026-12-21).
 
 ## What is being measured
 
@@ -8,17 +8,17 @@ One incident is one operation against real targets in which attackers used AI, o
 
 ## 1. Sweep
 
-A registry of 303 sources (240 swept, 26 unreachable, 37 cited only) was searched back to January 2023 by AI agents in three families: vendor threat intelligence; model providers, governments and court records; and incident databases, academic papers, the press and regional CERTs. A source counts as swept only if its sweep record shows pages actually read; a landing page alone makes it cited, not swept. A fourth input, the 33-row AI-involvement ledger in Substrate's Vulnerability-And-Breach-Data, was swept as one source and is never the source of record.
+A registry of 305 sources (240 swept, 26 unreachable, 39 cited only) was searched back to January 2023 by AI agents in three families: vendor threat intelligence; model providers, governments and court records; and incident databases, academic papers, the press and regional CERTs. A source counts as swept only if its sweep record shows pages actually read; a landing page alone makes it cited, not swept. A fourth input, the 33-row AI-involvement ledger in Substrate's Vulnerability-And-Breach-Data, was swept as one source and is never the source of record.
 
 ## 2. Disposition
 
-Every candidate a sweep found (426) has one disposition: admitted as a new incident (226), merged into a named incident it duplicates (117), or excluded with a reason (83). Candidates with no disposition: 0. All of them are in [candidates.json](../../Data/AI-Hacking-Incidents/candidates.json).
+Every candidate a sweep found (432) has one disposition: admitted as a new incident (232), merged into a named incident it duplicates (117), or excluded with a reason (83). Candidates with no disposition: 0. All of them are in [candidates.json](../../Data/AI-Hacking-Incidents/candidates.json).
 
 ## 3. Grades
 
 - **Confirmed** (155) — the model provider, the victim, a government body, a court record, or the firm that investigated the intrusion itself states that AI was used in this operation, with evidence such as provider telemetry, recovered prompts, a recording, forensic detail, or malware that calls an LLM. At least one source must be primary.
 - **Strong** (128) — a credible security firm or agency attributes AI use from artifacts such as LLM-written code or comments, which is inference rather than direct observation. A victim's own first-hand public account with specifics is also Strong.
-- **Suspected** (57) — the case is reported and AI use is plausible, but the evidence is thin, comes from one secondary source, rests on an attacker's own claim, or reaches us only second-hand.
+- **Suspected** (63) — the case is reported and AI use is plausible, but the evidence is thin, comes from one secondary source, rests on an attacker's own claim, or reaches us only second-hand.
 
 ## 4. Grading rulings
 
@@ -44,18 +44,19 @@ Six rulings were made after the first blind regrade showed where reasonable grad
 
 ## 6. Quote check against fetched text
 
-Each incident's supporting quote must appear, after whitespace and quote-mark normalization, in the fetched text of one of its own cited sources. At this export 340 of 340 incidents with a fetch record have their quote found; 0 do not. The evidence files record each source's status, fetch date and a hash of the text. 485 source fetches are on record (461 returned 200, 22 returned 403, 1 returned 202, 1 returned 406); 24 did not answer 200, and 24 of those carry an archived copy (35 sources carry one in all). Fetched text is not republished here.
+Each incident's supporting quote must appear, after whitespace and quote-mark normalization, in the fetched text of one of its own cited sources. At this export 346 of 346 incidents with a fetch record have their quote found; 0 do not. The evidence files record each source's status, fetch date and a hash of the text. 492 source fetches are on record (467 returned 200, 23 returned 403, 1 returned 202, 1 returned 406); 25 did not answer 200, and 25 of those carry an archived copy (36 sources carry one in all). Fetched text is not republished here.
 
 ## 7. Independent second grading
 
-Every grade was derived a second time by a grader who had not extracted the incident, on a different model from the extractor, working from the fetched evidence and the rubric above without seeing the first grade. At this export 340 of 340 incidents carry a second grade. The two graders agreed on 245 of 340 (72%). The ledger's final grade equals the extractor's in 255 cases and the second grader's in 328; the difference was settled by the rulings in section 4 and the reason is written down. Ledger grades that differ from the regrade's final grade: 0. Agreement here is a measure of how well the rubric can be applied twice, not of whether the grade is right.
+Every grade was derived a second time by a grader who had not extracted the incident, on a different model from the extractor, working from the fetched evidence and the rubric above without seeing the first grade. At this export 346 of 346 incidents carry a second grade. The two graders agreed on 248 of 346 (72%). The ledger's final grade equals the extractor's in 260 cases and the second grader's in 332; the difference was settled by the rulings in section 4 and the reason is written down. Ledger grades that differ from the regrade's final grade: 0. Agreement here is a measure of how well the rubric can be applied twice, not of whether the grade is right.
 
 | Disagreement (extractor to second grader) | Incidents |
 |---|---|
 | STRONG to SUSPECTED | 33 |
 | CONFIRMED to STRONG | 31 |
 | STRONG to CONFIRMED | 22 |
-| SUSPECTED to STRONG | 9 |
+| SUSPECTED to STRONG | 11 |
+| CONFIRMED to SUSPECTED | 1 |
 
 ## 8. Held-out test
 
@@ -78,7 +79,7 @@ The exclusions at incident level, each with its reason, are in candidates.json u
 ## Known limits
 
 - **Published reports only.** An attack nobody wrote up is invisible here. The list counts what was published and found; it does not estimate how many attacks happened or how common they are, and a longer list next month would mean more was published.
-- **Visibility bias.** The evidence leans toward what Google, Anthropic, OpenAI and the large security vendors can observe on their own platforms. 80 of 340 incidents (24%) cite at least one of those three, and they supply 84 of 485 source citations (17%). Activity involving models those companies cannot see is probably under-reported.
+- **Visibility bias.** The evidence leans toward what Google, Anthropic, OpenAI and the large security vendors can observe on their own platforms. 80 of 346 incidents (23%) cite at least one of those three, and they supply 84 of 492 source citations (17%). Activity involving models those companies cannot see is probably under-reported.
 - **Language.** English-language reporting is read best; reports in other languages are probably under-represented.
 - **Attribution is the source's.** Actor names, countries and nexus are repeated with the source that gave them, and have not been checked independently.
 - **Grades are judgments** against a written rubric. A grade can move when better evidence appears, and each move is recorded.

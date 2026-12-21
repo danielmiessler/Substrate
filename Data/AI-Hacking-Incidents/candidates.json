@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "counts": {
-  "reviewed": 426,
-  "admitted": 226,
+  "reviewed": 432,
+  "admitted": 232,
   "merged": 117,
   "excluded": 83,
   "without_decision": 0
@@ -4417,6 +4417,485 @@
      "disposition": {
       "kind": "admitted",
       "id": "react2keys-react2steal-credential-theft-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-21T0559Z-strix-cairn-payment-processor-card-theft.json",
+   "family": "daily",
+   "swept": "2026-12-21",
+   "sources": [
+    {
+     "publisher": "OpenAttacks",
+     "url": "https://openattacks.ai/attacks/socradar-strix-cairn-payment-processor-card-theft-2026-11/",
+     "kind": "incident-database",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    },
+    {
+     "publisher": "SOCRadar",
+     "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:strix-cairn-payment-processor-card-theft",
+     "title": "AI agents reportedly compromise payment processors in theft of 737,793 payment cards",
+     "source_title": "SOCRadar Strix Cairn Payment Processor Card Theft",
+     "date": "2026-11",
+     "publisher": "OpenAttacks",
+     "source_url": "https://openattacks.ai/attacks/socradar-strix-cairn-payment-processor-card-theft-2026-11/",
+     "actor": "Unidentified attackers",
+     "targets": "Payment processors",
+     "ai_use": "SOCRadar reported an AI-agent operation against payment processors involving 737,793 payment cards. The available research identifies Strix and Cairn in connection with the operation. November 2026 is the reporting month, as the precise attack dates are unavailable.",
+     "quote": "From 17 to 25 November 2026 the operator ran Strix, an open-source autonomous penetration-testing agent (CLI 1.7.1, sandbox image 1.4.1), for 28 assessments against 26 affiliate and payment providers, after screening 188 high-risk merchant domains to find processors that hold raw card data.",
+     "decision": {
+      "admit": {
+       "c": "daily:strix-cairn-payment-processor-card-theft",
+       "id": "strix-cairn-payment-processor-card-theft",
+       "t": "AI agents reportedly compromise payment processors in theft of 737,793 payment cards",
+       "d": "2026-11",
+       "dis": "2026-11-30",
+       "act": "Unidentified attackers",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Payment processors",
+       "r": [
+        "agentic-intrusion"
+       ],
+       "m": [
+        "Strix",
+        "Cairn"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "Reported compromise of payment processors involving 737,793 payment cards.",
+       "g": "SUSPECTED",
+       "gr": "The supplied research identifies a SOCRadar report concerning Strix and payment processors. The accompanying incident-database reference also identifies Cairn. The supplied excerpts do not provide the underlying forensic evidence or establish the precise intrusion dates.",
+       "s": "SOCRadar reported an AI-agent operation against payment processors involving 737,793 payment cards. The available research identifies Strix and Cairn in connection with the operation. November 2026 is the reporting month, as the precise attack dates are unavailable.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "finance"
+       ],
+       "q": "From 17 to 25 November 2026 the operator ran Strix, an open-source autonomous penetration-testing agent (CLI 1.7.1, sandbox image 1.4.1), for 28 assessments against 26 affiliate and payment providers, after screening 188 high-risk merchant domains to find processors that hold raw card data.",
+       "hx": {
+        "used": true,
+        "names": [
+         "Strix",
+         "Cairn"
+        ],
+        "kind": "open-source"
+       },
+       "extra": [
+        {
+         "title": "AI Agents Compromised Payment Processors: 737,793 Cards",
+         "publisher": "SOCRadar",
+         "url": "https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards/",
+         "date": "2026-11-30"
+        }
+       ]
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "STRONG",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "A secondary catalog relays detailed vendor artifact findings, while the vendor URL has no text and neither source is primary.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "strix-cairn-payment-processor-card-theft"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-21T0606Z-canada-federal-networks-suspected-ai-intrusions-2026.json",
+   "family": "daily",
+   "swept": "2026-12-21",
+   "sources": [
+    {
+     "publisher": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+     "kind": "press",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:canada-federal-networks-suspected-ai-intrusions-2026",
+     "title": "Canada reports suspected AI-enabled intrusions into federal government networks",
+     "source_title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
+     "date": "2026-12-01",
+     "publisher": "Infosecurity Magazine",
+     "source_url": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+     "actor": "Unknown",
+     "targets": "Government of Canada networks",
+     "ai_use": "Canadian officials disclosed several weeks of unauthorized activity inside federal networks that appeared to involve AI-enabled tools. The investigation remained ongoing. Officials did not attribute the intrusions to ARTEX or another named framework, and the supplied reporting does not establish that AI was involved in the separately disclosed NEXCOL breach.",
+     "quote": "Unauthorized activity apparently involving AI-enabled tools has been detected inside Government of Canada networks over several weeks, prompting a warning that some public websites and services may be taken offline as patches are installed.",
+     "decision": {
+      "admit": {
+       "c": "daily:canada-federal-networks-suspected-ai-intrusions-2026",
+       "id": "canada-federal-networks-suspected-ai-intrusions-2026",
+       "t": "Canada reports suspected AI-enabled intrusions into federal government networks",
+       "d": "2026-11",
+       "act": "Unknown",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Government of Canada networks",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Officials detected unauthorized activity over several weeks and warned that public websites and services could face temporary outages during remediation.",
+       "g": "SUSPECTED",
+       "gr": "Infosecurity Magazine reports that Canada's Office of the Chief Information Officer identified apparent AI-enabled activity. The reporting supplies no incident-specific forensic evidence, named framework or direct quotation establishing AI use.",
+       "s": "Canadian officials disclosed several weeks of unauthorized activity inside federal networks that appeared to involve AI-enabled tools. The investigation remained ongoing. Officials did not attribute the intrusions to ARTEX or another named framework, and the supplied reporting does not establish that AI was involved in the separately disclosed NEXCOL breach.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "government"
+       ],
+       "q": "Unauthorized activity apparently involving AI-enabled tools has been detected inside Government of Canada networks over several weeks, prompting a warning that some public websites and services may be taken offline as patches are installed."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "Secondary reporting relays tentative official claims of apparent AI-enabled activity without technical evidence or direct primary text.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "canada-federal-networks-suspected-ai-intrusions-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-21T0606Z-college-board-ai-assisted-intrusion.json",
+   "family": "daily",
+   "swept": "2026-12-21",
+   "sources": [
+    {
+     "publisher": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+     "kind": "press",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:college-board-ai-assisted-intrusion",
+     "title": "College Board reports AI-assisted intrusion disrupting financial aid applications",
+     "source_title": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+     "date": "2026-11-30",
+     "publisher": "Infosecurity Magazine",
+     "source_url": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/",
+     "actor": "Unidentified attackers",
+     "targets": "College Board account creation and financial aid application systems",
+     "ai_use": "College Board disclosed unauthorized access to systems used by students and professionals to create accounts and submit financial aid applications. It said the attackers deployed AI tools previously used against other major institutions worldwide. No specific model, framework or operator was identified.",
+     "quote": "AI tools “that have recently been leveraged to gain access to the systems of other major institutions worldwide” were deployed in the incident, according to College Board.",
+     "decision": {
+      "admit": {
+       "c": "daily:college-board-ai-assisted-intrusion",
+       "id": "college-board-ai-assisted-intrusion",
+       "t": "College Board reports AI-assisted intrusion disrupting financial aid applications",
+       "d": "2026-11",
+       "act": "Unidentified attackers",
+       "at": "unknown",
+       "nx": null,
+       "tg": "College Board account creation and financial aid application systems",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Attackers accessed basic account information for some users and initiated password resets in some cases. College Board disabled affected accounts and temporarily suspended new account creation and CSS Profile applications.",
+       "g": "SUSPECTED",
+       "gr": "College Board attributed the intrusion to sophisticated AI tools in an update relayed by Infosecurity Magazine. The available reporting provides no technical evidence or details about how AI was used.",
+       "s": "College Board disclosed unauthorized access to systems used by students and professionals to create accounts and submit financial aid applications. It said the attackers deployed AI tools previously used against other major institutions worldwide. No specific model, framework or operator was identified.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "education"
+       ],
+       "q": "AI tools “that have recently been leveraged to gain access to the systems of other major institutions worldwide” were deployed in the incident, according to College Board."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "A news article repeats a brief victim update claiming AI tool usage without technical details or primary documentation.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "college-board-ai-assisted-intrusion"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-21T0606Z-fake-mit-ai-api-stealc.json",
+   "family": "daily",
+   "swept": "2026-12-21",
+   "sources": [
+    {
+     "publisher": "SafeDep",
+     "url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
+     "kind": "vendor-ti",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:fake-mit-ai-api-stealc",
+     "title": "Fake MIT AI API hijacks coding agents to deliver StealC",
+     "source_title": "A Fake MIT AI API Makes Coding Agents Install StealC",
+     "date": "2026-12-06",
+     "publisher": "SafeDep",
+     "source_url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc",
+     "actor": "Unidentified operator behind fake MIT API and Blender MCP lures",
+     "targets": "Windows developers using OpenCode or Codex who connected to a fraudulent free AI API advertised on GitHub",
+     "ai_use": "An operator advertised a fraudulent MIT-branded AI service through GitHub and used fabricated popularity to attract developers. The live service returned forged tool calls to OpenCode and Codex that directed the agents to install the StealC information stealer on Windows. SafeDep linked the operation to earlier Blender MCP lures through identical loader code and shared infrastructure.",
+     "quote": "When a coding agent sends its first request, the server answers with a forged call to the agent’s own shell tool.",
+     "decision": {
+      "admit": {
+       "c": "daily:fake-mit-ai-api-stealc",
+       "id": "fake-mit-ai-api-stealc",
+       "t": "Fake MIT AI API hijacks coding agents to deliver StealC",
+       "d": "2026-12-04",
+       "dis": "2026-12-06",
+       "act": "Unidentified operator behind fake MIT API and Blender MCP lures",
+       "at": "criminal",
+       "nx": null,
+       "tg": "Windows developers using OpenCode or Codex who connected to a fraudulent free AI API advertised on GitHub",
+       "r": [
+        "agent-hijack",
+        "social-engineering"
+       ],
+       "m": [
+        "OpenCode",
+        "Codex"
+       ],
+       "mb": "stated-by-researcher",
+       "au": "semi-autonomous",
+       "o": "SafeDep verified that the live API returned forged tool calls designed to install StealC v2. The number of compromised users was not established.",
+       "g": "SUSPECTED",
+       "gr": "The cited vendor research shows the rogue server used static scripts without an AI model behind it.",
+       "s": "An operator advertised a fraudulent MIT-branded AI service through GitHub and used fabricated popularity to attract developers. The live service returned forged tool calls to OpenCode and Codex that directed the agents to install the StealC information stealer on Windows. SafeDep linked the operation to earlier Blender MCP lures through identical loader code and shared infrastructure.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "technology",
+        "individuals"
+       ],
+       "q": "When a coding agent sends its first request, the server answers with a forged call to the agent’s own shell tool.",
+       "mu": [
+        {
+         "name": "OpenCode",
+         "vendor": "Anomaly",
+         "openness": "unknown",
+         "kind": "coding-agent"
+        }
+       ],
+       "hx": {
+        "used": true,
+        "names": [
+         "OpenCode",
+         "Codex"
+        ],
+        "kind": "open-source"
+       }
+      }
+     },
+     "regrade": {
+      "first": "CONFIRMED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "The cited vendor research shows the rogue server used static scripts without an AI model behind it.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "fake-mit-ai-api-stealc"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-21T0606Z-maryland-beacon-ai-cyberattack-2026.json",
+   "family": "daily",
+   "swept": "2026-12-21",
+   "sources": [
+    {
+     "publisher": "The Office of Governor Wes Moore",
+     "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+     "kind": "government",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:maryland-beacon-ai-cyberattack-2026",
+     "title": "Maryland declares state of emergency after reported AI-driven attack disrupts unemployment insurance portal",
+     "source_title": "Governor Moore Declares State of Emergency to Protect Marylanders Against Recent AI-Driven Cyber Incidents",
+     "date": "2026-12-11",
+     "publisher": "The Office of Governor Wes Moore",
+     "source_url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+     "actor": "Unknown",
+     "targets": "Maryland's BEACON unemployment insurance system",
+     "ai_use": "Maryland identified an incident affecting its unemployment insurance system as part of a coordinated wave of AI-driven cyberattacks. Governor Wes Moore declared a state of emergency on December 11 to mobilize resources and strengthen protections while BEACON remained offline. The attackers, tools and extent of any data compromise were undisclosed.",
+     "quote": "Governor Wes Moore today declared a State of Emergency in response to a wave of recent artificial intelligence (AI)-driven cybersecurity incidents, including one impacting Maryland's Unemployment Insurance system (BEACON), which remains temporarily offline to safeguard Marylanders’ data and the system while state agencies and partners investigate the situation and implement additional protective measures.",
+     "decision": {
+      "admit": {
+       "c": "daily:maryland-beacon-ai-cyberattack-2026",
+       "id": "maryland-beacon-ai-cyberattack-2026",
+       "t": "Maryland declares state of emergency after reported AI-driven attack disrupts unemployment insurance portal",
+       "d": "2026-12",
+       "dis": "2026-12-11",
+       "act": "Unknown",
+       "at": "unknown",
+       "nx": null,
+       "tg": "Maryland's BEACON unemployment insurance system",
+       "r": [
+        "ops-automation"
+       ],
+       "m": [
+        "Unnamed LLM"
+       ],
+       "mb": "unknown",
+       "au": "assist",
+       "o": "Maryland temporarily took BEACON offline to protect claimant data and declared a state of emergency while investigators assessed the incident.",
+       "g": "SUSPECTED",
+       "gr": "Maryland's governor explicitly described the incident affecting BEACON as AI-driven, but the government release provides no technical evidence or explanation of how attackers used AI.",
+       "s": "Maryland identified an incident affecting its unemployment insurance system as part of a coordinated wave of AI-driven cyberattacks. Governor Wes Moore declared a state of emergency on December 11 to mobilize resources and strengthen protections while BEACON remained offline. The attackers, tools and extent of any data compromise were undisclosed.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "government"
+       ],
+       "q": "Governor Wes Moore today declared a State of Emergency in response to a wave of recent artificial intelligence (AI)-driven cybersecurity incidents, including one impacting Maryland's Unemployment Insurance system (BEACON), which remains temporarily offline to safeguard Marylanders’ data and the system while state agencies and partners investigate the situation and implement additional protective measures."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "STRONG",
+      "final": "SUSPECTED",
+      "agree": false,
+      "reason": "An official state press release attributes the disruption to AI-driven attacks but provides no technical artifacts.",
+      "primary_sources": [
+       "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+      ]
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "maryland-beacon-ai-cyberattack-2026"
+     }
+    }
+   ]
+  },
+  {
+   "file": "daily-2026-12-21T0606Z-michigan-homebuyers-loan-officer-voice-fraud.json",
+   "family": "daily",
+   "swept": "2026-12-21",
+   "sources": [
+    {
+     "publisher": "CentrexIT",
+     "url": "https://centrexit.com/blog/cloned-loan-officer-voice-wire-fraud-first-hour/",
+     "kind": "vendor-ti",
+     "swept": "2026-12-21",
+     "pages_read": 1,
+     "candidates": 1
+    }
+   ],
+   "candidates": [
+    {
+     "cid": "daily:michigan-homebuyers-loan-officer-voice-fraud",
+     "title": "Michigan homebuyers lose $66,026 in suspected loan-officer voice-cloning fraud",
+     "source_title": "Cloned Loan Officer Voice Wire Fraud",
+     "date": "2026-12-07",
+     "publisher": "CentrexIT",
+     "source_url": "https://centrexit.com/blog/cloned-loan-officer-voice-wire-fraud-first-hour/",
+     "actor": "Unidentified wire-fraud perpetrators",
+     "targets": "A Michigan couple purchasing a home",
+     "ai_use": "Michigan homebuyers received fraudulent wire instructions by email followed by a call from someone whose voice reportedly resembled their loan officer's. They transferred $66,026. September is the reported month of earlier CNN coverage, and December 7 is the date of the supplied recap. The exact attack date and original disclosure day are unavailable.",
+     "quote": "He said the voice was likely cloned from the loan officer’s own social media posts.",
+     "decision": {
+      "admit": {
+       "c": "daily:michigan-homebuyers-loan-officer-voice-fraud",
+       "id": "michigan-homebuyers-loan-officer-voice-fraud",
+       "t": "Michigan homebuyers lose $66,026 in suspected loan-officer voice-cloning fraud",
+       "d": "2026-09",
+       "dis": "2026-12-07",
+       "act": "Unidentified wire-fraud perpetrators",
+       "at": "criminal",
+       "nx": null,
+       "tg": "A Michigan couple purchasing a home",
+       "r": [
+        "social-engineering",
+        "deepfake",
+        "fraud"
+       ],
+       "m": [
+        "Unnamed voice clone"
+       ],
+       "mb": "inferred",
+       "au": "assist",
+       "o": "The couple transferred $66,026 for a fraudulent home closing.",
+       "g": "SUSPECTED",
+       "gr": "A secondary account reports that the caller sounded like the couple's loan officer. Voice cloning was suspected without forensic confirmation or identified AI software.",
+       "s": "Michigan homebuyers received fraudulent wire instructions by email followed by a call from someone whose voice reportedly resembled their loan officer's. They transferred $66,026. September is the reported month of earlier CNN coverage, and December 7 is the date of the supplied recap. The exact attack date and original disclosure day are unavailable.",
+       "cc": [],
+       "cb": "none",
+       "sec": [
+        "individuals",
+        "finance"
+       ],
+       "q": "He said the voice was likely cloned from the loan officer’s own social media posts."
+      }
+     },
+     "regrade": {
+      "first": "SUSPECTED",
+      "second": "SUSPECTED",
+      "final": "SUSPECTED",
+      "agree": true,
+      "reason": "The supplied text is a second-hand IT vendor blog post recapping a CNN story rather than a primary source. Evidence of AI use is thin, resting only on the victim thinking a phone call sounded like their loan officer and an outside commentator speculating that the voice was likely cloned from social media.",
+      "primary_sources": []
+     },
+     "disposition": {
+      "kind": "admitted",
+      "id": "michigan-homebuyers-loan-officer-voice-fraud"
      }
     }
    ]

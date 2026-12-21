@@ -146,6 +146,13 @@
    "incidents_citing": 2
   },
   {
+   "publisher": "The Office of Governor Wes Moore",
+   "url": "https://governor.maryland.gov/",
+   "kind": "government",
+   "role": "cited",
+   "incidents_citing": 1
+  },
+  {
    "publisher": "UK NCSC and National Crime Agency",
    "url": "https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027",
    "kind": "government",
@@ -293,7 +300,7 @@
    "url": "https://openattacks.ai/",
    "kind": "incident-database",
    "role": "cited",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "Resemble AI Global Deepfake and Agentic AI Incident Database",
@@ -644,7 +651,7 @@
    "kind": "press",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 4
+   "incidents_citing": 6
   },
   {
    "publisher": "Inside Cybersecurity",
@@ -1194,6 +1201,13 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
+   "incidents_citing": 1
+  },
+  {
+   "publisher": "CentrexIT",
+   "url": "https://centrexit.com/",
+   "kind": "vendor-ti",
+   "role": "cited",
    "incidents_citing": 1
   },
   {
@@ -2148,7 +2162,7 @@
    "url": "https://safedep.io/",
    "kind": "vendor-ti",
    "role": "cited",
-   "incidents_citing": 1
+   "incidents_citing": 2
   },
   {
    "publisher": "Secureworks",
@@ -2212,7 +2226,7 @@
    "kind": "vendor-ti",
    "role": "swept",
    "swept": "2026-11-17",
-   "incidents_citing": 2
+   "incidents_citing": 3
   },
   {
    "publisher": "Sophos",

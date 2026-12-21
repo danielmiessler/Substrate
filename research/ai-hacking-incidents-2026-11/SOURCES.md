@@ -1,6 +1,6 @@
 # Sources
 
-Every source in the registry as of 2026-12-20: 303 in 8 families (170 vendor-ti, 73 press, 19 incident-database, 16 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
+Every source in the registry as of 2026-12-21: 305 in 8 families (171 vendor-ti, 73 press, 19 incident-database, 17 government, 12 model-provider, 8 regional-cert, 3 academic, 2 court-record). **Swept** means it was searched for incidents and has a sweep record with pages read; **unreachable** means the sweep could not read any page from it (the reason is in sources.json); **cited** means an incident cites it and no sweep was needed. The last sweep was 2026-11-17. The same list with citation counts is [Data/AI-Hacking-Incidents/sources.csv](../../Data/AI-Hacking-Incidents/sources.csv); the URLs each incident cites are in [incidents.csv](../../Data/AI-Hacking-Incidents/incidents.csv).
 
 ## vendor-ti
 
@@ -22,6 +22,7 @@ Every source in the registry as of 2026-12-20: 303 in 8 families (170 vendor-ti,
 - Blackpoint (swept, 2026-11-17) — https://blackpointcyber.com/
 - Cato Networks (swept, 2026-11-17) — https://www.catonetworks.com/blog/
 - Censys (swept, 2026-11-17) — https://censys.com/
+- CentrexIT (cited) — https://centrexit.com/
 - Check Point (swept, 2026-11-17) — https://blog.checkpoint.com/
 - Checkmarx (swept, 2026-11-17) — https://checkmarx.com/
 - Cisco Talos (swept, 2026-11-17) — https://blog.talosintelligence.com/
@@ -288,6 +289,7 @@ Every source in the registry as of 2026-12-20: 303 in 8 families (170 vendor-ti,
 - Japan National Police Agency and Tokyo Metropolitan Police (via AFP) (swept, 2026-11-17) — https://www.arabnews.jp/en/business/man-arrested-in-japan-for-creating-malware-using-generative-ai-122855
 - Netherlands NCSC (swept, 2026-11-17) — https://www.ncsc.nl/
 - Singapore Police Force (swept, 2026-11-17) — https://www.police.gov.sg/media-hub/news/2026/05/20260516_footage_from_zoom_video_conference_involving_impersonation_of_senior_government_officials
+- The Office of Governor Wes Moore (cited) — https://governor.maryland.gov/
 - UK NCSC and National Crime Agency (swept, 2026-11-17) — https://www.ncsc.gov.uk/report/impact-ai-cyber-threat-now-2027
 - Ukraine SSSCIP and CERT-UA (swept, 2026-11-17) — https://cip.gov.ua/en/statics/analitichni-materiali-derzhspeczv-yazku
 - US Department of the Treasury (OFAC press releases) (swept, 2026-11-17) — https://home.treasury.gov/news/press-releases
